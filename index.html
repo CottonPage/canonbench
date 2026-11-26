@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>(function(){var p=location.pathname;if(!/\/$/.test(p)&&!/\.[a-z0-9]+$/i.test(p)){document.write('<base href="'+p+'/">');}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CanonBench</title>
+<meta name="description" content="An open benchmark that asks: when an AI model writes a whole book, how often does it contradict itself or the facts it was given? Leaderboard, charts and every book with its contradictions marked.">
+<link rel="canonical" href="https://www.infinitelibrary.ai/canonbench/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CanonBench">
+<meta property="og:url" content="https://www.infinitelibrary.ai/canonbench/">
+<meta property="og:title" content="CanonBench: how often does an AI-written book contradict itself?">
+<meta property="og:description" content="An open benchmark. Models write the same six books twice, once with the whole book in context and once with a simple fact ledger. Two judges from different labs quote every contradiction. Read every book with each one marked.">
+<meta property="og:image" content="https://www.infinitelibrary.ai/canonbench/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CanonBench: how often does an AI-written book contradict itself?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='3' width='22' height='26' rx='3' fill='%23171716'/%3E%3Crect x='10' y='10' width='12' height='2.4' rx='1.2' fill='%23fcfcfb'/%3E%3Crect x='10' y='15' width='9' height='2.4' rx='1.2' fill='%23eb6834'/%3E%3C/svg%3E">
+<script>
+  /* Written here, after the <base> above, so the browser never fetches them from the wrong folder first. */
+  document.write('<link rel="stylesheet" href="style.css"><script src="app.js" defer><\/script>');
+</script>
+<noscript><link rel="stylesheet" href="style.css"></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "CanonBench v0.1",
+  "alternateName": "CanonBench",
+  "description": "An open benchmark of book-length writing by AI models. Each model writes six 12-chapter books (a memoir, a company history, a business book and three novels) from briefs with 78 planted facts, once with the whole book in context and once with an open fact-ledger harness. Two judges from different labs read every chapter and report every contradiction with a quote that must be found in the text. The dataset holds the briefs, every generated book, every judge reply and the scores.",
+  "url": "https://www.infinitelibrary.ai/canonbench/",
+  "sameAs": "https://github.com/thomastruong158/canonbench",
+  "version": "0.1",
+  "creator": {
+    "@type": "Person",
+    "name": "Thomas Truong",
+    "affiliation": { "@type": "Organization", "name": "Infinite Library" }
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "keywords": ["long-form generation", "consistency", "contradictions", "benchmark", "LLM evaluation", "book generation"],
+  "variableMeasured": ["Contradictions per 10,000 words", "Words between contradictions", "Brief facts broken", "Self-contradictions", "Plan beats hit", "Length against words asked", "Cost per book"],
+  "distribution": [{
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://github.com/thomastruong158/canonbench"
+  }]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">CanonBench <span class="ver">v0.1</span></a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#charts">Charts</a>
+      <a href="#read">Read the books</a>
+      <a href="#plot-holes">Plot holes</a>
+      <a href="#method">Method</a>
+      <a href="https://github.com/thomastruong158/canonbench">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">CanonBench v0.1 &middot; an open benchmark</p>
+      <h1 id="hero-title">When an AI model writes a whole book, how often does it contradict itself or the facts it was given?</h1>
+      <p class="lede" id="lede">Each model gets the same six book briefs, each with facts that must hold in every chapter. It writes every book twice: once with the whole book in its context, once with a simple fact ledger. Two judges from different labs read every chapter and quote each contradiction they find.</p>
+      <div class="tiles" id="tiles" aria-live="polite">
+        <div class="tile"><p class="tile-label">Loading the results</p></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="#read">Read the books</a>
+        <a class="btn" href="#method">Method</a>
+        <a class="btn" href="https://github.com/thomastruong158/canonbench"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+      </div>
+      <div class="runline" id="runline"></div>
+      <div id="load-error" hidden></div>
+    </div>
+  </section>
+
+  <section class="section" id="leaderboard" aria-labelledby="lb-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="lb-title">Leaderboard</h2>
+        <p>Ranked by contradictions per 10,000 words, the mean of the two judges. Fewer is better. Each model is scored on the books both judges have finished reading.</p>
+      </header>
+      <div class="lb-bar">
+        <div class="seg" id="lb-mode" role="group" aria-label="Writing mode">
+          <button type="button" data-mode="longctx" aria-pressed="true"><span class="key k1" aria-hidden="true"></span>Whole book in context</button>
+          <button type="button" data-mode="ledger" aria-pressed="false"><span class="key k2" aria-hidden="true"></span>Fact ledger</button>
+        </div>
+        <p class="hint"><span class="wide-only">Click a column heading to sort.</span><span class="narrow-only">Scroll the table sideways for more columns. Tap a heading to sort.</span></p>
+      </div>
+      <div class="table-wrap" id="lb-wrap">
+        <table class="lb" id="lb-table">
+          <caption class="sr-only" id="lb-caption">Leaderboard</caption>
+          <thead id="lb-head"></thead>
+          <tbody id="lb-body"><tr><td colspan="9" class="na" style="text-align:left">Loading</td></tr></tbody>
+        </table>
+      </div>
+      <dl class="notes">
+        <div><dt>Words between contradictions</dt><dd>Words written divided by contradictions: how far a reader gets, on average, before the book contradicts itself or its brief. Higher is better. A model with no contradictions shows the words it wrote, as a lower bound.</dd></div>
+        <div><dt>Contradictions per 10,000 words</dt><dd>The mean of the two judges' counted contradictions, pooled over the books, per 10,000 words written. The small range is a 95% interval from resampling chapters.</dd></div>
+        <div><dt>Brief facts broken and self-contradictions</dt><dd>The same rate split in two: against the facts planted in the brief, or against something the book itself said in an earlier chapter.</dd></div>
+        <div><dt>Plan beats hit</dt><dd>How often the judges found the event the chapter plan asked for, with a quote from the chapter, averaged over the two judges.</dd></div>
+        <div><dt>Length vs asked</dt><dd>Median chapter length over the 1,500 words asked for.</dd></div>
+        <div><dt>Cost per book</dt><dd>Tokens times the public list price on the provider used, with cached input billed in full, so it is an upper bound. Prices marked est. could not be confirmed.</dd></div>
+      </dl>
+      <p class="judges-line" id="judges-line"></p>
+    </div>
+  </section>
+
+  <section class="section" id="charts" aria-labelledby="charts-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="charts-title">Charts</h2>
+        <p>Three views of the results. Hover or focus a mark for its values; each chart also opens as a table.</p>
+      </header>
+      <div class="charts">
+        <figure class="chart wide" id="ch-dumbbell" aria-labelledby="ch-dumbbell-t">
+          <h3 id="ch-dumbbell-t">Same model, two ways of writing a book</h3>
+          <p class="sub">Contradictions per 10,000 words. Each row is one model; the line joins its two scores. Fewer is better.</p>
+          <ul class="legend"><li><span class="key k1"></span>Whole book in context</li><li><span class="key k2"></span>Fact ledger</li></ul>
+          <div class="plot"></div>
+          <details><summary>Show as a table</summary><div class="mini-wrap"></div></details>
+        </figure>
+        <figure class="chart" id="ch-drift" aria-labelledby="ch-drift-t">
+          <h3 id="ch-drift-t">Where books break</h3>
+          <p class="sub">Contradictions per 10,000 words by chapter, every model pooled. A later chapter has more earlier facts it can break.</p>
+          <ul class="legend"><li><span class="lkey k1"></span>Whole book in context</li><li><span class="lkey k2"></span>Fact ledger</li></ul>
+          <div class="plot"></div>
+          <details><summary>Show as a table</summary><div class="mini-wrap"></div></details>
+        </figure>
+        <figure class="chart" id="ch-cost" aria-labelledby="ch-cost-t">
+          <h3 id="ch-cost-t">Cost against contradictions</h3>
+          <p class="sub">Cost to write one book (list price, log scale) against contradictions per 10,000 words. Lower left is better.</p>
+          <ul class="legend"><li><span class="key k1"></span>Whole book in context</li><li><span class="key k2"></span>Fact ledger</li></ul>
+          <div class="plot"></div>
+          <details><summary>Show as a table</summary><div class="mini-wrap"></div></details>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="read" aria-labelledby="read-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="read-title">Read the books</h2>
+        <p>Every book, chapter by chapter, with each contradiction the judges counted marked in the text. Hover or tap a marked passage to see who flagged it, what it breaks and why.</p>
+      </header>
+      <div class="reader-controls" id="reader-controls">
+        <label class="field model">Model
+          <select class="select" id="r-model"></select>
+        </label>
+        <div class="field">Writing mode
+          <div class="seg" id="r-mode" role="group" aria-label="Writing mode">
+            <button type="button" data-mode="longctx" aria-pressed="true"><span class="key k1" aria-hidden="true"></span>Whole book in context</button>
+            <button type="button" data-mode="ledger" aria-pressed="false"><span class="key k2" aria-hidden="true"></span>Fact ledger</button>
+          </div>
+        </div>
+        <label class="field book">Book
+          <select class="select" id="r-brief"></select>
+        </label>
+        <label class="switch"><input type="checkbox" id="r-both"><span>Only what both judges flagged</span></label>
+      </div>
+      <div id="reader-out"><p class="loading">Loading the books</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="plot-holes" aria-labelledby="holes-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="holes-title">Plot holes both judges agree on</h2>
+        <p>Passages where both judges, reading separately, counted a contradiction in the same words. The most striking come first: the dead who come back, wrong names, impossible dates.</p>
+      </header>
+      <div id="holes"></div>
+    </div>
+  </section>
+
+  <section class="section method" id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="method-title">How it works</h2>
+        <p>The short version. The full method, with every rule and prompt, is in <a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/METHOD.md">docs/METHOD.md</a>.</p>
+      </header>
+      <div class="cols">
+        <div>
+          <h3>Method in brief</h3>
+          <ul>
+            <li><strong>Six briefs, twelve chapters each:</strong> a memoir, a company history, a business book and three novels. Each brief plants 11 to 15 facts, 78 in all: names, dates, who is dead from which chapter, who knows what and when.</li>
+            <li><strong>Every model writes every book twice,</strong> one chapter per call, about 1,500 words a chapter, at the model's default settings.</li>
+            <li><strong>Whole book in context:</strong> the model sees the brief and every chapter written so far. Nothing is summarized or dropped.</li>
+            <li><strong>Fact ledger:</strong> the model sees the brief, a running list of facts the book has set, one line per earlier chapter and the previous chapter. After each chapter the same model checks it against the list and fixes what it finds. About 60 lines of open code.</li>
+            <li><strong>Two judges from different labs</strong><span id="judge-names"></span> read every chapter in order and report each contradiction with a quote from the chapter.</li>
+            <li><strong>A contradiction counts only if its quote is in the chapter,</strong> it names a real fact, and the judge's own reason does not take it back. Every judge reply is published, counted or not.</li>
+            <li><strong>Scores are the mean of the two judges,</strong> per 10,000 words, pooled over the six books.</li>
+            <li><strong>The judges are tested</strong> on contradictions we plant ourselves, on single swapped words, and on unchanged chapters where anything they flag is a false alarm.</li>
+          </ul>
+          <p><a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/METHOD.md">Read the full method</a></p>
+        </div>
+        <div>
+          <h3>Limits</h3>
+          <ul>
+            <li>One book per model, brief and mode. The intervals show how much chapters vary, not how much a rerun would.</li>
+            <li>Books are about 18,000 words, the length of a novella. Longer runs are planned.</li>
+            <li>The judges are models. They miss things and invent things. The quote rule removes invented quotes, and the judge tests put a number on what they miss.</li>
+            <li id="limit-judges">Some of the judges also write books in the table. Each judge's own scores are in the data files, so a home advantage can be checked.</li>
+            <li>Every run uses one provider, Amazon Bedrock, so settings are the same for all. Models it does not serve are missing.</li>
+            <li>It measures one thing: whether a book keeps its facts straight. Not prose, voice, humour or structure. A book with no contradictions can still be dull.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="block" id="add-a-model">
+        <h3>Add a model</h3>
+        <p>Python 3.10 or later, no dependencies. Any OpenAI-compatible endpoint works, including a local server. Every step saves after each chapter, so a stopped run resumes where it left off. Then open a pull request with your results folder and we add the model to the table with a note saying who ran it.</p>
+        <pre class="code"><code>git clone https://github.com/thomastruong158/canonbench &amp;&amp; cd canonbench
+python -m canonbench write --provider openai --model YOUR-MODEL --out results/mine --price-in 2.5 --price-out 10
+python -m canonbench judge ...   # the same two judges, see docs/ADD_A_MODEL.md
+python -m canonbench report --out results/mine</code></pre>
+        <p><a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/ADD_A_MODEL.md">Full instructions in docs/ADD_A_MODEL.md</a></p>
+      </div>
+
+      <div class="cols block">
+        <div>
+          <div class="copy-row"><h3>Cite</h3><button type="button" class="btn" id="copy-bib">Copy BibTeX</button></div>
+          <pre class="code" id="bibtex"><code>@misc{truong2026canonbench,
+  title        = {{CanonBench}: Can a Model Write a Whole Book
+                  without Contradicting It?},
+  author       = {Truong, Thomas},
+  year         = {2026},
+  version      = {0.1},
+  organization = {Infinite Library},
+  howpublished = {\url{https://github.com/thomastruong158/canonbench}}
+}</code></pre>
+        </div>
+        <div>
+          <h3>Licence</h3>
+          <p>The code is under the <a href="https://github.com/thomastruong158/canonbench/blob/HEAD/LICENSE">MIT licence</a>. The briefs, the books, the judgments and the scores are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them freely, with credit to "CanonBench, Thomas Truong (Infinite Library), 2026" and a link to the repository.</p>
+          <p>The books were written by the models named on each one and are published as research data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="made">Made by <a href="https://www.infinitelibrary.ai/?via=cb-site&amp;utm_source=canonbench&amp;utm_medium=site&amp;utm_campaign=canonbench-v0.1">Thomas Truong, Infinite Library</a></p>
+      <p class="quiet">Infinite Library helps people write, print and narrate the book only they can tell.</p>
+    </div>
+    <p class="quiet" id="built-line"></p>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="presentation" hidden></div>
+<noscript><p class="wrap notice">This page needs JavaScript to show the results. The raw data is in the data folder next to this page and on GitHub.</p></noscript>
+</body>
+</html>
