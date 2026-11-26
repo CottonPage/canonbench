@@ -178,7 +178,19 @@
           h("p", { class: "tile-value na" }, "n/a"),
           h("p", { class: "tile-label" }, "of models made fewer contradictions with the fact ledger"),
           h("p", { class: "tile-who muted" }, "Fills in when a model has books fully judged in both modes."));
-    $("#tiles").replaceChildren(bestTile("ledger"), bestTile("longctx"), t3);
+    // The typical model (median of the whole-book-in-context column), in pages of about 250 words: the most
+    // relatable number, and the one the essay and the launch posts lead with.
+    var rates = (lb.cells || []).filter(function (x) { return x.mode === "longctx" && isNum(x.rate) && x.rate > 0; })
+      .map(function (x) { return x.rate; }).sort(function (a, b) { return a - b; });
+    var t0 = rates.length >= 3
+      ? h("div", { class: "tile" },
+          h("div", { class: "tile-kicker" }, h("span", { class: "key " + MODE_KEY.longctx, "aria-hidden": "true" }), "The typical model"),
+          h("p", { class: "tile-value" }, Math.round(10000 / rates[Math.floor(rates.length / 2)] / 250) + " pages"),
+          h("p", { class: "tile-label" }, "how often it contradicts its own book (about " +
+            fInt(Math.round(10000 / rates[Math.floor(rates.length / 2)] / 100) * 100) + " words, at 250 words a page)"),
+          h("p", { class: "tile-who muted" }, "Median of " + rates.length + " models, whole book in context"))
+      : null;
+    $("#tiles").replaceChildren.apply($("#tiles"), t0 ? [t0, bestTile("longctx"), t3] : [bestTile("ledger"), bestTile("longctx"), t3]);
 
     var run = lb.run || {};
     var js = judges();
