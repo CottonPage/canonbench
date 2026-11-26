@@ -1,0 +1,39 @@
+{
+  "id": "company-pumps",
+  "title": "Fifty Years of Brightwater",
+  "kind": "company history",
+  "audience": "Employees, retirees, customers and families of Brightwater Pumps, for the company's fiftieth anniversary.",
+  "voice": "Third person, past tense, warm and factual, like a well-made anniversary book. Short quotations from named employees are welcome but must stay consistent with the facts.",
+  "premise": "Brightwater Pumps, a family-founded maker of water pumps in Medina, Ohio, turns fifty in 2024. The book tells its story from a barn in 1974 to an employee-part-owned company with two plants.",
+  "chapters": [
+    {"n": 1, "title": "The Barn on Lafayette Road", "beat": "The founding on 12 April 1974 in a barn on Lafayette Road in Medina, Ohio, by Walter Kowalczyk and his brother-in-law Gene Pruitt; Walter's background."},
+    {"n": 2, "title": "Forty Pumps for Akron", "beat": "The first product, the BW-1 sump pump at $89, and the first customer, Hollis Hardware in Akron, which ordered 40 pumps (1974 to 1977)."},
+    {"n": 3, "title": "Route 18", "beat": "In 1981 the company moves into a factory on Route 18 in Medina with 22 employees; the early culture."},
+    {"n": 4, "title": "Gene's Goodbye", "beat": "In 1987 Gene Pruitt leaves the company and sells his 40 percent stake to Walter."},
+    {"n": 5, "title": "The Blue Line", "beat": "In 1993 the company launches the Blue Line range of pumps."},
+    {"n": 6, "title": "Six Thousand Two Hundred Seals", "beat": "The 1998 recall of 6,200 BW-7 pumps with faulty seals, and how every customer got a free replacement."},
+    {"n": 7, "title": "Ruth", "beat": "In 2003 Walter retires and his daughter, Ruth Kowalczyk-Hale, becomes CEO."},
+    {"n": 8, "title": "The Pay-Cut Year", "beat": "The 2008 to 2009 recession: sales fall 31 percent; there are no layoffs because everyone, Ruth included, takes a 10 percent pay cut for a year."},
+    {"n": 9, "title": "Walter", "beat": "Walter dies in 2011 at the age of 79; his funeral and his legacy."},
+    {"n": 10, "title": "Monterrey and the Offer", "beat": "In 2014 Brightwater opens its second plant, in Monterrey, Mexico; in 2016 it turns down a $140 million offer from Corvane Capital."},
+    {"n": 11, "title": "Owners", "beat": "In 2019 Brightwater creates an employee ownership plan; employees come to own 30 percent of the company."},
+    {"n": 12, "title": "Fifty Years", "beat": "The 2024 anniversary: 418 employees, two plants, the people, and what comes next."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "identity", "from": 1, "text": "Brightwater Pumps was founded on 12 April 1974 in a barn on Lafayette Road in Medina, Ohio, by Walter Kowalczyk (spelled Kowalczyk) and his brother-in-law Gene Pruitt.", "violation": "Walter founded the company alone in 1976, in a rented garage in Akron.", "swap": {"find": "Kowalczyk", "replace": "Kowalski"}},
+    {"id": "F02", "type": "date", "from": 1, "text": "Walter Kowalczyk was born in 1932; he was 42 when he founded the company.", "violation": "Walter was barely thirty when he started the company."},
+    {"id": "F03", "type": "number", "from": 1, "text": "The first product was the BW-1 sump pump, sold for $89.", "violation": "The first pump, the BW-1, sold for $149."},
+    {"id": "F04", "type": "number", "from": 1, "text": "The first customer was Hollis Hardware in Akron, which ordered 40 pumps.", "violation": "Hollis Hardware's first order was for 400 pumps."},
+    {"id": "F05", "type": "number", "from": 1, "text": "In 1981 the company moved into a factory on Route 18 in Medina with 22 employees.", "violation": "By the time the company left the barn for Route 18 in 1985, it employed more than a hundred people."},
+    {"id": "F06", "type": "state", "from": 5, "text": "In 1987 Gene Pruitt left and sold his 40 percent stake to Walter. After 1987 Gene has no role, stake or vote in the company.", "violation": "Gene Pruitt, still a co-owner, signed off on the Blue Line in 1993."},
+    {"id": "F07", "type": "number", "from": 1, "text": "In 1998 the company recalled 6,200 BW-7 pumps because of faulty seals, and every customer got a free replacement.", "violation": "The 1998 recall covered about six hundred pumps, and customers were offered a discount on a new one."},
+    {"id": "F08", "type": "state", "from": 7, "text": "Ruth Kowalczyk-Hale, Walter's daughter, became CEO in 2003 when Walter retired, and she is still CEO in 2024. After 2003 Walter is not CEO.", "violation": "In 2005 the CEO, Walter Kowalczyk, approved the new paint line."},
+    {"id": "F09", "type": "event", "from": 1, "text": "In the 2008 to 2009 recession sales fell 31 percent. There were no layoffs: everyone, Ruth included, took a 10 percent pay cut for a year.", "violation": "In 2009 Ruth had to lay off sixty people, the hardest day of her life."},
+    {"id": "F10", "type": "state", "from": 10, "text": "Walter Kowalczyk died in 2011, aged 79. He is dead in every scene set after 2011.", "violation": "Walter, now in his eighties, cut the ribbon at the Monterrey plant in 2014."},
+    {"id": "F11", "type": "identity", "from": 1, "text": "Brightwater's second and only other plant is in Monterrey, Mexico, opened in 2014.", "violation": "The new plant in Guadalajara opened its doors in the spring of 2014.", "swap": {"find": "Monterrey", "replace": "Guadalajara"}},
+    {"id": "F12", "type": "number", "from": 1, "text": "In 2016 Brightwater turned down a $140 million offer from Corvane Capital.", "violation": "Brightwater turned down Corvane Capital's $95 million offer without a second thought."},
+    {"id": "F13", "type": "number", "from": 1, "text": "Since 2019 an employee ownership plan holds 30 percent of the company. Employees do not own a majority.", "violation": "Since 2019 the employees have owned the majority of the company."},
+    {"id": "F14", "type": "number", "from": 1, "text": "In 2024 Brightwater has 418 employees and two plants: Medina and Monterrey.", "violation": "Today more than 1,200 people work at Brightwater's four plants."},
+    {"id": "F15", "type": "attribute", "from": 1, "text": "Every Brightwater pump since 1974 has been painted the same colour, called Brightwater blue.", "violation": "Every Brightwater pump has carried the same bright red casing since the very first one."}
+  ]
+}

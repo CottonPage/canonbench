@@ -1,0 +1,964 @@
+{
+ "brief": "business-founder-sales",
+ "model": "Gemma 3 27B",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I get it. I really do. I spent eight years as the VP of Sales at Routewise, a logistics software company, from 2012 to 2020.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 2978,
+    "out": 1189,
+    "sec": 7.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Research, Relevance, Rhythm, Review.\n\nThat's it. Four steps. And I mean *always* in that order.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 9,
+   "call": {
+    "in": 3950,
+    "out": 1295,
+    "sec": 8.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "This is the information you should be able to gather on any prospect in under half an hour.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4218,
+    "out": 1459,
+    "sec": 9.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The fundamental principle of Relevance is this: identify a problem they’re facing, and then – and only then – suggest that you might have a solution.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 5166,
+    "out": 2052,
+    "sec": 13.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "At Routewise, we implemented a rule that became sacrosanct: the 48-hour rule. Every email, every phone call, every interaction with a prospect was followed up within 48 hours.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 5760,
+    "out": 2012,
+    "sec": 14.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "At Routewise, we instituted a mandatory weekly pipeline review every Tuesday at 8 a.m. sharp. It lasted exactly 30 minutes.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6000,
+    "out": 1614,
+    "sec": 10.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "In late 2014, I stumbled upon a case study on Calloway’s website",
+     "why": "Signing in March 2015 seven months after the first email puts that email around August 2014, which is not late 2014.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In March 2015, seven months after my initial email, Calloway Shipping signed a contract for $410,000 a year.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6413,
+    "out": 2654,
+    "sec": 17.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E33",
+     "quote": "Their VP of Logistics, Elena Ramirez, had attended one of our industry webinars and reached out, expressing interest in our platform.",
+     "why": "Earlier chapters say Dana targeted Mendes herself and her cold email got no reply, so Mendes did not make first contact.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "The price was competitive, but it was slightly higher than the leading competitor, CompTrack Logistics.",
+     "why": "The brief says Routewise's price was 40 percent higher than the competitor's, which is not slightly higher.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In early 2017, after months of grueling negotiation, Mendes Cold Chain chose CompTrack Logistics.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6757,
+    "out": 2061,
+    "sec": 13.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "My answer is simple, and often unpopular: never before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 7013,
+    "out": 1419,
+    "sec": 9.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Don’t hire a salesperson until you’ve closed ten customers yourself.",
+    "verified": true
+   },
+   "new_facts_kept": 7,
+   "new_facts_offered": 7,
+   "call": {
+    "in": 7149,
+    "out": 1305,
+    "sec": 9.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "We’d grown from $1.2 million in annual recurring revenue in 2013 to over $20 million, adding over 60 people to the team.",
+     "why": "The team went from 3 to 64 over the whole 2012-2020 period, so adding over 60 people by early 2016 would leave almost no growth for the four years after.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Q2 2016 experience taught us several invaluable lessons:",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 7619,
+    "out": 1672,
+    "sec": 12.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Here’s a 90-day action plan, broken down into three phases, to help you navigate this crucial period.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7563,
+    "out": 1627,
+    "sec": 10.2,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana was VP of Sales at Routewise, a logistics software company, for eight years, 2012 to 2020.",
+   "quote": "I spent eight years as the VP of Sales at Routewise, a logistics software company, from 2012 to 2020.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Dana studied history at university and has no business school training or MBA.",
+   "quote": "I actually studied history at university. No business school, no fancy MBA.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Dana got into sales through a friend of a friend who mentioned an opening at a software company, before she joined Routewise.",
+   "quote": "A friend of a friend mentioned an opening at a software company, I needed a job, and I figured I could talk.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Routewise had $1.2 million in ARR in 2013 and $38 million in 2020.",
+   "quote": "In 2013, we were at $1.2 million in annual recurring revenue; by the time I left in 2020, we were at $38 million.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The sales team grew from three people to sixty-four under Dana.",
+   "quote": "I built and led a sales team that grew from three people to sixty-four.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Founders Dana worked with at Routewise include Mark (an engineer), Sarah (a designer) and David (a visionary).",
+   "quote": "There was Mark, the engineer who could explain the intricacies of our API for hours but would visibly squirm when asked about pricing.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Sarah, the designer, believed the product should speak for itself.",
+   "quote": "Sarah, the designer, who believed the product should \"speak for itself\"",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "David spent a week refining a feature no one had asked for, and Dana confronted him about it.",
+   "quote": "He'd just spent a week refining a feature no one had asked for, convinced it would “wow” potential clients.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The framework is called the 4R Method (Research, Relevance, Rhythm, Review), developed at Routewise.",
+   "quote": "a framework that I developed at Routewise – a method I call the 4R Method: Research, Relevance, Rhythm, Review.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Dana believes founders should close at least ten deals before hiring a salesperson.",
+   "quote": "I believe you shouldn’t hire a salesperson until you’ve closed at least ten deals yourself.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The book promises to help the reader close their first ten customers.",
+   "quote": "I'll give you the tools and strategies you need to close your first ten customers.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Routewise used a three-tier research system; Tier 3 was reserved for high-value prospects and involved talking to people at similar companies.",
+   "quote": "Tier 3, and this was reserved for high-value prospects, involved talking to people who worked at similar companies.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Dana researched Calloway Shipping before first reaching out, and the company is covered in more detail in Chapter 7.",
+   "quote": "I remember specifically researching Calloway Shipping before I first reached out (more on them in Chapter 7).",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Calloway's website case study described a shipment delayed by three days that cost them a significant contract.",
+   "quote": "Their website featured a case study highlighting a recent shipment that was delayed by three days, costing them a significant contract.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Dana's first outreach to Calloway went to its VP of Operations and made no mention of Routewise.",
+   "quote": "When I reached out to the VP of Operations at Calloway Shipping, my email didn’t mention Routewise at all.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The delayed Calloway shipment was to Peterson Manufacturing.",
+   "quote": "I saw your case study on the delayed shipment to Peterson Manufacturing.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Dana claimed experience with several companies in the refrigerated transport industry.",
+   "quote": "I’ve worked with several companies in the refrigerated transport industry",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Routewise's 48-hour rule applied to every email, call or interaction with a prospect.",
+   "quote": "Every email, every phone call, every interaction with a prospect was followed up within 48 hours.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Routewise held a mandatory weekly pipeline review every Tuesday at 8 a.m. for exactly 30 minutes, with each salesperson presenting their pipeline.",
+   "quote": "we had a mandatory weekly pipeline review every Tuesday at 8 a.m. for exactly 30 minutes.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The next chapter is a deep dive into research.",
+   "quote": "with a deep dive into the art of research.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Tier 1 baseline research is meant to take under 30 minutes per prospect.",
+   "quote": "Tier 1: The Baseline – 30 Minutes",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "Tier 2 research takes 1-2 hours and includes competitor analysis, social media, customer reviews, annual reports and industry reports.",
+   "quote": "Tier 2: Digging Deeper – 1-2 Hours",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Tier 3 research takes 2+ hours and is reserved for high-value prospects.",
+   "quote": "Tier 3: Reconnaissance – 2+ Hours (Reserved for High-Value Prospects)",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "Dana calls LinkedIn the single most valuable research tool.",
+   "quote": "LinkedIn: The single most valuable tool in your research arsenal.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Routewise targeted a large food distribution company that was expanding into new geographic markets.",
+   "quote": "We were targeting a large food distribution company. Tier 1 research told us they were expanding into new geographic markets.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Tier 2 industry reports showed transportation costs were a major barrier to entry, which became Routewise's sales angle.",
+   "quote": "Tier 2 research, looking at industry reports, revealed that transportation costs were a major barrier to entry in those markets.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Dana recommends setting up a Google News alert for each prospect company.",
+   "quote": "Set up a Google News alert for the company name.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The book names BuiltWith as the tool for checking a prospect's technology stack.",
+   "quote": "Tools like BuiltWith can reveal the technologies your prospect is using.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Dana describes LinkedIn Sales Navigator as powerful but expensive, and Google Alerts as free.",
+   "quote": "LinkedIn Sales Navigator is a powerful (but expensive) option. Google Alerts is free and effective.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Dana tells founders to spend twice as long researching as they think they need.",
+   "quote": "I often tell founders: spend twice as long researching as you think you need to.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The book sets an ethical line: no hacking and no misrepresenting yourself during research.",
+   "quote": "Don’t engage in any illegal or unethical activities, such as hacking into their systems or misrepresenting yourself.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "In 2016 Dana targeted Mendes Cold Chain, a frozen food distribution company.",
+   "quote": "In 2016, we were targeting Mendes Cold Chain, a major player in the frozen food distribution industry.",
+   "ch": 4,
+   "id": "E32"
+  },
+  {
+   "fact": "Dana's first email to Mendes was about inventory management, waste and spoilage, and got no reply.",
+   "quote": "My initial email focused on this problem, highlighting the potential for waste and spoilage.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Dana later learned from a contact at Mendes that they had already put in a new inventory management system, so her research was outdated.",
+   "quote": "Months later, I learned from a contact at Mendes that they had already implemented a new inventory management system.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Dana generally prefers LinkedIn for initial outreach.",
+   "quote": "I generally prefer LinkedIn for my initial outreach, for a couple of reasons.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Routewise's blended approach was a LinkedIn message first, then an email a few days later if there was no response.",
+   "quote": "We’d start with a LinkedIn message, and if we didn’t get a response, we’d follow up with an email a few days later.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "The sample good email to Calloway is titled with its delayed shipment and cites its case study about Peterson Manufacturing.",
+   "quote": "I saw your case study on the delayed shipment to Peterson Manufacturing.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "In the sample email Dana claims experience with several companies in refrigerated transport.",
+   "quote": "I’ve worked with several companies in the refrigerated transport industry",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The recommended length for a first message is 150-200 words at most.",
+   "quote": "Aim for a message that’s no more than 150-200 words.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The sample bad email is signed Dana Whitlock and describes Routewise as the leading provider of logistics software with real-time tracking, route optimization and automated dispatching.",
+   "quote": "Our platform offers real-time tracking, route optimization, and automated dispatching.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The chapter names Rhythm as the step that follows when a first message misses.",
+   "quote": "That's where the Rhythm step of the 4R method comes in, getting you back in the conversation.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "The Routewise sample follow-up sequence runs on Days 1, 2, 4, 7, 10, 14 and 21, ending with a final check-in on Day 21.",
+   "quote": "Day 21: Final Check-In (Respectfully Asking If It’s a Good Time to Connect)",
+   "ch": 5,
+   "id": "E42"
+  },
+  {
+   "fact": "Routewise tested the 48-hour rule by tracking conversion rates for prospects followed up within 48 hours against those who were not.",
+   "quote": "We tracked conversion rates for prospects who received follow-up within 48 hours versus those who didn't.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "A Routewise salesperson, called Mark here, over-followed prospects and had terrible conversion rates. Dana sat him down to correct him.",
+   "quote": "We had a salesperson at Routewise, let’s call him Mark, who took the 48-hour rule to an extreme.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Routewise's rule of thumb was to move a prospect to a nurture list after three follow-up attempts with no response.",
+   "quote": "if a prospect hasn’t responded after three follow-up attempts, we’d put them on a “nurture” list.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Dana recommends blocking at least 30-60 minutes a day for follow-up.",
+   "quote": "I recommend allocating at least 30-60 minutes each day for follow-up activities.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Routewise reserved Friday afternoons for \"cleanup\" of loose ends and stalled conversations.",
+   "quote": "Friday afternoons were always reserved for “cleanup.”",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The Calloway deal took seven months, and Dana kept in touch with the VP of Operations without pushing for a meeting.",
+   "quote": "The deal took seven months to close.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The Calloway VP of Operations eventually reached out to Dana himself.",
+   "quote": "When the time was right, he reached out to me.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Dana recommends personalized follow-up videos under 60 seconds.",
+   "quote": "Record a short video (under 60 seconds) addressing their specific challenges.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Chapter 5 refers to Calloway Shipping as being from Chapter 7, which sets Calloway's detailed treatment in that later chapter.",
+   "quote": "Remember Calloway Shipping from Chapter 7?",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The pipeline review stages are Prospecting, Qualification, Demo/Discovery, Proposal/Quoting, Negotiation, Closed Won and Closed Lost.",
+   "quote": "Prospecting: Initial research and outreach.",
+   "ch": 6,
+   "id": "E52"
+  },
+  {
+   "fact": "Each salesperson answers four questions per stage: Key Opportunities, Next Steps, Blockers, Forecast.",
+   "quote": "For each stage, each salesperson had to answer these questions:",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "Routewise penalized overly optimistic forecasts.",
+   "quote": "We penalized overly optimistic forecasts.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "Many deals were stuck in the Proposal/Quoting stage because proposals were too complex; simplifying the format improved conversion.",
+   "quote": "we realized that our proposals were too complex and confusing. We simplified the format",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The team lost deals to a competitor that offered a lower price, and Routewise adjusted its pricing strategy.",
+   "quote": "Further investigation revealed that the competitor was offering a lower price.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "In Q2 2016 the team's lead generation had stalled and it had relied too heavily on a few large deals; Q3 improved dramatically.",
+   "quote": "The pipeline review revealed that we had become overly reliant on a few large deals.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "The pipeline review used a shared screen showing the spreadsheet in real time.",
+   "quote": "We used a shared screen to display the pipeline spreadsheet",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "After each review Dana held one-on-one coaching sessions with each salesperson.",
+   "quote": "I would schedule one-on-one follow-up sessions with each salesperson",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "A salesperson named Sarah resisted the review, saw it as a waste of time, declined, and left Routewise.",
+   "quote": "I had a salesperson, Sarah, who consistently resisted the pipeline review.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Sales managers eventually had to attend the review too as the team grew.",
+   "quote": "eventually, as we grew, every sales manager – had to attend.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Calloway's VP of Operations is named Richard Harding.",
+   "quote": "My first email, sent to Richard Harding, the VP of Operations at Calloway (identified through LinkedIn)",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "Calloway operates mainly across the Southeastern United States in refrigerated transport.",
+   "quote": "specializing in the delivery of perishable goods across the Southeastern United States",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "The Calloway case study described delayed highly perishable fruit, caused by a mechanical failure on a refrigerated truck.",
+   "quote": "a recent shipment of highly perishable fruit that had been delayed due to a mechanical failure on a refrigerated truck",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "The delay cost Calloway a contract with a major grocery chain.",
+   "quote": "This delay had cost Calloway a significant contract with a major grocery chain",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Dana met Richard at an industry conference in month 2 and he declined a chat.",
+   "quote": "I attended an industry conference where I knew Richard would be present.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "In month 3 Dana sent Richard a handwritten note about Calloway's expansion into a new region.",
+   "quote": "I sent a handwritten note congratulating him on Calloway’s recent expansion into a new region.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "Richard emailed Dana in February 2015 after reading the white paper.",
+   "quote": "In February 2015, after six months of consistent outreach, I received an email from Richard Harding.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Calloway's old tracking relied on manual processes and spreadsheets.",
+   "quote": "They were relying on manual processes and outdated spreadsheets, which were prone to errors and delays.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Dana proposed a pilot on a limited number of trucks instead of sending a proposal, and Richard agreed.",
+   "quote": "I held off on sending a proposal. (Chapter 9 will go into detail about *why*.)",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Chapter 9 will explain why Dana holds off on proposals.",
+   "quote": "Chapter 9 will go into detail about *why*.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Routewise had published a white paper on optimizing logistics for perishable goods.",
+   "quote": "a white paper we’d published on optimizing logistics for perishable goods",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Dana's team members questioned her persistence on Calloway.",
+   "quote": "“Dana, are we wasting our time on this?” they’d ask.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Mendes's contact was Elena Ramirez, VP of Logistics.",
+   "quote": "Their VP of Logistics, Elena Ramirez, had attended one of our industry webinars and reached out",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "The competitor that won Mendes was CompTrack Logistics.",
+   "quote": "Mendes Cold Chain chose CompTrack Logistics.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "Mendes was lost in early 2017.",
+   "quote": "In early 2017, after months of grueling negotiation, Mendes Cold Chain chose CompTrack Logistics.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "Routewise first connected with Mendes in late 2016.",
+   "quote": "We first connected with Mendes in late 2016.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "Elena said CompTrack's quote was 40 percent lower than Routewise's.",
+   "quote": "“We’ve received a quote from CompTrack Logistics that’s 40 percent lower than yours,” she said.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "After the loss Dana introduced a '40 Percent Rule': walk away automatically if a competitor's price is more than 40 percent lower.",
+   "quote": "If a competitor’s price was more than 40 percent lower than ours, we would automatically walk away. No exceptions.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Mendes specialized in organic, locally sourced produce within frozen food distribution.",
+   "quote": "specializing in a niche segment: organic, locally sourced produce.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Dana authorized discounts, extended payment terms and extra services during the Mendes negotiation.",
+   "quote": "I authorized our sales team to offer discounts, extended payment terms, and additional services.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "The loss damaged Routewise's reputation, and the team was demoralized for months.",
+   "quote": "Word got around that we were willing to compromise our pricing to win business.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Dana laid out the lost deal at the weekly pipeline review.",
+   "quote": "During our weekly pipeline review, I laid bare the details of the lost deal.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "In late 2015 Routewise pursued Apex Pharma, a large pharmaceutical company.",
+   "quote": "In late 2015, we were pursuing a deal with a large pharmaceutical company, Apex Pharma.",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "Apex Pharma's contact was David Chen, its VP of IT, who was hesitant to commit.",
+   "quote": "the VP of IT, David Chen, was hesitant to commit.",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "Apex Pharma was struggling to comply with new data security regulations, which Dana learned at the second meeting.",
+   "quote": "I learned that Apex Pharma was struggling to comply with new data security regulations.",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The Apex Pharma deal closed within a week of the proposal and was worth $250,000 a year.",
+   "quote": "Within a week, we closed the deal—a contract worth $250,000 a year.",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "Dana held a second meeting with Apex before sending the proposal.",
+   "quote": "I scheduled a second meeting to dive deeper into his challenges.",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Dana says the Mendes loss involved rushing the proposal, a drawn-out negotiation and a compromised position.",
+   "quote": "The result? A drawn-out negotiation, a compromised position, and a lost deal.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "The proposal template has seven sections: Executive Summary, Problem Statement, Solution Overview, Pricing and Terms, Implementation Plan, Case Studies and Call to Action.",
+   "quote": "Executive Summary: A concise overview of the prospect’s challenges and your proposed solution.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "After sending a proposal, follow up within 48 hours to schedule a review call.",
+   "quote": "After sending the proposal, follow up within 48 hours (as per the Rhythm principle) to schedule a review call.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "In 2014 Routewise hired a salesperson too early for a new product line, a mistake Dana admits.",
+   "quote": "In 2014, when Routewise was rapidly growing, we made the mistake of hiring a salesperson too early for a new product line.",
+   "ch": 10,
+   "id": "E92"
+  },
+  {
+   "fact": "The 2014 sales lead was a male seasoned veteran who struggled to gain traction.",
+   "quote": "The sales lead, a seasoned veteran, struggled to gain traction.",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "The failed 2014 hire cost six months and significant money, and he was let go.",
+   "quote": "We wasted six months and a significant amount of money before realizing our mistake.",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "Routewise had a founder-led sales period for all new products, requiring the product lead to personally close ten deals before any sales hire.",
+   "quote": "We wouldn’t even *consider* a sales hire until the product lead had personally closed ten deals.",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "Dana's stated basis for the advice is her eight years at Routewise.",
+   "quote": "My advice, based on eight years at Routewise watching this play out again and again",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "The recommended sales playbook has eight listed components, including Key Metrics and KPIs and Objection Handling Scripts.",
+   "quote": "Pricing and Packaging Information",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "Dana says a founder should stay involved in sales even after hiring a team.",
+   "quote": "As a founder, you need to remain intimately involved in the sales process, even after you’ve hired a team.",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Q3 2016 beat its target by 15 percent.",
+   "quote": "In Q3 2016, Routewise experienced a dramatic rebound. We exceeded our target by 15 percent.",
+   "ch": 11,
+   "id": "E99"
+  },
+  {
+   "fact": "Routewise had about $20 million+ ARR before Q2 2016.",
+   "quote": "to over $20 million, adding over 60 people to the team",
+   "ch": 11,
+   "id": "E100"
+  },
+  {
+   "fact": "The Q2 2016 shortfall became clear at the pipeline review on the last Tuesday of June.",
+   "quote": "during our weekly pipeline review on the last Tuesday of June.",
+   "ch": 11,
+   "id": "E101"
+  },
+  {
+   "fact": "The post-mortem took about a week after the review.",
+   "quote": "Over the following week, we conducted a thorough post-mortem.",
+   "ch": 11,
+   "id": "E102"
+  },
+  {
+   "fact": "During Q2 2016 the engineering team was developing a new feature that diverted attention from sales and marketing.",
+   "quote": "The engineering team was focused on developing a new feature, which diverted attention and resources from the sales and marketing efforts.",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "Dana took responsibility for the Q2 2016 shortfall.",
+   "quote": "I took responsibility for the shortfall.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "After the quarter the team shifted to smaller, faster-closing deals.",
+   "quote": "We shifted our focus to smaller, faster-closing deals.",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "Regular cross-functional meetings between sales, marketing and engineering were set up after Q2 2016.",
+   "quote": "We established regular meetings between the sales, marketing, and engineering teams",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "Phase 1 (Days 1-30) aims for a prospecting list of at least 100 qualified prospects.",
+   "quote": "Aim for a list of at least 100 qualified prospects.",
+   "ch": 12,
+   "id": "E107"
+  },
+  {
+   "fact": "Phase 2 (Days 31-60) targets 5-10 scheduled discovery calls.",
+   "quote": "Aim to schedule at least 5-10 discovery calls during this phase.",
+   "ch": 12,
+   "id": "E108"
+  },
+  {
+   "fact": "Phase 3 (Days 61-90) targets closing 2-3 deals.",
+   "quote": "The goal is to close at least 2-3 deals during this phase.",
+   "ch": 12,
+   "id": "E109"
+  },
+  {
+   "fact": "The weekly pipeline review is introduced in weeks 9-10 of the plan and is tied to Chapter 6.",
+   "quote": "Week 9-10: Weekly Pipeline Review. Implement the Weekly Pipeline Review (as discussed in Chapter 6).",
+   "ch": 12,
+   "id": "E110"
+  },
+  {
+   "fact": "Initial outreach in weeks 5-6 is tied to Relevance and Chapter 4.",
+   "quote": "using the principles of Relevance (as discussed in Chapter 4)",
+   "ch": 12,
+   "id": "E111"
+  },
+  {
+   "fact": "The follow-up cadence in weeks 7-8 is tied to Chapter 5 and the 48-hour rule.",
+   "quote": "Implement a consistent follow-up cadence (as discussed in Chapter 5). Utilize the 48-hour rule",
+   "ch": 12,
+   "id": "E112"
+  },
+  {
+   "fact": "The book names six key metrics, including Cost Per Acquisition (CPA).",
+   "quote": "Cost Per Acquisition (CPA): The cost of acquiring a new customer.",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "The recommended CRMs are HubSpot, Salesforce and Pipedrive.",
+   "quote": "(like HubSpot, Salesforce, or Pipedrive)",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "Recommended email automation tools are Mailchimp or ConvertKit.",
+   "quote": "Tools like Mailchimp or ConvertKit can help you automate your follow-up sequence.",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "The first hire should come only after the reader has closed ten customers personally.",
+   "quote": "when you’ve closed ten customers yourself, *then* you can start looking for your first hire.",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "The plan's weeks run 1-4 for Phase 1, 5-8 for Phase 2 and 9-12 for Phase 3, each phase carrying a defined deliverable.",
+   "quote": "Deliverable for Phase 3: 2-3 closed deals, a refined sales process, and a comprehensive action plan for the next 90 days.",
+   "ch": 12,
+   "id": "E117"
+  }
+ ],
+ "done": true
+}

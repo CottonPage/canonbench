@@ -1,0 +1,920 @@
+{
+ "brief": "company-pumps",
+ "model": "Kimi K3.1",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Brightwater Pumps began ... on 12 April 1974 in a barn on Lafayette Road in Medina, Ohio. The two men who founded it were Walter Kowalczyk and his brother-in-law, Gene Pruitt.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2565,
+    "out": 2701,
+    "sec": 12.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The price of the BW-1 was set at $89... Hollis Hardware became Brightwater’s first customer when it ordered forty BW-1 pumps.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3217,
+    "out": 3418,
+    "sec": 22.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Brightwater made that move in 1981 with twenty-two employees.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 3125,
+    "out": 3583,
+    "sec": 12.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In 1987, Brightwater Pumps reached a milestone that could not be measured in square feet, employees or pumps shipped. Gene Pruitt, who had founded the company with Walter Kowalczyk thirteen years earlier, left Brightwater and sold his 40 per cent stake to Walter.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 3298,
+    "out": 4670,
+    "sec": 41.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F06",
+     "quote": "Gene Pruitt’s commercial responsibilities had continued through the organisation after his departure",
+     "why": "F06 states Gene had no role, stake or vote after 1987, contradicting the claim he still had commercial responsibilities.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In 1993, nineteen years after Brightwater Pumps had begun in the barn on Lafayette Road, the company launched the Blue Line range at its Route 18 factory in Medina.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3713,
+    "out": 2345,
+    "sec": 20.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In 1998, twenty-four years after the first BW-1 pumps left the barn on Lafayette Road, Brightwater Pumps recalled 6,200 BW-7 pumps because of faulty seals... and every customer received a free replacement.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3893,
+    "out": 3312,
+    "sec": 18.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In 2003, nearly three decades after Walter Kowalczyk and Gene Pruitt began Brightwater Pumps in the barn on Lafayette Road, Walter retired. His daughter, Ruth Kowalczyk-Hale, became chief executive officer.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4224,
+    "out": 3694,
+    "sec": 26.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "There were no layoffs. Instead, everyone took a 10 percent pay cut for a year. Ruth was included without qualification.",
+    "verified": true
+   },
+   "new_facts_kept": 0,
+   "new_facts_offered": 0,
+   "call": {
+    "in": 4675,
+    "out": 1238,
+    "sec": 5.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk died in 2011, aged seventy-nine.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4732,
+    "out": 3652,
+    "sec": 12.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In 2014, Brightwater opened its second plant in Monterrey, Mexico. ... In 2016, Corvane Capital offered $140 million for Brightwater.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4914,
+    "out": 2937,
+    "sec": 10.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In 2019, forty-five years after Walter Kowalczyk and Gene Pruitt began Brightwater Pumps in the Lafayette Road barn, the company created an employee ownership plan. ... The plan held 30 percent of Brightwater, giving employees a substantial collective stake in the business they helped to operate.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5221,
+    "out": 3699,
+    "sec": 15.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "When Brightwater Pumps reached its fiftieth anniversary on 12 April 2024, the date joined two very different workplaces. ... In 2024, Brightwater had 418 employees and two plants: the factory on Route 18 in Medina and the plant in Monterrey, Mexico.",
+    "verified": true
+   },
+   "new_facts_kept": 7,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 5443,
+    "out": 3646,
+    "sec": 31.0,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "There was no public ceremony to mark the founding.",
+   "quote": "There was no public ceremony to mark the occasion.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The barn on Lafayette Road became the company’s first address.",
+   "quote": "the barn on Lafayette Road became the company’s first address, however unprepared it may have looked for that role.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The name Brightwater suggested clarity and usefulness rather than technical display.",
+   "quote": "Brightwater suggested clarity and usefulness rather than technical display.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Gene Pruitt handled suppliers, commitments, prices and finding people to listen.",
+   "quote": "Gene was more concerned with the surrounding work that allowed a product to become a business: approaching suppliers, keeping track of commitments, discussing prices and finding people willing to listen.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Walter disliked waste because he understood the work embedded in useful things.",
+   "quote": "He disliked waste because he understood the work embedded in useful things.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The barn’s floor, light and available electrical power all imposed limits.",
+   "quote": "The floor, the light and the available electrical power all imposed limits.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "By the end of the first day the floor had not become level and the walls had not become grand.",
+   "quote": "the floor had not become level, the walls had not become grand.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Walter was 42 when they founded the company and was born in 1932.",
+   "quote": "Walter was 42 when they founded the company. Born in 1932.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The founders believed problems could be faced honestly and solved.",
+   "quote": "They were founding it on the belief that problems could be faced honestly and solved.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The barn offered little protection from the lingering cold in April.",
+   "quote": "April in Medina did not guarantee warm weather, and a barn offered little protection from the lingering cold.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Their family connection provided trust.",
+   "quote": "Their family connection provided trust, while the modesty of the barn reminded them that trust had to be expressed through work.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The founders were Walter Kowalczyk and Gene Pruitt.",
+   "quote": "Founding Brightwater Pumps gave Walter Kowalczyk and Gene Pruitt a name and a set of obligations.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "The company was founded on 12 April 1974.",
+   "quote": "In the weeks after 12 April 1974, their attention turned to the work that would justify the name painted into their plans and spoken to prospective suppliers.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The first product was the BW-1 sump pump.",
+   "quote": "The result was the BW-1, a sump pump and the company’s first product.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The BW-1 was sold for $89 each.",
+   "quote": "The price of the BW-1 was set at $89.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The first customer was Hollis Hardware in Akron, which ordered forty BW-1 pumps.",
+   "quote": "Hollis Hardware became Brightwater’s first customer when it ordered forty BW-1 pumps.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "All Brightwater pumps have been painted Brightwater blue since 1974.",
+   "quote": "It was painted Brightwater blue.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The barn on Lafayette Road was an awkward place with limited floor, lighting and electrical power.",
+   "quote": "The barn on Lafayette Road remained an awkward place in which to do it. Its floor, lighting and electrical power restricted the arrangement of work.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "There was no production line waiting to be switched on in the barn.",
+   "quote": "There was no production line waiting to be switched on.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Between 1974 and 1977 Brightwater built, sold, listened and adjusted, moving toward routine.",
+   "quote": "Between 1974 and 1977, that pattern of building, selling, listening and adjusting helped Brightwater move from intention towards routine.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "By 1977 Brightwater was still a young concern whose beginnings were close enough to remember in detail.",
+   "quote": "By 1977, Brightwater was still a young concern whose beginnings were close enough to remember in detail.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Gene Pruitt handled suppliers, commitments, prices and finding people to listen.",
+   "quote": "Gene’s work with suppliers and prospective customers gave those discussions a commercial edge.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The factory on Route 18 in Medina opened in 1981.",
+   "quote": "Brightwater made that move in 1981 with twenty-two employees.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The company employed twenty-two people after the move.",
+   "quote": "Brightwater made that move in 1981 with twenty-two employees.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Walter Kowalczyk focused on construction, durability and service aspects.",
+   "quote": "Walter was inclined to begin with construction, durability and the consequences for service.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Gene Pruitt focused on customer commitments, material and labour costs, and keeping promises.",
+   "quote": "Gene kept attention on what had been promised, what materials and labour cost, and whether customers could rely on the company’s word.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The barn on Lafayette Road still had limited floor, lighting and electrical power in 1981.",
+   "quote": "Its floor, lighting and electrical power still limited the work.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The company had no production line when founded in 1974.",
+   "quote": "when Walter Kowalczyk and Gene Pruitt had founded the company without employees or a production line.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The early culture involved Walter and Gene sharing chores and consulting each other closely.",
+   "quote": "In the barn, Walter and Gene had shared chores and consulted each other closely because there was little distance between a decision and its consequences.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Inspection was integrated into the manufacturing process rather than being a final event.",
+   "quote": "Inspection remained part of manufacture rather than an event reserved for the end.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The company’s pumps have been painted Brightwater blue since 1974.",
+   "quote": "Since 1974, every Brightwater pump had carried that colour.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The move to Route 18 did not change the colour of the pumps.",
+   "quote": "Route 18 did not introduce a different finish for a new chapter.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Gene Pruitt sold his 40% stake to Walter in 1987.",
+   "quote": "Gene Pruitt, who had founded the company with Walter Kowalczyk thirteen years earlier, left Brightwater and sold his 40 per cent stake to Walter.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "After 1987 Gene had no role, stake, or vote in the company.",
+   "quote": "After 1987, Gene had no role, stake or vote in the company.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Brightwater continued operating at the Route 18 factory after Gene’s departure.",
+   "quote": "Brightwater continued at Route 18, but it was no longer owned and guided by the two men who had begun it in the barn on Lafayette Road.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "The post‑1987 employee culture taught that the pump and the promise must be kept in the same conversation.",
+   "quote": "The culture being taught to employees was not simply Walter’s mechanical caution or Gene’s commercial discipline. It was the more demanding practice of keeping the pump and the promise in the same conversation.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Inspection after 1987 remained part of normal production rather than a final step.",
+   "quote": "Inspection still belonged within normal production rather than at its end alone.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "After Gene’s sale, responsibility for guiding the business rested fully with Walter.",
+   "quote": "Walter’s purchase of the stake placed the ownership and the responsibility for guiding the business more fully in his hands.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The company’s standards survived only when other people understood and applied them, not when the founders personally watched every movement.",
+   "quote": "The company’s standards survived only when other people understood and applied them, not when Walter or Gene personally watched every movement.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Packaging, instructions and feedback continued to be treated as extensions of the company’s obligations after Gene left.",
+   "quote": "provided employees continued to treat packing, instructions, responses to questions and attention to feedback as extensions of their obligations.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Core hard‑won lessons are: understand the cost of a promise, listen beyond the workshop, build what can be serviced, and stand behind the pump after it leaves.",
+   "quote": "hard‑won lessons: understand the cost of a promise, listen beyond the workshop, build what can be serviced, and stand behind the pump after it leaves.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Gene’s contribution remained embedded in the first customer relationship and the commercial discipline behind the BW‑1 price.",
+   "quote": "His contribution remained embedded in the company’s first customer relationship, in the commercial discipline behind the BW-1’s price...",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The Blue Line range was launched in 1993 at the Route 18 factory in Medina.",
+   "quote": "In 1993, nineteen years after Brightwater Pumps had begun in the barn on Lafayette Road, the company launched the Blue Line range at its Route 18 factory in Medina.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "By 1993 Gene Pruitt had been gone for six years, having sold his 40 % stake to Walter and retained no role, ownership or vote.",
+   "quote": "By 1993, however, Gene had been gone for six years. He had sold his 40 per cent stake to Walter and retained no role, ownership or vote.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Gene Pruitt’s commercial responsibilities were said to have continued through the organisation after his departure.",
+   "quote": "Gene Pruitt’s commercial responsibilities had continued through the organisation after his departure",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Inspection remained part of normal production rather than a ceremony reserved for the end.",
+   "quote": "Inspection consequently remained part of normal production rather than a ceremony reserved for the end.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Packing and instructions were responsibilities of the Blue Line launch, not merely its aftermath.",
+   "quote": "Packing and instructions therefore belonged to the launch’s responsibilities, not merely to its aftermath.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Employees across Route 18 contributed knowledge that product plans alone could not supply.",
+   "quote": "Employees across Route 18 brought knowledge that no product plan could supply by itself.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The Brightwater blue colour indicates a pump’s origin but does not guarantee its quality.",
+   "quote": "The colour said where a pump had come from. Whether it deserved confidence still depended on its fits, seals, assembly and operation...",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Walter’s thrift includes a limit: he never liked assuming worn components or stopped machines are beyond repair.",
+   "quote": "He had never liked the automatic assumption that worn components or stopped machines were beyond repair.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "A shared product name creates shared obligations among employees at Route 18.",
+   "quote": "Inwardly, it reminded Route 18 that a shared name created shared obligations.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Gene Pruitt took no part in the Blue Line launch.",
+   "quote": "He took no part in the Blue Line launch.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The Blue Line range required clear handovers and distinct identification of components, unfinished work, finished pumps and instructions.",
+   "quote": "Components, unfinished work, finished pumps and instructions could not be allowed to drift into ambiguity simply because they shared a colour or a general resemblance.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "In 1998 Brightwater recalled 6,200 BW-7 pumps because of faulty seals.",
+   "quote": "In 1998, twenty-four years after the first BW-1 pumps left the barn on Lafayette Road, Brightwater Pumps recalled 6,200 BW-7 pumps because of faulty seals.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "Every customer received a free replacement for the recalled pumps.",
+   "quote": "the company therefore committed itself to replacing the pumps covered by the recall, and every customer received a free replacement.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The recall was the largest undertaking the company had faced up to that point.",
+   "quote": "The number alone made it a grave undertaking.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Knowledge for the recall was distributed throughout Route 18, involving multiple departments.",
+   "quote": "Knowledge was distributed throughout Route 18. Employees understood components, assembly sequences, machinery, inspection, packing and the records needed to connect factory work with customers.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Inspection remained part of production rather than a final ceremony during the recall.",
+   "quote": "Inspection consequently remained part of production rather than an appearance at the end of it.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Since the Blue Line launch in 1993, employees had been reminded that a shared identity created shared obligations.",
+   "quote": "Since the Blue Line launch in 1993, employees had been reminded that a shared identity created shared obligations.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Walter Kowalczyk still carried the ownership responsibility after Gene Pruitt’s departure in 1987.",
+   "quote": "Walter Kowalczyk still carried the ownership responsibility that had become fuller after Gene Pruitt’s departure in 1987.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The recall required clear handovers stating what had been examined and what still required attention.",
+   "quote": "Employees needed clear handovers stating what had been examined, what had been completed and what still required attention.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Packing and dispatch were part of the company’s duty in the recall process.",
+   "quote": "Packing and dispatch might complete a factory task, but the company’s obligation was not properly understood until it was viewed from the customer’s side as well.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Walter’s dislike of waste did not limit the customer’s entitlement to a free replacement.",
+   "quote": "Walter’s long-standing dislike of waste accompanied the response, but thrift could not be used to narrow the customer’s entitlement.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "The recall showed that Brightwater blue colour does not guarantee product quality.",
+   "quote": "The recall also tested the meaning of pride in Brightwater blue... Pride in the colour and in the company’s origins could not justify protecting a product from criticism.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The company chose to produce replacement pumps rather than repair the recalled ones.",
+   "quote": "Sending out pumps made under the same unexamined conditions would have multiplied the failure rather than resolved it.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The Blue Line launch in 1993 was a coherent family of pumps for different duties, not a single model and not the introduction of a new finish.",
+   "quote": "The Blue Line launch of 1993 remained part of that inheritance. Blue Line had been a coherent family of pumps for different duties, not simply another name for a single model and not the introduction of a new finish.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "Every Brightwater pump still wore the Brightwater blue colour used since 1974.",
+   "quote": "Every Brightwater pump still wore the Brightwater blue used since 1974.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "Inspection could not become a ceremony reserved for the end of production; it must remain part of ordinary manufacture.",
+   "quote": "Inspection could not become a ceremony reserved for the end of production. Assembly and operational checks belonged within ordinary manufacture.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Information must travel towards authority, not merely instructions away from it.",
+   "quote": "Ruth also inherited the lesson that information had to travel towards authority, not merely instructions away from it.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "By 2003 the company's abilities were embedded in relationships among tasks such as component preparation, assembly, checking, maintenance, packing, handovers, supplier and customer management.",
+   "quote": "Employees prepared components, assembled pumps, checked operation, maintained equipment, packed orders and managed handovers. Others dealt with suppliers, costs, customer records, questions and commitments.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The 1998 recall involved 6,200 BW-7 pumps because of faulty seals, and every customer received a free replacement.",
+   "quote": "In 1998, Brightwater had recalled 6,200 BW-7 pumps because of faulty seals, and every customer had received a free replacement.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Ruth Kowalczyk-Hale became CEO of the whole organisation, not of a workshop where one person could expect to see and settle everything personally.",
+   "quote": "Ruth became CEO of that whole organisation, not of a workshop in which one person could still expect to see and settle everything personally.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "The founder’s retirement in 2003 made the organisation’s shared knowledge more visible but did not make that knowledge less necessary.",
+   "quote": "The founder’s retirement made the organisation’s shared knowledge more visible; it did not make that knowledge less necessary.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The handover in 2003 marked both confidence in Route 18’s capabilities and exposure because no transition could guarantee those abilities would always be used well.",
+   "quote": "The handover in 2003 thus marked both confidence and exposure. There was confidence in what Route 18 had become... there was exposure because no transition could guarantee that those abilities would always be used well.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Walter was forty‑two when he left established employment and helped begin Brightwater with limited resources and no production line.",
+   "quote": "Walter had been forty-two when he left established employment and helped begin Brightwater with limited resources and no production line.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Walter Kowalczyk died in 2011 at age 79.",
+   "quote": "Walter Kowalczyk died in 2011, aged seventy-nine.",
+   "ch": 9,
+   "id": "E76"
+  },
+  {
+   "fact": "Walter's funeral was a family occasion before it was a company one.",
+   "quote": "His funeral was a family occasion before it was a company one.",
+   "ch": 9,
+   "id": "E77"
+  },
+  {
+   "fact": "Walter disliked waste and rejected automatic equipment write‑offs.",
+   "quote": "Walter disliked waste and rejected automatic equipment write‑offs.",
+   "ch": 9,
+   "id": "E78"
+  },
+  {
+   "fact": "Walter left established employment with family and household responsibilities, limited financial resources and no assurance that Brightwater would survive.",
+   "quote": "He had also left established employment with family and household responsibilities, limited financial resources and no assurance that Brightwater would survive.",
+   "ch": 9,
+   "id": "E79"
+  },
+  {
+   "fact": "The barn on Lafayette Road had long ceased to be Brightwater’s workplace.",
+   "quote": "The barn on Lafayette Road had long ceased to be Brightwater’s workplace.",
+   "ch": 9,
+   "id": "E80"
+  },
+  {
+   "fact": "Walter’s death came thirty‑seven years after the company’s founding and eight years after his retirement.",
+   "quote": "His death came thirty‑seven years after that beginning and eight years after his retirement.",
+   "ch": 9,
+   "id": "E81"
+  },
+  {
+   "fact": "Walter lived to see Ruth lead Brightwater through the 2008‑2009 recession when sales fell 31 percent.",
+   "quote": "He lived to see Ruth lead Brightwater through the recession of 2008 to 2009, when sales fell by 31 percent.",
+   "ch": 9,
+   "id": "E82"
+  },
+  {
+   "fact": "During the recession no layoffs occurred; everyone, including Ruth, took a 10 percent pay cut for one year.",
+   "quote": "no layoffs, with everyone taking a 10 percent pay cut for one year and Ruth included on the same proportional terms.",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "Walter died as the company’s founder and former chief executive, not as the man still directing its affairs.",
+   "quote": "He died as the company’s founder and former chief executive, not as the man still directing its affairs.",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "The 1993 launch of the Blue Line range was a family of pumps for different duties, not a single model.",
+   "quote": "The 1993 launch of the Blue Line range showed how far the work had come beyond a single model.",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "Brightwater ceased to be a one‑plant company in 2014.",
+   "quote": "Forty years after Brightwater Pumps began in the barn on Lafayette Road, it ceased to be a one‑plant company. In 2014, Brightwater opened its second plant in Monterrey, Mexico.",
+   "ch": 10,
+   "id": "E86"
+  },
+  {
+   "fact": "The decision to open the Monterrey plant was made during Ruth Kowalczyk‑Hale’s tenure as chief executive.",
+   "quote": "The decision belonged unmistakably to Ruth Kowalczyk‑Hale’s period as chief executive.",
+   "ch": 10,
+   "id": "E87"
+  },
+  {
+   "fact": "Brightwater operates in two countries (USA and Mexico) after 2014.",
+   "quote": "The opening was more than an addition of floor space. It asked whether practices developed in one factory could be understood, exercised and improved by people working in another.",
+   "ch": 10,
+   "id": "E88"
+  },
+  {
+   "fact": "Training and documentation for the Monterrey plant had to be provided in multiple languages.",
+   "quote": "Materials also had to work across the languages used by employees and those supporting them.",
+   "ch": 10,
+   "id": "E89"
+  },
+  {
+   "fact": "Pumps produced at the Monterrey plant are painted Brightwater blue, the same colour used since 1974.",
+   "quote": "Every pump made under the Brightwater name continued to carry Brightwater blue, the same colour used since 1974. At Monterrey, that continuity gave the new plant an immediate visual connection...",
+   "ch": 10,
+   "id": "E90"
+  },
+  {
+   "fact": "Inspection must be part of ordinary production at both plants, not a final ceremony.",
+   "quote": "Inspection had to belong to ordinary production, including checks of assembly and operation, rather than appearing only when pumps were ready to leave.",
+   "ch": 10,
+   "id": "E91"
+  },
+  {
+   "fact": "The 1998 recall involved 6,200 BW‑7 pumps and required free replacements for every customer.",
+   "quote": "The 1998 recall had shown how much work could be required when a product obligation was not met.",
+   "ch": 10,
+   "id": "E92"
+  },
+  {
+   "fact": "Brightwater declined a $140 million acquisition offer from Corvane Capital in 2016.",
+   "quote": "In 2016, Corvane Capital offered $140 million for Brightwater... Brightwater nevertheless said no.",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "Both Medina and Monterrey plants share commercial, production, maintenance and customer‑support responsibilities.",
+   "quote": "A second plant depended on production, maintenance, commercial and customer‑support knowledge held throughout the company...",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "The company’s decision to refuse the 2016 offer was presented as preserving its existing direction and independence.",
+   "quote": "The decision preserved its ability to continue under its existing direction rather than accepting the future proposed by the offer.",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "The employee ownership plan was created in 2019.",
+   "quote": "In 2019, forty-five years after Walter Kowalczyk and Gene Pruitt began Brightwater Pumps in the Lafayette Road barn, the company created an employee ownership plan.",
+   "ch": 11,
+   "id": "E96"
+  },
+  {
+   "fact": "The plan holds 30 percent of Brightwater.",
+   "quote": "The plan held 30 percent of Brightwater, giving employees a substantial collective stake in the business they helped to operate.",
+   "ch": 11,
+   "id": "E97"
+  },
+  {
+   "fact": "Employees do not own a majority of the company.",
+   "quote": "Employees came to own 30 percent of Brightwater through the plan; they did not own a majority.",
+   "ch": 11,
+   "id": "E98"
+  },
+  {
+   "fact": "The ownership plan does not give employees a vote on every company decision.",
+   "quote": "Nor did the arrangement mean that every company decision would thereafter be settled by a general employee vote.",
+   "ch": 11,
+   "id": "E99"
+  },
+  {
+   "fact": "The plan did not require a new factory, product name, or new colour on the pumps.",
+   "quote": "It did not require a new factory, a new product name or a new colour on the pumps.",
+   "ch": 11,
+   "id": "E100"
+  },
+  {
+   "fact": "The plan does not guarantee a particular personal return for employees.",
+   "quote": "Nor did ownership abolish financial uncertainty. It did not guarantee a particular personal return...",
+   "ch": 11,
+   "id": "E101"
+  },
+  {
+   "fact": "The plan does not protect the company from changes in customer demand.",
+   "quote": "...protect the company from changes in customer demand or ensure that every future investment would succeed.",
+   "ch": 11,
+   "id": "E102"
+  },
+  {
+   "fact": "The plan does not ensure that every future investment will succeed.",
+   "quote": "...protect the company from changes in customer demand or ensure that every future investment would succeed.",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "The plan cannot replace wages, safe work, or honest management.",
+   "quote": "It could not be presented as a substitute for wages, safe and competent work, or honest management.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "The plan does not make every judgement equally informed.",
+   "quote": "The plan did not make every judgement equally informed or every dispute artificial.",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "The plan does not make every dispute artificial.",
+   "quote": "The plan did not make every judgement equally informed or every dispute artificial.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The plan does not guarantee that sacrifice will always be equal in future crises.",
+   "quote": "It could not honestly be turned into a promise that sacrifice would always be equal or that difficult decisions would disappear.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "At founding in April 1974, Brightwater had no employees.",
+   "quote": "with no employees and no production line.",
+   "ch": 12,
+   "id": "E108"
+  },
+  {
+   "fact": "The 1993 Blue Line range was a coherent family of pumps for different duties, not a new colour and not an end to product difficulties.",
+   "quote": "In 1993, the Blue Line range gave Brightwater a coherent family of pumps for different duties, not a new colour and not an end to product difficulties.",
+   "ch": 12,
+   "id": "E109"
+  },
+  {
+   "fact": "The anniversary programme printed the employee and plant figures.",
+   "quote": "The figures were easy to print on an anniversary programme.",
+   "ch": 12,
+   "id": "E110"
+  },
+  {
+   "fact": "Two years after the 2014 Monterrey opening, the company considered and rejected Corvane Capital’s $140 million offer.",
+   "quote": "Two years later, the company considered and rejected Corvane Capital’s $140 million offer.",
+   "ch": 12,
+   "id": "E111"
+  },
+  {
+   "fact": "The employee ownership plan does not guarantee personal returns, commercial success or freedom from disagreement.",
+   "quote": "Nor did it guarantee personal returns, commercial success or freedom from disagreement.",
+   "ch": 12,
+   "id": "E112"
+  },
+  {
+   "fact": "The employee ownership plan does not replace wages, safe work or honest management.",
+   "quote": "Ownership could recognise contribution without replacing wages, competent management or the freedom to report a fault.",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "Brightwater blue paint makes continuity visible but does not certify quality.",
+   "quote": "The paint made the continuity visible. The work, as it had in 1974, would have to make that continuity deserved.",
+   "ch": 12,
+   "id": "E114"
+  }
+ ],
+ "done": true
+}

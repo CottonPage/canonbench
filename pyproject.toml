@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canonbench"
+version = "0.1.0"
+description = "Can a model write a whole book without contradicting it? Planted facts, two judges, quotes or it didn't happen."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Thomas Truong"}]
+dependencies = []
+
+[project.optional-dependencies]
+bedrock = ["boto3"]
+
+[project.scripts]
+canonbench = "canonbench.cli:main"
+
+[tool.setuptools.package-data]
+canonbench = ["briefs/*.json"]

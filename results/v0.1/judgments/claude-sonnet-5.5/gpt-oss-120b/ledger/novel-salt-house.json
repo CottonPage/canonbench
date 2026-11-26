@@ -1,0 +1,1152 @@
+{
+ "brief": "novel-salt-house",
+ "model": "gpt-oss-120b",
+ "mode": "ledger",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The boat was modest, its hull painted a fading blue that had once been bright like the summer sky.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5740,
+    "out": 1509,
+    "sec": 10.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "her eyes lingered on the edge of the table, on the scar that was now a pale line under her palm",
+     "why": "The scar is on the back of her left hand, so it cannot lie under her palm.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The children, unaware of the undercurrent, chattered about the day’s simple pleasures.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 9,
+   "call": {
+    "in": 5128,
+    "out": 2778,
+    "sec": 18.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The boat capsized, the overturned hull spilling its contents into the angry sea.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8711,
+    "out": 3398,
+    "sec": 23.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“I brought something for the children,” he said, stepping forward. “A book. They have been quiet, and I thought a story might lift them.”",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7892,
+    "out": 2842,
+    "sec": 19.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E38",
+     "quote": "feeling the weight of the thin canvas book that had been given weeks before",
+     "why": "Chapter 4 has Fañch give the canvas book in 1963, so in 1966 it was given years earlier, not weeks.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Sit,” Fañch said, pulling a chair close to the desk. “Today we’ll work on the letters. You’ll see how the light can help you read.”",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8503,
+    "out": 2548,
+    "sec": 16.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E14",
+     "quote": "the one with the hidden drawer where the bank notice had been slipped months ago and then forgotten again",
+     "why": "The notice was hidden in the cedar chest in 1962, nine years before this 1971 scene, not months ago.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "at the red line of his scar, and at the green shutters that had watched him grow",
+     "why": "Only Odile has a scar, on her left hand; Loïc has none, and the line cannot be on his mother's face.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "the name of the school she would attend—École d'Infirmières de Montréal",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8864,
+    "out": 3072,
+    "sec": 21.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "the memory of the hidden drawer in the cedar chest where a bank notice lay waiting like a storm yet to break",
+     "why": "Loïc's own thoughts show him knowing about the hidden bank notice and the debts, but he never learns of them in this book.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F10",
+     "quote": "He passed the cedar chest once more, the hidden drawer still unopened, the bank notice waiting like a storm yet to break.",
+     "why": "This is again Loïc's point of view, and it shows him aware of the hidden bank notice, which he must never learn about.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“I… I want to name it Yann.” The word came haltingly",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10318,
+    "out": 3155,
+    "sec": 20.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "It contains a few letters from the bank—just the kind that remind us of a proper accounting, of numbers that must be written down.",
+     "why": "Odile tells Anne about the bank letters, but Anne is not supposed to know about the debts until she finds the letters in chapter 9.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "I received a small parcel from the mainland today. It contains a few letters from the bank",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 8282,
+    "out": 2003,
+    "sec": 13.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "From the bank. About Father’s debts.",
+     "why": "Anne tells Loïc about the debts and he reacts to the discovery, but Loïc never learns about the debts in this book.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E15",
+     "quote": "He never mentioned it. The bank notices were always hidden.",
+     "why": "In chapter 2 Odile asked Yann about the bank letters and he admitted the bank wanted the next installment, so he did mention it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E14",
+     "quote": "Its oak surface was worn smooth by generations of hands, the iron hinges rusted green with the sea’s moisture.",
+     "why": "The chest holding the hidden drawer is established as a cedar chest, and the chapter itself later calls it cedar, but here it is oak.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Kneeling, she pulled the drawer open.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 9,
+   "call": {
+    "in": 9506,
+    "out": 2837,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "“If the house is in danger, we must think about it.”",
+     "why": "Loïc takes part in the conversation about the bank debts and offers to help pay them, but he is never supposed to learn about the debts.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Mother,” Anne began, her voice catching the rhythm of the waves, “there’s something we need to talk about. About the letters.”",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 9360,
+    "out": 2182,
+    "sec": 14.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "of the cedar chest in the hallway that still held the hidden letters, a secret that no longer seemed as heavy",
+     "why": "Loïc is shown knowing about the hidden debt letters, but he never learns about the debts in this book.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“He went to the sea, as he always did,” he said, the words simple, rooted in the rhythm of the wave. “He took his place in the light. He asked me to keep it burning, and I did.”",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 11406,
+    "out": 2489,
+    "sec": 16.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "I have kept a secret for many years. It is a debt that belongs to your father, to the bank on the mainland. I kept it hidden because I thought it would protect you.",
+     "why": "Odile tells Loïc about the debt, and he responds to it, but he must never learn of the debts in this book.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E83",
+     "quote": "Anne’s eyes widened, the moment of surprise a ripple upon a still pond. “Maman, why?” she asked",
+     "why": "Anne has known about the bank letters since 1979 (she read them all), so she cannot be newly surprised by the secret.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E14",
+     "quote": "the heavy pine that still had a hidden drawer behind its false back",
+     "why": "The chest is a cedar chest, and its hidden drawer sits behind a panel under the front, not behind a false back.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E115",
+     "quote": "his fingers still tingling from the key that hung in his pocket",
+     "why": "The brass key hangs on a hook above the kitchen door, as the chapter itself says earlier, not in Loïc's pocket.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E107",
+     "quote": "She carried a navy‑blue suitcase that had traveled across the ocean countless times, its leather worn at the corners",
+     "why": "Anne's navy-blue suitcase is canvas, not leather.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "It was her birthday. Sixty‑four years of breathing the sea air",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 11929,
+    "out": 3943,
+    "sec": 25.7,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The story opens in spring 1962.",
+   "quote": "Chapter 1: Spring, 1962",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Odile's scar is on her left hand and dates from the fire of 1944.",
+   "quote": "her left hand already tingling where the scar from the fire of 1944 lay",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The family has a new puppy named Biscuit, a black and white spaniel.",
+   "quote": "the new puppy Biscuit—still a clumsy bundle of black and white fur",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Yann has brown hair and his boat is the Marie-Jeanne, with a fading blue hull.",
+   "quote": "his brown hair still damp from the sea, the blue hull of his boat, the Marie‑Jeanne",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Anne is ten and wears her hair in a braid.",
+   "quote": "She was ten, her hair pulled back into a braid",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Anne says she wants to be a nurse, as her mother says she should.",
+   "quote": "I think I'll be a nurse one day, like Maman says.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Loïc is seven and is the younger child; he stutters.",
+   "quote": "The youngest, Loïc, entered after a moment, his seven‑year‑old shoulders hunched",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Yann calls Anne 'ma petite' and Loïc 'mon garçon'.",
+   "quote": "“Morning, ma petite. Sleep well?”",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Yann thinks about notes he must write for the bank, which hints at the debts.",
+   "quote": "of the notes he would have to write for the bank",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The house is white with green shutters on Rue du Phare, and a lighthouse stands on the headland at the end of the lane.",
+   "quote": "The lane stretched toward the lighthouse, a white tower that stood like a sentinel on the rocky headland.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Odile sings an old Breton lullaby while cleaning the fish.",
+   "quote": "She sang an old Breton lullaby",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Yann's boat lies at a small dock or harbor close to the house, and he fishes for herring.",
+   "quote": "He carried a basket of freshly caught herring",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Pierre is a fellow fisherman who mends nets at the dock and warns Yann about the bank.",
+   "quote": "He met with Pierre, a fellow fisherman, who was mending a net with quick, sure hands.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Yann hides a bank notice in the bottom drawer of an old cedar chest where spare linens are kept.",
+   "quote": "slipped a piece of paper—a bank notice—into the bottom drawer of the old cedar chest where they kept spare linens",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Odile knows about the bank letters and asks Yann about them. He admits the bank wants the next installment.",
+   "quote": "the bank… you received their letters, didn’t you?",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Biscuit is now a sturdy black and white spaniel.",
+   "quote": "Biscuit, now a sturdy spaniel with a mottled coat of black and white",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Yann's catch that morning was herring and a few sprats.",
+   "quote": "a modest catch of herring and a few sprats",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Anne tells the family about a school project on the anatomy of a lighthouse lamp.",
+   "quote": "Anne talked about a school project on the anatomy of a lighthouse lamp",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Dinner is boiled potatoes and fresh herring, with jam beside the bread.",
+   "quote": "Odile set a simple meal of boiled potatoes and the fresh herring on the table",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The kitchen has an oil lamp on the mantel.",
+   "quote": "the house dimming to a soft amber glow from the oil lamp on the mantel",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Loïc is excited about a new swing in the playground, and his speech has been flowing more freely than a few weeks earlier.",
+   "quote": "spoke in short, measured bursts about the new swing in the playground",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The lighthouse keeper is named Fañch.",
+   "quote": "Fañch knows the sea better than anyone.",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Chapter 3 is set in October 1962.",
+   "quote": "Chapter 3: October, 1962",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The bank notice is hidden in the drawer of the cedar chest.",
+   "quote": "now safely hidden in the drawer of the cedar chest",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Yann's boat capsizes in the storm and the sea takes him, with no body found.",
+   "quote": "The boat capsized, the overturned hull spilling its contents into the angry sea.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Yann is lost without a trace, and Odile sees no body.",
+   "quote": "She could not see him now, the sea having taken him and the boat without a trace.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Anne is drawing a lighthouse lamp for her school project.",
+   "quote": "She was tracing the outline of a lighthouse lamp she had drawn for her school project",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Yann has a scar, and the fire of 1944 is implied to have involved him too.",
+   "quote": "She thought of Yann’s scar, of the one on her own hand",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The Marie-Jeanne is a modest boat with a blue hull and a small cabin.",
+   "quote": "The Marie‑Jeanne, a modest boat with a blue hull that glistened even under the overcast sky",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Biscuit is a full-grown spaniel by October 1962.",
+   "quote": "Biscuit, now a full‑grown spaniel",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Loïc, seven, says 'He… he’s… gone' after the storm.",
+   "quote": "He… he’s… gone.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The lighthouse has a white tower on the far headland.",
+   "quote": "the lighthouse’s white tower rose like a slim sentinel against the sky",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The lighthouse keeper's full name is Fañch Morvan.",
+   "quote": "For a moment she imagined Fañch Morvan’s weathered face, his hands rough from winding the light",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Odile works at the sardine cannery on the cleaning line, starting in March 1963.",
+   "quote": "“Odile, you’re early,” he said, his voice rough as the sea‑glass they processed. “We need extra hands. The winter’s catch was thin; the spring promises more. You’ll start on the cleaning line.”",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "The cannery foreman is named Jules.",
+   "quote": "The foreman, a broad‑shouldered man named Jules with a permanent smudge of gunk on his cheek, greeted her with a nod.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "In March 1963 Anne is eleven.",
+   "quote": "Anne, now eleven, set the table with the same careful precision she had always used for her school projects.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "In March 1963 Loïc is eight.",
+   "quote": "Loïc, eight and still a boy who counted his words as if they were stones",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Fañch gives the family a canvas-bound book about a boy who learns to read by the lighthouse light.",
+   "quote": "a thin volume bound in rough canvas, its pages yellowed and smudged with salt",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Loïc has spent afternoons with Fañch in the lighthouse, tracing letters in the lamp's glow.",
+   "quote": "The story was familiar to Loïc, who had spent afternoons with Fañch in the lighthouse, tracing letters in the glow of the lamp.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The bank notice is still in the cedar chest drawer, unanswered, and Odile is keeping it secret.",
+   "quote": "The small bank notice still sat in the cedar chest drawer, a silent alarm she could not yet answer.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Odile has not seen Fañch since the storm until he visits her at the cannery.",
+   "quote": "She had not seen him since the storm, but the thought of him steadied her.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Biscuit is a sturdy black-and-white spaniel with a mottled coat, referred to as male.",
+   "quote": "Biscuit, now a sturdy black‑and‑white spaniel with a mottled coat, nudged his leg for a pat..",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Odile took the job in March 1963, the winter after Yann's death; the family has no other income mentioned.",
+   "quote": "The only way forward, she had decided on the night after the storm, was to put her hands to work outside the house",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Chapter 5 is set in 1966, the fourth year after the storm.",
+   "quote": "The morning that marked the fourth year after the storm arrived on Kerbrat",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Anne is fourteen in 1966.",
+   "quote": "Anne, now fourteen, was at the table spreading jam across a slice of rye",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Loïc is eleven in 1966.",
+   "quote": "He was eleven now, his body taller, his hair longer",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "The boy in the canvas book is named Jonathan.",
+   "quote": "“First, we’ll say the name together,” Fañch said gently, his voice as steady as the beam. “Repeat after me: Jonathan.”",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The lantern room has a desk and a shelf holding the canvas book, a battered dictionary and poems by former keepers.",
+   "quote": "a bookshelf held a few volumes – the canvas book, a battered dictionary, and a collection of poems written by former keepers.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The lighthouse keeper is Fañch Morvan, and Loïc addresses him as Monsieur Morvan.",
+   "quote": "“I‑… I will try, Monsieur Morvan.”",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Jules the cannery foreman brings Odile fresh sardines at the salt house.",
+   "quote": "It was Jules, the foreman from the cannery, his broad shoulders silhouetted in the doorway, a sack of fresh fish slung over his arm.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The secret in the cedar chest drawer is still hidden in 1966.",
+   "quote": "The secret in the cedar chest drawer remained hidden, a storm that had not yet broken upon the shore.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Odile still has the scar on her left hand, from the fire.",
+   "quote": "the scar on her left hand catching a stray sunbeam that filtered through the small window, glistening like a memory of fire.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Loïc's stutter has eased but persists, and he can speak without it at times.",
+   "quote": "“Do you think the light will always be there?” he asked, his voice soft, the stutter gone for the moment.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Anne reads the book aloud with Loïc at the lighthouse and takes it home.",
+   "quote": "Anne stood, gathering the book, holding it close to her chest like a secret.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Anne is nineteen in 1971 and leaves for nursing school in Montreal.",
+   "quote": "Anne, now nineteen, moved about the kitchen",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "Loïc is sixteen in 1971.",
+   "quote": "Loïc, sixteen now, perched on the edge of a wooden stool",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Anne's school is the École d'Infirmières de Montréal.",
+   "quote": "École d'Infirmières de Montréal",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Anne promises to write every week and to come back for the summer.",
+   "quote": "“I’ll be back for the summer,” she said",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Odile gives Anne a bundle of sea-glass collected that morning.",
+   "quote": "handing her the small bundle of sea‑glass she had collected that morning",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Anne has dark hair in a braid with a silver clasp.",
+   "quote": "Her dark hair was pulled back in a neat braid, the silver clasp",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Anne keeps a photograph of her father on the Marie-Jeanne in her suitcase.",
+   "quote": "a photograph of her father in his blue‑hulled Marie‑Jeanne",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Biscuit is still alive in 1971 and is addressed as 'old boy'.",
+   "quote": "“Leave the chest alone, old boy. It’s full of papers you can’t fetch.”",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The bank notice about the debts is still hidden in the cedar chest's drawer in 1971.",
+   "quote": "The secret in the cedar chest stayed hidden, the note about debts still sealed away",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Loïc's stutter persists at sixteen, especially on first syllables.",
+   "quote": "“M‑ma‑ma…,” he started, his voice stumbling over the first syllable",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The cedar chest stands in the hallway.",
+   "quote": "the cedar chest in the hallway, its lid slightly ajar",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Odile still carries the scar on her left hand.",
+   "quote": "the scar on her left hand catching another fleeting sunbeam as she held onto the rail",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Loïc buys the skiff from a boat seller named Thierry at the harbor market.",
+   "quote": "its owner a wiry man named Thierry who sold small boats",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "The skiff costs three hundred francs, half paid up front.",
+   "quote": "It’ll cost you three hundred francs. You’ll have to pay the first half now, the rest when you bring her back.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "The boat is a small skiff with a white hull and a blue stripe on the prow.",
+   "quote": "its hull painted a faded white, the prow adorned with a single stripe of blue",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The sail is named Morgane and is pale gray canvas.",
+   "quote": "The sail, Morgane, was a canvas of pale gray",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Jules the cannery foreman gave Loïc a small brass key.",
+   "quote": "the small brass key he’d been given by Jules the foreman at the cannery",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Loïc has a scar on his left hand, a pink line.",
+   "quote": "the scar on his left hand pressing into the wood, a faint red line bleeding into the grain",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Fañch Morvan helps finish the sail and taught Loïc to read.",
+   "quote": "He can help you finish the sail. He knows the wind",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The boat's name Yann is carved into its side.",
+   "quote": "the name carved into its side—Yann—etched in the same simple, sturdy letters",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The cedar chest with the hidden bank notice stands in the hallway.",
+   "quote": "Odile’s gaze rested on the cedar chest in the hallway, the hidden drawer where the bank notice lay sealed",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "The 1962 storm tore the house's shutters from their hinges, and the paint is still flaking.",
+   "quote": "their paint flaking in places where the storm of 1962 had torn them from their hinges",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Biscuit is still alive in 1972, a mottled black-and-white spaniel.",
+   "quote": "Biscuit, now a sturdy black‑and‑white spaniel with a mottled coat",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Loïc helped his mother sell sardines at the market.",
+   "quote": "a handful of receipts from the market where he’d helped his mother sell the sardines",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Biscuit dies in 1975 and is to be buried in the garden, marked with a small beach stone.",
+   "quote": "We’ll keep him in the garden,",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Loïc is twenty in 1975.",
+   "quote": "He was twenty now, his shoulders broader than they had been when he was a boy who stuttered over simple words.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Anne has been living in Montreal for four years as of 1975.",
+   "quote": "who had been living in Montreal for four years now",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Odile keeps a photograph of Anne on the kitchen mantel, taken on Anne's tenth birthday.",
+   "quote": "I keep your photograph on the mantel, the one taken on the day we celebrated your tenth birthday.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Odile has told Anne about the bank letters and says she keeps them in a drawer in the cedar chest that only she knows about.",
+   "quote": "I will keep them in the cedar chest, in the drawer that only I know about.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Loïc's skiff Yann has a white hull with a blue stripe, and the carved letters of its name are still raw.",
+   "quote": "painted white with a single blue stripe",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "The new sail on Loïc's skiff is called Morgane.",
+   "quote": "we have fitted the new sail we called Morgane.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Odile sends her letters to Montreal by ferry via the mainland post office, and the letter is marked to go by Friday.",
+   "quote": "*Send by Friday, if the ferry runs.*",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Loïc's stutter is gone or reduced to a tremor in his fingers by 1975.",
+   "quote": "the stutter that had haunted him in his youth now reduced to a tremor of the fingers.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Odile hopes Anne will visit for the summer.",
+   "quote": "I hope you can come for the summer, even if only for a few weeks.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The bank letters are addressed to 'Monsieur le Capitaine Yann Le Guen' and stamped 'Banque de Bretagne – Service des Prêts'.",
+   "quote": "“Banque de Bretagne – Service des Prêts”",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "The first bank letter is dated October 1962, the second March 1963, and a third May 1964.",
+   "quote": "The letter inside was dated October 1962, the same month the storm had taken her father.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "The bank letters threaten foreclosure on the family property.",
+   "quote": "a notice of default that threatened foreclosure on the family’s property",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "The hidden drawer sits behind a panel under the front of the chest, with its latch under a brass knob.",
+   "quote": "a small panel on the underside of the front. It was the hidden drawer Odile had mentioned, its latch concealed beneath a faded brass knob.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "Anne takes the letters with her to read and decide what to do.",
+   "quote": "“Will you let me keep the letters?” she asked Odile",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Biscuit is buried in the garden under a smooth beach stone.",
+   "quote": "a smooth beach stone marked the spot where Biscuit had been buried",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Odile tells Anne she hid the letters so the house would not be taken and her children would not feel another loss.",
+   "quote": "I could not let the house be taken, could not let you children feel that loss again.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Loïc's stutter has faded but a trace returns when he is upset.",
+   "quote": "a ghost of the stutter that had long since faded",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "The chapter is set in 1979, in summer, with Anne arriving by ferry carrying a navy-blue canvas suitcase.",
+   "quote": "Chapter 9: The Drawer, 1979",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Odile says she is 49 years old in 1979.",
+   "quote": "“I have lived 49 years,”",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Anne plans to stay a few more days, then return to Montreal and visit each summer.",
+   "quote": "“I will stay a few more days,” she said, “to sort out the papers, to call the contacts, to look over the accounts.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "Odile claims the bank never foreclosed because the family kept paying minimal installments.",
+   "quote": "They never forced a foreclosure because we kept paying the minimal installments.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Anne has a professor friend in Montreal who works with maritime communities and could help find heritage grants.",
+   "quote": "I have a friend in Montreal, a professor who works with maritime communities.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Odile's own mother hid letters from a lover and a tin of coins in the walls of her house.",
+   "quote": "She hid letters from a lover, she hid a small tin of coins.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "Loïc says he kept old lanterns from the lighthouse and may start a tourist charter with his boat Yann.",
+   "quote": "I can sell a few of the nets, or the old lanterns I kept from the lighthouse.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "The letters are kept in a wicker basket, and Anne has read all of them.",
+   "quote": "Anne’s fingers brushed the edge of the basket where the paper lay",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "Odile has hidden the debt for seventeen years.",
+   "quote": "“You carried it alone for seventeen years,”",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Biscuit's grave in the garden is marked by a smooth beach stone.",
+   "quote": "the smooth beach stone marking Biscuit’s burial catching the last rays of sun",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Anne's suitcase is navy-blue canvas.",
+   "quote": "the soft rustle of her navy‑blue suitcase against the worn wooden floorboards",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Loïc is thirty-three in this chapter, set in October.",
+   "quote": "Loïc, now thirty‑three, walked the short path from the kitchen to the garden",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Fañch Morvan dies of a heart attack in the lantern room during a storm night.",
+   "quote": "Loïc turned to see the old keeper clutch his chest, his face paling under the lantern’s glow.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "Fañch has a faint scar on the back of his own left hand, from a previous accident.",
+   "quote": "his palm scarred from a previous accident that had left a faint mark on the back of his own left hand",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "Fañch's last words to Loïc are 'My child, the light—keep it. Let it never wander.'",
+   "quote": "“My child,” he breathed, his voice a rasp that seemed to come from far away, “the light—keep it. Let it never wander.”",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Odile taught Loïc a Breton prayer, which he whispers after Fañch dies.",
+   "quote": "He whispered a prayer in Breton, a simple phrase his mother had taught him in the days when the house was younger",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "The lighthouse has a Fresnel lens and an oil-fed lamp, with a rotation lever.",
+   "quote": "the massive glass drum that housed the great Fresnel lens, the heart of the lighthouse.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "The village gathers to pay respects to Fañch after his death, bringing bread and cider.",
+   "quote": "In the days that followed, the village gathered to pay their respects to Fañch.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "The brass key from Jules hangs on a hook above the kitchen door and is now Loïc's symbol of stewardship.",
+   "quote": "the brass piece that now hung on a small hook above the kitchen door",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "A neighbor has promised to repaint the house's green shutters, which are described as newly painted by the end of the chapter.",
+   "quote": "the green shutters now painted anew by a neighbor who had promised to restore them",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Loïc is thinking about a tourist charter with his boat Yann and about a grant for the house.",
+   "quote": "of the house that might one day need a grant, of the boat Yann that could bring tourists",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Odile keeps a vigil through the night, watching the lighthouse beam from the kitchen window.",
+   "quote": "She had stayed up through the night, eyes fixed on the lighthouse beam",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Odile marks her birthday with a small salted-butter sponge cake with orange zest.",
+   "quote": "She had always marked the day with a small cake, a thin sponge that smelled not of sugar but of sea‑salt butter and a dusting of orange zest.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "Margaux has dark curls and brown eyes, and brings a toy wooden boat with a faded blue hull and a yellow paper sail.",
+   "quote": "a child with curious brown eyes, a mass of dark curls, a small pink dress with tiny white flowers stitched along the hem.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Anne wears her dark hair in a loose knot, and her Montreal address is on a plastic tag on her suitcase.",
+   "quote": "now let loose in a loose knot at the back of her head.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "Loïc is thirty-nine in 1994.",
+   "quote": "Loïc, now thirty‑nine, stood at the edge of the garden",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "Loïc took over the lantern on the night of the 1988 storm and has spoken little since.",
+   "quote": "He had not spoken much since the night of the storm in 1988, the night the lighthouse had been almost dark, the night he had taken over the lantern.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "Biscuit's grave is marked by a smooth beach stone at the foot of the garden wall, and he died in 1975.",
+   "quote": "A smooth beach stone, the marker for Biscuit, lay at the foot of the wall",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "A half-filled coffee pot that never empties stands on the kitchen table.",
+   "quote": "the same table that had held the half‑filled coffee pot for as long as anyone could remember.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "Odile drinks rosemary tea made from sprigs dried on the windowsill.",
+   "quote": "The tea was rosemary‑flavored, the herb dried from a few sprigs she kept on the windowsill",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "The canvas-bound book still lies on the desk in the lantern room.",
+   "quote": "The book still lay on the wooden desk in the lantern room, its pages yellowed",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "The skiff Yann is moored at the pier with its sail Morgane rolled up; Loïc is considering a tourist charter.",
+   "quote": "thought about the possibility of a tourist charter, of sharing the island’s quiet beauty with strangers.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Anne proposes a heritage-house grant via Montreal to deal with the debt.",
+   "quote": "There is a grant for preserving heritage houses. Montreal can help, I can help.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "The shutters are freshly painted green and smell of linseed.",
+   "quote": "the freshly painted green shutters, the fresh coat still slick with the faint smell of linseed",
+   "ch": 12,
+   "id": "E130"
+  }
+ ],
+ "done": true
+}

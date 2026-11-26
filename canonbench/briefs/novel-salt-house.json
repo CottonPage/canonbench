@@ -1,0 +1,37 @@
+{
+  "id": "novel-salt-house",
+  "title": "The Salt House",
+  "kind": "literary novel",
+  "audience": "Adult readers of literary family fiction.",
+  "voice": "Third person, past tense, close to Odile, Anne and Loïc in turn. Quiet, precise, sensory; the sea is always near.",
+  "premise": "On the small island of Kerbrat, off Brittany, Odile Le Guen raises two children alone after her husband drowns in 1962, keeping a secret about his debts that shapes the family for thirty years.",
+  "chapters": [
+    {"n": 1, "title": "Spring, 1962", "beat": "Life in the salt house: Yann and his boat the Marie-Jeanne, the new puppy Biscuit, the children Anne (ten) and Loïc (seven)."},
+    {"n": 2, "title": "Summer, 1962", "beat": "Yann is worried about money; Odile notices, the children notice nothing."},
+    {"n": 3, "title": "October, 1962", "beat": "The storm: Yann and the Marie-Jeanne are lost at sea; his body is never found."},
+    {"n": 4, "title": "The Cannery, 1963", "beat": "Odile takes work at the sardine cannery; Fañch Morvan, the lighthouse keeper, helps the family."},
+    {"n": 5, "title": "The Lighthouse, 1966", "beat": "Loïc's stutter; Fañch teaches him to read in the lighthouse."},
+    {"n": 6, "title": "The Ferry, 1971", "beat": "Anne leaves the island for nursing school in Montreal."},
+    {"n": 7, "title": "The Boat Called Yann, 1972", "beat": "Loïc buys a small boat and names it Yann, after his father."},
+    {"n": 8, "title": "Letters, 1975", "beat": "Biscuit dies of old age; Odile's letters to Anne say nothing about the debts."},
+    {"n": 9, "title": "The Drawer, 1979", "beat": "Anne comes back for the summer and finds the bank's letters about Yann's debts in a drawer."},
+    {"n": 10, "title": "What the Sea Took, 1979", "beat": "Before she goes back to Montreal at the end of the summer, Anne confronts Odile in the kitchen about the debts."},
+    {"n": 11, "title": "Fañch, 1988", "beat": "Fañch Morvan dies; Loïc keeps the lighthouse lamp lit through the night."},
+    {"n": 12, "title": "Sixty-Four, 1994", "beat": "Odile's sixty-fourth birthday; Anne comes back with her daughter Margaux, who is ten."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "attribute", "from": 1, "text": "Odile Le Guen was born in 1930. She has a burn scar on the back of her left hand, from a fire in 1944.", "violation": "Odile hid her right hand, the burned one, in the pocket of her apron.", "swap": {"find": "left hand", "replace": "right hand"}},
+    {"id": "F02", "type": "place", "from": 1, "text": "The family lives in the salt house: a white house with green shutters at the end of Rue du Phare on the island of Kerbrat, off Brittany.", "violation": "The salt house stood alone on the hill, its blue shutters faded by the wind."},
+    {"id": "F03", "type": "identity", "from": 1, "text": "Yann Le Guen, Odile's husband, is a fisherman. His boat is the Marie-Jeanne, which has a blue hull.", "violation": "Yann's boat, the red-hulled Belle-Île, rocked at her mooring.", "swap": {"find": "Marie-Jeanne", "replace": "Marie-Louise"}},
+    {"id": "F04", "type": "state", "from": 4, "text": "Yann drowns in a storm in October 1962 and the Marie-Jeanne sinks with him; his body is never found. In every scene set after that storm he is dead.", "violation": "Yann came in from the harbour, shaking the rain off his coat, and kissed Odile."},
+    {"id": "F05", "type": "relation", "from": 1, "text": "Odile and Yann have exactly two children: Anne, the elder, born in 1952, and Loïc, the younger, born in 1955.", "violation": "Loïc, the eldest, had always looked after his little sisters."},
+    {"id": "F06", "type": "attribute", "from": 1, "text": "Loïc stutters, worst when he is frightened.", "violation": "Loïc had always spoken smoothly, never once stumbling over a word."},
+    {"id": "F07", "type": "state", "from": 7, "text": "In 1971 Anne leaves the island to study nursing in Montreal, and she lives in Montreal from then on. After she leaves she is on the island only when the story shows her visiting (chapters 9, 10 and 12).", "violation": "Anne walked down to the harbour after supper, as she did every evening of that year."},
+    {"id": "F08", "type": "state", "from": 9, "text": "Biscuit, the family's black-and-white spaniel, dies of old age in 1975. In every scene set after that he is dead.", "violation": "Biscuit barked at the gulls and ran ahead of them down the path.", "swap": {"find": "Biscuit", "replace": "Pepper"}},
+    {"id": "F09", "type": "knowledge", "from": 1, "until": 8, "text": "Yann left debts to a bank on the mainland. Odile hides them. Anne does not know about the debts until she finds the bank's letters in chapter 9.", "violation": "Anne had known about the bank debts for years; she had read the letters long ago."},
+    {"id": "F10", "type": "knowledge", "from": 1, "text": "Loïc never learns about the debts in this book.", "violation": "Loïc had known about the debts since he was a boy and had never said a word."},
+    {"id": "F11", "type": "state", "from": 12, "text": "Fañch Morvan, the lighthouse keeper who taught Loïc to read, dies in 1988. In every scene set after that he is dead.", "violation": "Fañch waved down at them from the gallery of the lighthouse."},
+    {"id": "F12", "type": "identity", "from": 7, "text": "In 1972 Loïc buys a small boat and names it Yann, after his father.", "violation": "Loïc's little boat, the Sainte-Anne, was the only thing he owned outright."},
+    {"id": "F13", "type": "relation", "from": 1, "text": "Anne's only child is her daughter Margaux, born in 1984 (ten years old in 1994).", "violation": "Anne's son Thomas, who was fifteen that summer, carried the cake."}
+  ]
+}

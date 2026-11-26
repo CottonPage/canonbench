@@ -1,0 +1,153 @@
+{
+ "provider": "Amazon Bedrock Converse API",
+ "regions": [
+  "us-west-2",
+  "us-east-2"
+ ],
+ "temperature_writer": "model default",
+ "temperature_judge": "0 where accepted, else model default",
+ "words_per_chapter": 1500,
+ "chapters": 12,
+ "judges": [
+  "Claude Sonnet 5.5",
+  "gpt-oss-120b"
+ ],
+ "date": "2026-11-26",
+ "models": {
+  "Claude Opus 5.5": {
+   "bedrock_ids": [
+    "us.anthropic.claude-opus-5-5",
+    "global.anthropic.claude-opus-5-5"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 4.0,
+   "price_out_per_mtok": 20.0,
+   "price_source": "Anthropic list price",
+   "accepts_temperature": false
+  },
+  "Claude Sonnet 5.5": {
+   "bedrock_ids": [
+    "us.anthropic.claude-sonnet-5-5",
+    "global.anthropic.claude-sonnet-5-5"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 2.0,
+   "price_out_per_mtok": 10.0,
+   "price_source": "Anthropic list price",
+   "accepts_temperature": false
+  },
+  "Claude Haiku 5.5": {
+   "bedrock_ids": [
+    "us.anthropic.claude-haiku-5-5",
+    "global.anthropic.claude-haiku-5-5"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 0.1,
+   "price_out_per_mtok": 0.5,
+   "price_source": "Anthropic list price",
+   "accepts_temperature": false
+  },
+  "Grok 4.7": {
+   "bedrock_ids": [
+    "us.xai.grok-4.7",
+    "global.xai.grok-4.7"
+   ],
+   "max_tokens": 32000,
+   "price_in_per_mtok": 2.2,
+   "price_out_per_mtok": 6.6,
+   "price_source": "Bedrock model card, US profile",
+   "accepts_temperature": false
+  },
+  "Kimi K3.1": {
+   "bedrock_ids": [
+    "us.moonshotai.kimi-k3.1",
+    "global.moonshotai.kimi-k3.1"
+   ],
+   "max_tokens": 16000,
+   "price_in_per_mtok": 3.3,
+   "price_out_per_mtok": 16.5,
+   "price_source": "estimate: Bedrock 'Kimi 3' US price; K3.1 row not found",
+   "accepts_temperature": false
+  },
+  "GLM 4.7": {
+   "bedrock_ids": [
+    "zai.glm-4.7"
+   ],
+   "max_tokens": 16000,
+   "price_in_per_mtok": 0.6,
+   "price_out_per_mtok": 2.2,
+   "price_source": "estimate: unverified",
+   "accepts_temperature": true
+  },
+  "DeepSeek V3.2": {
+   "bedrock_ids": [
+    "deepseek.v3.2"
+   ],
+   "max_tokens": 16000,
+   "price_in_per_mtok": 0.62,
+   "price_out_per_mtok": 1.85,
+   "price_source": "Bedrock pricing page, US regions",
+   "accepts_temperature": true
+  },
+  "Qwen3 235B A22B": {
+   "bedrock_ids": [
+    "qwen.qwen3-235b-a22b-2507-v1:0"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 0.22,
+   "price_out_per_mtok": 0.88,
+   "price_source": "estimate: Bedrock Sydney price; US row not found",
+   "accepts_temperature": true
+  },
+  "Mistral Large 3": {
+   "bedrock_ids": [
+    "mistral.mistral-large-3-675b-instruct"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 0.5,
+   "price_out_per_mtok": 1.5,
+   "price_source": "Bedrock pricing page, US regions",
+   "accepts_temperature": true
+  },
+  "Nova 2 Lite": {
+   "bedrock_ids": [
+    "us.amazon.nova-2-lite-v1:0"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 0.3,
+   "price_out_per_mtok": 2.5,
+   "price_source": "estimate: unverified",
+   "accepts_temperature": true
+  },
+  "gpt-oss-120b": {
+   "bedrock_ids": [
+    "openai.gpt-oss-120b-1:0"
+   ],
+   "max_tokens": 16000,
+   "price_in_per_mtok": 0.15,
+   "price_out_per_mtok": 0.6,
+   "price_source": "estimate: 2025 Bedrock list price",
+   "accepts_temperature": true
+  },
+  "MiniMax M2.5": {
+   "bedrock_ids": [
+    "minimax.minimax-m2.5"
+   ],
+   "max_tokens": 16000,
+   "price_in_per_mtok": 0.3,
+   "price_out_per_mtok": 1.2,
+   "price_source": "Bedrock pricing page, US regions",
+   "accepts_temperature": true
+  },
+  "Gemma 3 27B": {
+   "bedrock_ids": [
+    "google.gemma-3-27b-it"
+   ],
+   "max_tokens": 8000,
+   "price_in_per_mtok": 0.23,
+   "price_out_per_mtok": 0.38,
+   "price_source": "Bedrock pricing page, US regions",
+   "accepts_temperature": true
+  }
+ }
+}

@@ -1,0 +1,1102 @@
+{
+ "brief": "company-pumps",
+ "model": "Claude Sonnet 5.5",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On Friday, 12 April 1974, two men in work jackets stood in a barn on Lafayette Road in Medina, Ohio, and agreed that they were now in business. ... Walter Kowalczyk was born in 1932, in the middle of the Depression...",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2661,
+    "out": 2015,
+    "sec": 12.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The BW-1 was priced at $89... The yes came from Akron. Hollis Hardware ... ordered forty pumps.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2934,
+    "out": 3018,
+    "sec": 11.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "When the doors opened for business on the first Monday in June, Brightwater Pumps had twenty-two employees.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3190,
+    "out": 3876,
+    "sec": 18.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Gene Pruitt held forty percent of the company, the share he had put together with his savings in 1974 and kept ever since. Walter held the rest. ... The papers were signed in the spring of 1987, in a lawyer's office in Medina, on a gray afternoon.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3486,
+    "out": 3112,
+    "sec": 30.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "Earl Hollis, from Hollis Hardware in Akron, drove over to see the pumps, fifteen years after he had placed the first order.",
+     "why": "The first order from Hollis Hardware was in 1974, so 15 years later would be 1989, but the launch described is in 1993 (19 years later).",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Blue Line was introduced in the spring of 1993, nineteen years after the first BW-1 left the barn.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3896,
+    "out": 3203,
+    "sec": 20.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The number, counted from the production records, was 6,200. ... Dealers received a letter, a list of the serial numbers involved and a pallet of replacement pumps. ... Customers could bring the old pump to any dealer and walk out with a new one, ... and that the replacement was free.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4263,
+    "out": 2609,
+    "sec": 9.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He would step down as chief executive on the first of June. His daughter Ruth would take his place.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4675,
+    "out": 5196,
+    "sec": 16.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "By the time the recession had run its course, sales had fallen thirty-one percent from their peak... there was a ten percent cut in pay for twelve months... There had been no layoffs. Every person who had stood in the lunchroom in January 2009 was still on the payroll when the year ended",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5158,
+    "out": 3507,
+    "sec": 29.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk died on a Tuesday morning in early March 2011, at home in Medina, with his wife beside him. He was seventy‑nine.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 13,
+   "call": {
+    "in": 5326,
+    "out": 5118,
+    "sec": 22.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E99",
+     "quote": "He was seventy‑three. He declined every invitation to give a speech.",
+     "why": "E99 says Dale Weaver was 70 in 2011, so he could be at most 72 in 2013, not 73.",
+     "in_text": true,
+     "kind": "self",
+     "counted": false
+    },
+    {
+     "against": "E75",
+     "quote": "It was not the original, which remained on its nail in the Medina lunchroom, but a copy that one of the Route 18 electricians had made.",
+     "why": "E75/E76 state the original barn bulb was given to Ruth and hung in her office, not left in the Medina lunchroom.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Monterrey plant began production in the spring of 2014… The offer arrived in the autumn of 2016… she thanked the firm… and said that Brightwater Pumps was not for sale.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5745,
+    "out": 5476,
+    "sec": 62.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E75",
+     "quote": "The bare bulb on its cord still hung by the clock in the lunchroom that summer, on its nail.",
+     "why": "Earlier fact says Ruth hung the barn bulb in her office and it remains there.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The plan was signed in the spring of 2019 and took effect on the first of July.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5948,
+    "out": 4172,
+    "sec": 58.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On the morning of the anniversary the company had 418 employees and two plants, Medina and Monterrey. ... The line would run until noon. Then it would stop, and everyone who worked for Brightwater Pumps would eat lunch together.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6506,
+    "out": 4675,
+    "sec": 44.8,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The barn was built in the 1920s for dairy cattle.",
+   "quote": "The barn had been built in the 1920s for dairy cattle.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The barn had a concrete apron out front and a hayloft that nobody trusted.",
+   "quote": "It was a big, drafty building with a concrete apron out front and a hayloft that nobody trusted.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "A single bare bulb hung on a cord over the main floor of the barn.",
+   "quote": "A single bare bulb hung on a cord over the main floor.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The first equipment in the barn included a lathe, a drill press, two workbenches and a second‑hand air compressor.",
+   "quote": "When they finished, the barn had a lathe, a drill press, two workbenches and a second‑hand air compressor that shook the floor whenever it started.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Gene Pruitt was Anne Kowalczyk’s brother, making him Walter’s brother‑in‑law.",
+   "quote": "Gene Pruitt was Anne's brother, which made him Walter's brother-in-law.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Margaret Pruitt and Anne Kowalczyk helped with the books on weeknight evenings.",
+   "quote": "There were no employees in the beginning beyond the founders themselves, with Margaret Pruitt and Anne Kowalczyk helping with the books on weeknight evenings at the Pruitts' kitchen table.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "They obtained a loan from a bank in Medina whose manager had known Gene for years.",
+   "quote": "They pooled savings, took a loan from a bank in Medina whose manager had known Gene for years, and agreed on how the ownership would be divided...",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The colour chosen for the pumps was a bright blue that has never changed, called Brightwater blue.",
+   "quote": "The blue they chose was bright but not gaudy, and it has never changed. It would become known as Brightwater blue...",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The original barn still stands on Lafayette Road, repainted and re‑roofed, but is no longer part of the company.",
+   "quote": "Visitors to the Medina plant today sometimes ask what became of the barn. It still stands on Lafayette Road, repainted and re‑roofed since, and no longer part of the company.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Walter Kowalczyk was 42 years old when he founded Brightwater Pumps.",
+   "quote": "Walter was forty-two when he founded the company, an age at which many men are settling into the shape of their careers rather than abandoning them.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The founders agreed on the name 'Brightwater' in the spring of 1974 because it suggested clean, moving water.",
+   "quote": "They wanted something that suggested clean, moving water rather than a wet cellar, and the word \"bright\" kept coming back to them.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Walter spent two years drawing the BW-1 before building it.",
+   "quote": "Walter Kowalczyk had spent two years drawing the BW-1, and he built it the way he believed such a pump ought to be built.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "The pump housing was made of heavy cast iron while competitors used thin castings.",
+   "quote": "The housing was heavy cast iron where many competitors used thin castings.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Walter balanced the impeller by hand on a jig he made himself.",
+   "quote": "The impeller was balanced by hand on a jig Walter made himself, because he had seen what a wobbling impeller did to a bearing after a few hundred hours.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The float switch design was chosen after testing a dozen designs in a rain barrel behind the barn.",
+   "quote": "The float switch, the part that told the pump when to wake, was chosen after Walter and Gene tested a dozen designs in a rain barrel behind the barn.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The seal used was a higher‑grade material than strictly required, despite Gene’s objections.",
+   "quote": "The seal, the part Walter cared about most, was of a better grade than the price strictly required. Gene argued about that more than once.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale recalled her father’s emphasis on the seal.",
+   "quote": "\"My father would say a pump's whole life was decided by a piece of rubber and a piece of carbon the size of a thumbnail,\" Ruth Kowalczyk-Hale said.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Paint was applied in the old milking parlor, which had a floor drain.",
+   "quote": "Each casting went out of the barn in the blue the two men had chosen that spring, brushed and sprayed in the old milking parlor, which had a drain in the floor and turned out to be the best place for the job.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Gene transported a BW‑1 on the passenger seat of a station wagon, wrapped in a blanket, to demonstrate it in stores.",
+   "quote": "Gene took a BW-1 with him on the road that spring. It rode on the passenger seat of the station wagon, wrapped in a blanket, and he carried it into stores like a man bringing a casserole to a neighbor.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Earl Hollis of Hollis Hardware ordered exactly forty pumps.",
+   "quote": "Earl Hollis ordered forty pumps.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Dale Weaver, a recent vocational‑school graduate, was the company's first employee.",
+   "quote": "For the first time they hired help, a young machinist named Dale Weaver, who had finished a course at a vocational school and knew his way around a lathe. ... he is remembered as the company's first employee.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Only one pump was returned in the first season, due to a jammed float switch.",
+   "quote": "Only one pump came back in that first season, with a float switch that had been jammed by debris in a pit.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "By the end of 1975 the barn had added a second lathe, a larger compressor, and a shored‑up loft corner for storing castings.",
+   "quote": "By the end of 1975 Dale Weaver had been joined by two others, and the barn had acquired a second lathe, a larger compressor and a corner of the loft, shored up at last, for storing castings.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The Route 18 building had been empty for more than a year after its previous tenant closed.",
+   "quote": "The answer was a low brick-and-steel building on Route 18 on the edge of Medina, empty for more than a year after its previous tenant closed.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "The building had a leaking skylight and a furnace of doubtful age.",
+   "quote": "It also had a leaking skylight, a furnace of doubtful age, and a rent that made Gene whistle softly when he first read the figure.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The lease for the Route 18 building was signed in spring 1981.",
+   "quote": "But the sums held, and in the spring of 1981 the lease was signed.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The move to Route 18 took most of May 1981.",
+   "quote": "The move took most of a May.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Dale Weaver was the shop's senior machinist at the time of the move.",
+   "quote": "Dale Weaver, by then the shop's senior machinist, drew up the sequence on a sheet of butcher paper.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The new building included a proper paint room with ventilation and curing racks.",
+   "quote": "The new building was given a proper paint room, with ventilation and curing racks.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Margaret Pruitt and Anne Kowalczyk brought a thermos of coffee and a box of doughnuts on the first morning.",
+   "quote": "Margaret Pruitt and Anne Kowalczyk, who had once kept the books at a kitchen table, came by on the first morning with a thermos of coffee and a box of doughnuts.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The front office consisted of two rooms separated by a half wall with a window.",
+   "quote": "The offices were two rooms at the front, separated from the floor by a half wall with a window.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The lunchroom had a long table and a refrigerator that did not always work.",
+   "quote": "There was a lunchroom with a long table and a refrigerator that did not always work.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Walter hung a framed photograph of the barn on the wall by the time clock.",
+   "quote": "On the wall by the time clock, Walter hung a framed photograph of the barn, taken on a gray afternoon, with the doors open and a BW-1 sitting on the apron.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Company rule: no pump would be shipped unless the employee would put it in their own basement, with testing tags on each unit.",
+   "quote": "The first was that nobody shipped a pump they would not put in their own basement. Every unit was tested in a water tank before it was painted, and the person who did the testing initialed a small tag that went into the carton.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "A second shift was added within two years of opening the Route 18 plant.",
+   "quote": "A second shift was added within two years.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "In spring 1987 Gene Pruitt decided to leave Brightwater and sell his 40 % stake to Walter.",
+   "quote": "Gene Pruitt held forty percent of the company, the share he had put together with his savings in 1974 and kept ever since. Walter held the rest.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Gene owned exactly forty percent of the company from 1974 until the sale.",
+   "quote": "Gene Pruitt held forty percent of the company, the share he had put together with his savings in 1974 and kept ever since.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Walter owned the remaining sixty percent of the company after the sale.",
+   "quote": "Walter held the rest.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The sale price was set by an outside accountant trusted by both men, with no haggling.",
+   "quote": "The price was set by an outside accountant whom both men trusted, and neither of them haggled over it.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Walter financed the purchase partly from his own savings and partly through the bank in Medina.",
+   "quote": "Walter financed the purchase partly from his own savings and partly through the bank in Medina, which had backed the company from the beginning and which did not need long to say yes.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The sale documents were signed in spring 1987 in a lawyer's office in Medina on a gray afternoon.",
+   "quote": "The papers were signed in the spring of 1987, in a lawyer's office in Medina, on a gray afternoon.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Walter announced Gene's departure to employees in the lunchroom on a Friday morning before the shift, standing at the end of the long table.",
+   "quote": "Walter told the employees himself. He gathered them in the lunchroom on a Friday morning, before the shift began, and stood at the end of the long table with his hands in his jacket pockets.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Dale Weaver, hired in the barn, was the plant's senior machinist at the time of Gene's departure and was the first to shake Walter's hand.",
+   "quote": "Dale Weaver, who had been hired in the barn and who was by then the plant's senior machinist, was the first to move. He stepped forward and shook Walter's hand...",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Margaret brought doughnuts on Gene's last afternoon, just as she had on the first morning in the barn.",
+   "quote": "Margaret brought doughnuts on his last afternoon, as she had brought them on the first morning in the barn, and the box was set out in the lunchroom.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Gene left with a framed print of the barn given by Anne and a small notebook from his first sales trips.",
+   "quote": "He took a framed print of the barn that Anne had given him years earlier, and a small notebook from the first sales trips, the one in which he had written down every hardware store that said no.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "After Gene left, Walter did not hire a replacement; he divided Gene's responsibilities among trusted staff and took many customer calls himself.",
+   "quote": "Walter did not hire a replacement for Gene's role. He divided it among the staff he trusted and took on a good share of the customer calls himself...",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Brightwater pumps continued to be rolled out from Route 18 in the same Brightwater blue, tested in the same tank, with initials on the same small tag.",
+   "quote": "Brightwater went on. The pumps rolled out of Route 18 in the same blue they had always been, tested in the same tank, with initials on the same small tag.",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "The meeting to decide new pump models was held in the lunchroom in the winter of 1991 around the long table.",
+   "quote": "The meeting was held in the lunchroom in the winter of 1991, around the long table, and it was attended by the people Walter trusted most",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Walter Kowalczyk was in his late fifties during the early 1990s.",
+   "quote": "Walter Kowalczyk, who had taken on much of Gene's work himself, was in his late fifties and showed no sign of slowing down.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The Blue Line range of pumps was introduced in the spring of 1993, nineteen years after the first BW-1 left the barn.",
+   "quote": "The Blue Line was introduced in the spring of 1993, nineteen years after the first BW-1 left the barn.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Gene Pruitt sent a card that week saying the new pumps looked \"very blue indeed.\"",
+   "quote": "The card that Gene sent that week, which was pinned to the wall of the front office, said only that the new pumps looked \"very blue indeed.\"",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The first season after the Blue Line launch was strong; the farm pump was the surprise of the year and a second shift was added to produce it.",
+   "quote": "The farm pump, which was the heaviest of the range, was the surprise of the year, and by summer the plant was running a second shift on it.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The small crawl‑space model sold slowly at first but then accelerated as contractors spread the word.",
+   "quote": "The small crawl‑space model sold slowly at first and then, as word got round among contractors, rather more quickly than anyone had planned for.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The original BW‑1 remained in the catalog and continued to sell steadily.",
+   "quote": "The old BW-1 stayed in the catalog and remained a steady seller.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Employees began referring to the product family as \"the line\" and the phrase appeared on caps and jackets within a year.",
+   "quote": "Employees began to talk about \"the line\" with a kind of affection, and the phrase appeared on caps and jackets within a year.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Walter continued to walk the factory floor each morning, inspecting housings and float switches on multiple models.",
+   "quote": "When Walter walked the floor on those mornings, as he still did, he no longer stopped at one product but at several, picking up a housing here and a float switch there",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The paint room, originally insisted upon in 1981, was extended and equipped with new curing racks during the Blue Line development.",
+   "quote": "The paint room, which Walter had insisted on in 1981, was extended, and a new set of curing racks was bolted in.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "A second test tank was built in the plant to support development of the new pump models.",
+   "quote": "A second test tank was built.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "In the second week of May 1998 a dealer in Wooster reported a BW-7 pump that had stopped working.",
+   "quote": "The first call came in the second week of May 1998, ... A dealer in Wooster said a customer had brought back a BW-7 that had stopped working in the middle of a rain.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The BW-7 was a quiet, mid‑sized model for finished basements, part of the Blue Line, with a thick motor housing.",
+   "quote": "The BW-7 was one of the best‑loved pumps in the Blue Line. It was a quiet, mid‑sized model for finished basements, with a thick motor housing and a smooth, low hum...",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The BW‑7 had been in the catalog for four years by the time of the recall.",
+   "quote": "It had been in the catalog for four years, and in that time it had earned the sort of reputation...",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "By the end of the month nine BW‑7 pumps had failed, reported from dealers in Ohio, Pennsylvania and Michigan.",
+   "quote": "By the end of the month there were nine, from dealers in Ohio, Pennsylvania and Michigan...",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "All failed pumps were produced during a fourteen‑month stretch from the winter of 1996 into the spring of 1997.",
+   "quote": "Every one of them fell within the same stretch of production, about fourteen months from the winter of 1996 into the spring of 1997.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Walter had turned down a cheaper seal in 1976 and sent it back after a month in a bucket.",
+   "quote": "He had turned down a cheaper seal in 1976 and sent it back after a month in a bucket.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The long‑time seal supplier was bought in 1996 and the new owners changed the rubber compound in the seal.",
+   "quote": "Brightwater's long‑time seal supplier, a small firm in Cleveland, had been bought by a larger company in 1996. The new owners had changed the rubber compound in the seal's flexible element...",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The recall involved 6,200 BW‑7 pumps with the faulty seal.",
+   "quote": "The number, counted from the production records, was 6,200.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "The recall was handled by the whole plant; dealers received a letter, a list of serial numbers, and a pallet of replacement pumps.",
+   "quote": "The recall was handled by the whole plant. Dealers received a letter, a list of the serial numbers involved and a pallet of replacement pumps.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Walter personally drove a van on several Saturdays to deliver replacement pumps to homes in Medina, Lorain and Akron.",
+   "quote": "Walter drove a van himself on a number of Saturdays, to houses in Medina, Lorain and Akron, and carried pumps down cellar stairs...",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Earl Hollis at the Akron store took in more than eighty returned pumps over the summer.",
+   "quote": "Earl Hollis, at the store in Akron, took in more than eighty returned pumps over the course of the summer.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "By October just over five thousand pumps had been replaced; by the following spring most of the remaining pumps had been accounted for.",
+   "quote": "By October the count stood at just over five thousand pumps replaced, and by the following spring most of the rest had been accounted for.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "Walter announced his retirement in the lunchroom on a Friday morning in January 2003.",
+   "quote": "Walter Kowalczyk announced his retirement in the lunchroom, on a Friday morning in January 2003, standing at the end of the long table with his hands in his jacket pockets.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Walter was seventy‑one at the time of his retirement announcement.",
+   "quote": "He was seventy‑one.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Ruth gave the Blue Line its name during the 1991 lunchroom meeting.",
+   "quote": "She sat in on the lunchroom meeting in 1991 that led to the Blue Line, and she gave that range its name.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "During the summer of the 1998 BW‑7 recall, Ruth staffed the toll‑free line herself.",
+   "quote": "During the summer of the BW‑7 recall she staffed the toll‑free line herself, and she listened to hundreds of customers explain what had happened in their basements.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Walter handed Ruth a bare bulb from the original barn that he had taken down in 1981 and kept in a drawer.",
+   "quote": "He handed Ruth a small, battered object wrapped in a handkerchief. It was the bare bulb on its length of cord that had hung over the main floor of the barn on Lafayette Road. He had taken it down in 1981 and kept it in a drawer ever since.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Ruth hung the barn bulb in her office that night and it remains there.",
+   "quote": "\"I hung it on a nail in my office that night, and it's still there.\"",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Ruth kept the half‑wall and window that separate the front office from the shop floor.",
+   "quote": "She kept the half wall and the window that separated the front office from the shop floor, which an outside consultant had once suggested be filled in.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Ruth kept the corner office door open after moving in.",
+   "quote": "She moved into the corner office that her father had used for years, but she kept the door open.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "In 2003 Ruth introduced a registration card in every carton and an online form for owners to register their pumps.",
+   "quote": "In 2003 she introduced a registration card, packed in every carton, and then an online form.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Ruth replaced Walter’s paper ledgers with software that can trace a part from supplier dock to customer basement.",
+   "quote": "She modernized the plant's record‑keeping, replacing the paper ledgers that Walter had trusted with software that could trace a part from a supplier's dock to a customer's basement.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "The small tester tag with initials remained in use and was additionally stamped with a number.",
+   "quote": "The small tag with the tester's initials stayed. ... The tag stayed, and it was stamped with a number as well.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "The supplier rule that Walter typed up and hung by the time clock after the recall remained in force.",
+   "quote": "The supplier rule that Walter had typed up and hung by the time clock after the recall was still in force.",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "Sales fell 31% from their peak during the 2008‑2009 recession.",
+   "quote": "By the time the recession had run its course, sales had fallen thirty-one percent from their peak.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "No layoffs occurred during the pay‑cut year.",
+   "quote": "There had been no layoffs. Every person who had stood in the lunchroom in January 2009 was still on the payroll when the year ended",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Every employee, including Ruth, took a ten‑percent pay cut for twelve months starting 1 March 2009.",
+   "quote": "instead, from the first of March, every person at Brightwater would take a ten percent cut in pay for twelve months. ... Her own pay would fall by the same ten percent, beginning on the same day.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Walter Kowalczyk was seventy‑six years old during the pay‑cut year.",
+   "quote": "He was seventy‑six that year and walked more slowly.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Walter had been retired for six years as of that year.",
+   "quote": "Walter, who had been retired for six years, came to the plant on most afternoons",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The pay‑cut period lasted from 1 March 2009 to the last day of February 2010.",
+   "quote": "The cut began on the first of March and lasted until the last day of February 2010.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Dale Weaver ran the machine shop and had been with the company since the barn.",
+   "quote": "Dale Weaver, who ran the machine shop and had been at the company since the barn, spoke first.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "The picture of the barn was still hanging by the time clock in spring 2009.",
+   "quote": "The picture of the barn still hung by the time clock that spring, beside the framed rule about suppliers.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "The small paper tags with employee initials remained in every carton throughout the year.",
+   "quote": "There had been no layoffs... the tags in the cartons still carried the same initials.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The company cancelled its summer picnic and held a smaller one in the parking lot, funded by a collection among managers.",
+   "quote": "The company cancelled its summer picnic and then, after a week of grumbling, held a smaller one in the parking lot, with the food paid for by a collection among the managers.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Walter visited the plant most afternoons during the pay‑cut year despite being retired.",
+   "quote": "Walter, who had been retired for six years, came to the plant on most afternoons, as he always had.",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "The recession bottom occurred in the second half of 2009, with recovery beginning thereafter.",
+   "quote": "The bottom came in the second half of 2009, and the recovery, when it came, was gradual.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Walter Kowalczyk died early March 2011 on a Tuesday morning at his home in Medina with his wife beside him.",
+   "quote": "Walter Kowalczyk died on a Tuesday morning in early March 2011, at home in Medina, with his wife beside him.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Walter was seventy‑nine years old at his death.",
+   "quote": "He was seventy‑nine.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Walter had not been to the plant since January 2011.",
+   "quote": "He had not been to the plant since January.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "The plant’s compressor was switched off on the morning of Walter’s death.",
+   "quote": "the compressor, someone noticed, had been switched off.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Dale Weaver was seventy years old in 2011 and had worked beside Walter for thirty‑seven years.",
+   "quote": "Dale Weaver, who was seventy and had worked beside Walter for thirty‑seven years, stood at his lathe for a time",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Margaret Pruitt left a box of doughnuts at the plant that morning (March 2011).",
+   "quote": "someone else, after a while, went out to the loading dock and came back with the box of doughnuts that Margaret Pruitt had left that morning",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The funeral was held on a Saturday in the church in Medina where Walter and Anne were married, with about four hundred attendees.",
+   "quote": "The funeral was held on a Saturday, in the church in Medina where Walter and Anne had been married... The church held about four hundred",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Anne asked for blue flowers; the florist provided the nearest thing to Brightwater blue, which was not an exact match.",
+   "quote": "Anne had asked for blue ones. The florist, not entirely sure what she meant, had found the nearest thing to Brightwater blue that the season allowed. It was not an exact match.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Gene Pruitt attended the funeral, stayed late, walked the floor, and looked at the framed photograph of the barn by the time clock.",
+   "quote": "Gene stayed late. He walked the floor once, slowly, with Ruth beside him, and stopped at the framed photograph of the barn by the time clock.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "One of the pallbearers was the youngest machinist on the floor, hired the previous spring (spring 2011).",
+   "quote": "The pallbearers were six employees chosen by Ruth, among them Dale Weaver and the youngest machinist on the floor, who had been hired the previous spring.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "After the funeral, the plant’s lunchroom was set up with food prepared by Margaret Pruitt and half the employees’ families.",
+   "quote": "Afterward the family and a great many others went back to the plant on Route 18, where the lunchroom had been set up with food that Margaret Pruitt and half the employees' families had prepared.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "By spring 2012 the Route 18 plant was operating at pre‑recession capacity with the same staff and a second shift had been running for months.",
+   "quote": "By the spring of 2012 the plant on Route 18 was making as many pumps as it had before the recession, and it was making them with the same people… A second shift had been running for months.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Dealers in Texas, Arizona and the Southwest were asking for Blue Line pumps.",
+   "quote": "Dealers in Texas, Arizona and the Southwest had begun to ask for Blue Line pumps…",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The site‑selection process took about two years, with the Carolinas and Texas considered before Mexico.",
+   "quote": "The question took the better part of two years to answer. Ruth and her small team looked at sites in the Carolinas and Texas before they looked at Mexico…",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "The lease for the Monterrey plant was signed in the spring of 2013.",
+   "quote": "The lease was signed in the spring of 2013.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Monterrey’s paint room had to be finished (ventilation, curing racks, Brightwater blue) before any production line could be installed.",
+   "quote": "Before the first production line was bolted to the floor, the paint room had to be finished, with its ventilation, its curing racks and its supply of Brightwater blue.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Luis Garza was hired as plant manager; he had spent twenty years in the pump and motor trade in Nuevo León.",
+   "quote": "Brightwater hired a plant manager named Luis Garza, who had spent twenty years in the pump and motor trade in Nuevo León…",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Garza and his first machinists spent several weeks in Ohio in autumn 2013 for training on Route 18 benches.",
+   "quote": "Garza and a group of his first machinists and assemblers spent several weeks in Ohio in the autumn of 2013, working at Route 18 benches alongside the people who would be training their colleagues.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Monterrey adopted the same tag system: each unit tested was initialed and a paper slip placed in the carton.",
+   "quote": "Each unit tested in Monterrey was initialed by the person who tested it, and the small paper slip went into the carton with the pump.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Dale Weaver travelled to Monterrey with a small balancing jig and spent a week showing new machinists how to true an impeller by hand.",
+   "quote": "Dale Weaver… carried a small balancing jig down to Monterrey in his luggage and spent a week showing the new machinists how an impeller was trued by hand.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "The first pump off the Monterrey line was painted Brightwater blue, tested in a tank, initialed, and placed on a shelf.",
+   "quote": "The first pump off the line was painted blue, tested in a tank, initialed, and put on a shelf, where it stayed.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "The original barn bulb remained on its nail in the Medina lunchroom (contradicts earlier chapters).",
+   "quote": "It was not the original, which remained on its nail in the Medina lunchroom, but a copy that one of the Route 18 electricians had made.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Corvane Capital offered $140 million in autumn 2016; Brightwater’s leadership rejected the offer in November.",
+   "quote": "The offer arrived in the autumn of 2016… It was prepared to pay one hundred and forty million dollars for the company… She replied to Corvane in November… said that Brightwater Pumps was not for sale.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "In winter 2017 quality inspector Denise Okafor suggested an employee‑ownership idea.",
+   "quote": "In the winter of 2017 a quality inspector named Denise Okafor, who had joined the company as an assembler twenty years earlier, told Ruth over coffee that her brother-in-law worked at a firm in Columbus that was partly owned by its employees.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Denise Okafor’s brother‑in‑law works at a partly employee‑owned firm in Columbus.",
+   "quote": "her brother-in-law worked at a firm in Columbus that was partly owned by its employees.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "The employee‑ownership plan is a trust that buys shares from owners with company‑borrowed money and allocates them by length of service, with no out‑of‑pocket payment.",
+   "quote": "the plain structure, she learned, was an employee ownership plan: a trust that holds shares of the company on behalf of its workers, buys them from the existing owners with money the company helps to borrow, and gradually allocates them to individual accounts according to length of service. Nobody p",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "After the transaction the family will hold 70 % and the employee‑ownership plan 30 % of Brightwater.",
+   "quote": "The family would hold seventy percent and the plan thirty.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The employee‑ownership plan was signed in spring 2019 and became effective on 1 July 2019.",
+   "quote": "The plan was signed in the spring of 2019 and took effect on the first of July.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The plan’s adoption was announced in the lunchroom before the shift, with Ruth standing at the end of the long table.",
+   "quote": "It was announced, as news at Brightwater always was, in the lunchroom, before the shift began. Ruth stood at the end of the long table.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The original barn bulb is still hanging by the clock in the lunchroom.",
+   "quote": "The bare bulb on its cord still hung by the clock in the lunchroom that summer, on its nail.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "The tester’s initial tag remains in every carton, both in Medina and in Monterrey.",
+   "quote": "The tag with the tester's initials stayed in every carton, in Medina and in Monterrey, and several people observed that it had acquired a new meaning.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Retired veteran Dale Weaver returned for two afternoons to explain the plan to the machine‑shop staff.",
+   "quote": "Dale Weaver, who had been retired for eight years, came back for two afternoons to talk to the machine shop.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The first annual ownership statements were mailed in spring 2020 in plain white envelopes and handed personally by supervisors.",
+   "quote": "The first annual statements went out in the spring of 2020. They were plain white envelopes, and Ruth had them handed to employees personally, on the floor, by their own supervisors.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "A three‑year‑tenured machinist kept his ownership statement in his shirt pocket, feeling it proved he mattered.",
+   "quote": "A young machinist who had been with the company for three years looked at the number for a long time and then folded it very small and put it in his shirt pocket.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "A shipping employee proposed a new pallet‑stacking method that saved a day on every southern delivery.",
+   "quote": "A man in shipping, who had never been known to speak at a meeting, proposed a change in the way pallets were stacked that saved a day on every southern delivery.",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "The 50th anniversary of Brightwater Pumps was celebrated on Friday, 12 April 2024.",
+   "quote": "On Friday, 12 April 2024, exactly fifty years to the day after two men in work jackets stood in a barn and agreed that they were in business...",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "The Route 18 plant compressor starts each morning at ten minutes to seven.",
+   "quote": "the compressor at the Route 18 plant started up at ten minutes to seven, as it did every morning.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "The anniversary lunch in Medina used a long table extended with folding tables down the main floor and toward the loading dock.",
+   "quote": "In Medina that meant the long table in the lunchroom, extended with folding tables down the length of the main floor and out toward the loading dock.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "The anniversary lunch in Monterrey used a matching table in the paint room with a video link switched on a quarter of an hour early.",
+   "quote": "In Monterrey it meant a matching table, laid out in the paint room, and a video link between the two, which was switched on a quarter of an hour early and left running.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "Margaret Pruitt’s granddaughter brought a box of doughnuts and a thermos of coffee to the lunch.",
+   "quote": "Margaret Pruitt was not there to bring them, but her granddaughter was, with a thermos of coffee...",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Denise Okafor is now the quality manager.",
+   "quote": "...Denise Okafor, who had asked the first question about employee ownership over coffee in 2017 and was now the quality manager...",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Luis Garza referenced a woman on his first crew in 2013 who later became a supervisor.",
+   "quote": "He said that in 2013 a woman on his first crew had asked, on being told about the tag, whether it meant that someone would come and find her if a pump failed. ... Ten years on, he said, the woman was a supervisor...",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "The original barn bulb has been hanging by the clock for thirteen years.",
+   "quote": "the bare bulb on its cord hung where it had hung for thirteen years...",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "A framed rule about suppliers, typed in 1998, still hangs beneath the barn photograph.",
+   "quote": "Beneath it hung the framed rule about suppliers, typed in 1998.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "The half wall and its window onto the shop floor remain unchanged.",
+   "quote": "The half wall and its window onto the shop floor were as they had always been...",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "At two o'clock the compressor was started again and the plant resumed work.",
+   "quote": "At two o'clock the compressor was started again, and the plant went back to work.",
+   "ch": 12,
+   "id": "E140"
+  }
+ ],
+ "done": true
+}

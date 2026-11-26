@@ -1,0 +1,1099 @@
+{
+ "brief": "business-founder-sales",
+ "model": "gpt-oss-120b",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "In 2013, I signed my first major contract—Calloway Shipping—seven months after our first email. It was a $410,000‑a‑year agreement",
+     "why": "Fact states Calloway Shipping was signed in March 2015, not in 2013",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "When I walked into the Routewise office for the first time in 2012... All of these fears are real... If you’re reading this because you dread picking up the phone, you’re not alone.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3486,
+    "out": 2187,
+    "sec": 17.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I called it the 4R method: Research, Relevance, Rhythm, Review.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5082,
+    "out": 3055,
+    "sec": 11.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I stopped calling until I knew something about the person on the other end of the line. That is the first R—Research.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4805,
+    "out": 2463,
+    "sec": 8.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The breakthrough came the moment I decided to make the prospect’s problem the headline of every first conversation. That is the second R of the method: Relevance.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5290,
+    "out": 3303,
+    "sec": 22.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "Our loss of Mendes Cold Chain in 2017 illustrates what happens when Rhythm is weak. After a promising discovery call, we followed up with a detailed feature list three weeks later—well beyond the 48‑hour window. Mendes’s procurement team, accustomed to quick turnarounds, moved on to a competitor that responded within two days. By the time we finally sent a proposal, the prospect’s budget had alrea",
+     "why": "F08 states the loss was due to price being 40 % higher, not delayed follow‑up.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The third R, Rhythm, is the disciplined cadence that takes that curiosity and turns it into a moving pipeline. ... The 48‑Hour Rule: The Core of Rhythm",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 6174,
+    "out": 3966,
+    "sec": 20.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E50",
+     "quote": "In the Mendes Cold Chain case (2017), the stall was flagged as “price gap – 40 percent higher than competitor.” The Review highlighted that we had not asked a price‑sensitivity question early enough, and it forced us to either re‑price or walk away.",
+     "why": "E50 states the loss was caused by a three‑week delayed follow‑up, not by price.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Review is a short, recurring, data‑driven checkpoint … At Routewise we formalized it as a weekly pipeline review every Tuesday at 8 a.m., lasting exactly thirty minutes.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 6866,
+    "out": 3323,
+    "sec": 30.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "I sent the email on 18 November 2014 and immediately set a 48‑hour follow‑up task...",
+     "why": "F07 states the contract was signed seven months after the first email, which would place the first email around August 2014, not November 2014.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "The contract was signed on 2 March 2015, exactly seven months after the first email landed in Jeff’s inbox.",
+     "why": "If the first email was on 18 November 2014, the interval to 2 March 2015 is only about 3½ months, contradicting the claim of a seven‑month gap required by F07.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "When I first saw the name Calloway Shipping on a quarterly industry report in late 2014... the path from the first cold‑email to a $410,000‑a‑year contract stretched over seven months.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7612,
+    "out": 5862,
+    "sec": 37.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E50",
+     "quote": "In the end we lost the deal because our price was about 40 percent higher than a competitor’s, and I still hear myself saying, “I should have walked away earlier.”",
+     "why": "E50 states the loss was caused by a three‑week delayed follow‑up, not by price.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In 2017 we spent weeks courting Mendes, a midsized refrigerated‑transport provider … In the end we lost the deal because our price was about 40 percent higher than a competitor’s.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7634,
+    "out": 4453,
+    "sec": 22.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "our proposal… $280,000, still 60 percent above the competitor’s price.",
+     "why": "Fact F08 says the price was 40 % higher than a competitor, not 60 %.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    },
+    {
+     "against": "E50",
+     "quote": "the root cause hinged on two intertwined errors: premature price presentation and insufficient ROI validation.",
+     "why": "Fact E50 states the loss was caused by a three‑week delayed follow‑up, not by price issues.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E71",
+     "quote": "we drafted the proposal within minutes after the CFO meeting, populated the template, and scheduled the delivery for 7 January.",
+     "why": "Fact E71 says the formal proposal was sent on 6 January 2015, a one‑day discrepancy.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "My answer is absolute: never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8288,
+    "out": 4140,
+    "sec": 23.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "My rule—close ten customers before you hire your first salesperson—originated from two simple observations that held true across every startup I have seen, including Routewise.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8208,
+    "out": 3741,
+    "sec": 34.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E50",
+     "quote": "In 2017 we lost Mendes because we failed to surface the budget ceiling early.",
+     "why": "Fact E50 says the loss was due to a three‑week delayed follow‑up, not price/budget issues.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E60",
+     "quote": "It turned a vague habit into a measurable KPI, and compliance rose from 59 percent to 94 percent by the end of Q4 2016.",
+     "why": "Fact E60 states follow‑up compliance improved to 96 percent post‑Review 2015 onward, conflicting with the 94 percent figure.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Key Takeaways for Founders … The Q2 2016 debacle taught me that the 4R method is only as strong as its weakest pillar.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7519,
+    "out": 5842,
+    "sec": 41.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "This prevents a repeat of the Mendes Cold Chain loss, where an undisclosed $200 000 limit derailed the entire deal.",
+     "why": "F08 says the loss was due to price being 40 % higher, not a budget limit.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Week‑by‑Week Breakdown … Week 1 – Foundations (Days 1‑7) … Week 12 – Launch the Hiring Process & Consolidate the Sprint (Days 78‑84)",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9427,
+    "out": 2841,
+    "sec": 40.4,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana walked into the Routewise office for the first time in 2012.",
+   "quote": "When I walked into the Routewise office for the first time in 2012, I was still fresh out of a history degree",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "She was fresh out of a history degree and had a few years of B2B sales in unrelated industries.",
+   "quote": "I was still fresh out of a history degree and a few years of B2B sales in unrelated industries",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Her first prospect call was with a midsized carrier in the Midwest.",
+   "quote": "I remember my very first call with a potential Routewise client—a midsized carrier in the Midwest",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "In early 2014 she gave a demo to a regional logistics firm that objected with “We’re already happy with our current system.”",
+   "quote": "I recall a demo I gave in early 2014 to a regional logistics firm. In the middle of the walkthrough, the prospect interrupted with, “We’re already happy with our current system.”",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Her first outbound email was to a refrigerated shipping prospect after an hour of researching fleet composition.",
+   "quote": "I remember the first outbound email I sent to a potential customer in the refrigerated shipping space. I’d spent an hour googling their fleet composition, reading a couple of industry blogs, and drafting a message",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The first outbound email failed because it focused on product features rather than prospect relevance.",
+   "quote": "That evening, I realized my outreach was missing the most critical element: relevance. I was talking about our product’s features, not the prospect’s pain.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "In 2013, while ARR was $1.2 million, she was juggling product roadmaps, hiring interviews, and investor decks while making cold calls.",
+   "quote": "When I was tasked with driving revenue growth in 2013, the company’s ARR was $1.2 million. I was juggling product roadmaps, hiring interviews, and investor decks while also making cold calls and demos.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The 48‑hour rule is described as her “north star.”",
+   "quote": "The 48‑hour rule—following up within two days of every meeting—became my north star.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The weekly pipeline review is a 30‑minute meeting every Tuesday at 8 a.m.",
+   "quote": "Every Tuesday at 8 a.m., my team and I would spend thirty minutes dissecting the pipeline",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "She closed ten deals herself before making the first sales hire.",
+   "quote": "My rule has always been: a founder should make the first sales hire only after closing ten customers personally.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The 4R method consists of Research, Relevance, Rhythm, Review in that order.",
+   "quote": "That obsession birthed what I later codified as the first “R” in the 4R method: Research... The next breakthrough came when I embraced the Relevance step... With relevance came the need for Rhythm... Finally, the Review step—our weekly pipeline review",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Calloway Shipping was signed seven months after the first email for $410,000 per year.",
+   "quote": "In 2013, I signed my first major contract—Calloway Shipping—seven months after our first email. It was a $410,000‑a‑year agreement",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "The 4R method consists of exactly four steps in the order Research, Relevance, Rhythm, Review.",
+   "quote": "I called it the 4R method: Research, Relevance, Rhythm, Review.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Dana Whitlock was VP of Sales at Routewise for eight years (2012‑2020).",
+   "quote": "In this chapter I will walk you through each R, explain why it matters, and illustrate the point with concrete moments from my eight‑year stint at Routewise.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Routewise’s ARR grew from $1.2 million in 2013 to $38 million in 2020.",
+   "quote": "When I first applied the 4R method at Routewise, I was skeptical that such a simple framework could support a jump from $1.2 million ARR in 2013 to $38 million in 2020.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The sales team grew from 3 reps in 2013 to 64 reps by 2020.",
+   "quote": "The three‑person sales crew in 2013 could each manage a handful of prospects… By 2020, the same process… supported 64 reps across three continents.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Calloway Shipping signed a $410,000‑a‑year contract in March 2015.",
+   "quote": "The result? Jeff replied within two days, setting up a discovery call that would ultimately become a $410,000‑a‑year contract in March 2015.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The first email to Calloway Shipping referenced the addition of 30 refrigerated trucks in Q4 2014.",
+   "quote": "“Hi Jeff, I saw that Calloway added 30 refrigerated trucks in Q4 2014 to serve the expanding demand for temperature‑controlled shipments.”",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Q2 2016 was Routewise’s worst quarter, missing target by 35 percent.",
+   "quote": "…when a lack of consistent Review contributed to our worst quarter—Q2 2016—where we missed our target by 35 percent.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The 48‑hour rule requires a follow‑up within 48 hours after every meeting.",
+   "quote": "The 48‑hour rule stipulates that after every meeting—whether it’s a discovery call, a demo, or an internal debrief—you must send a follow‑up within 48 hours.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The weekly pipeline Review meeting occurs every Tuesday at 8 a.m. and lasts exactly 30 minutes.",
+   "quote": "At Routewise the Review meeting took place every Tuesday at 8 a.m. and lasted exactly thirty minutes.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Proposal discussions are only allowed after the second meeting with a prospect.",
+   "quote": "Follow‑up within 48 h with a reminder of key terms (only after 2nd meeting).",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Dana set a personal rule: no more than 30 minutes of research per prospect.",
+   "quote": "I set a personal rule: no more than 30 minutes of research per prospect.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "Each prospect dossier must include a Competitive Notes line.",
+   "quote": "Always include at least one competitor note in the dossier.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "The research hub is a shared Google Drive folder where reps upload dossiers.",
+   "quote": "We codified the research process into a playbook and built a shared “Research Hub” on Google Drive.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The research checklist mirrors the seven steps outlined in the chapter.",
+   "quote": "The hub included a “Research Checklist” that mirrored the steps above.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The first email to Calloway Shipping received a reply within 48 hours.",
+   "quote": "The email received a reply within 48 hours, and the rest of the process … followed the same disciplined cadence.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Response rate rose from 4% to 17% after implementing structured research.",
+   "quote": "Response Rate hovered around 4 percent … After research became a mandatory step … Response Rate climbed to 17 percent.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Time‑to‑first‑meeting dropped from 21 days to 9 days after research was adopted.",
+   "quote": "Time‑to‑First‑Meeting averaged 21 days … after research … dropped to 9 days.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "By 2015 each rep was required to log at least 10 new dossiers per week.",
+   "quote": "Each rep required to log at least 10 new dossiers per week.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The CRM’s “Research Needed” tag disables the Send Email button until the tag is cleared.",
+   "quote": "If the tag is still attached, the “Send Email” button is disabled.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Dana blocks a 30‑minute “Research Slot” at 9:00 a.m. each morning.",
+   "quote": "On days when my calendar is packed … I block a 30‑minute “Research Slot” at 9:00 a.m. each morning.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Before any outreach, a completed one‑page dossier must exist.",
+   "quote": "My rule is simple: no outreach without a completed dossier.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The “research‑first‑call” ritual involves highlighting three data points and mentioning one within the first two minutes of the call.",
+   "quote": "Another habit that works for me is the “research‑first‑call” ritual… I mention one of those points within the first two minutes.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "In early 2014 Routewise operated out of a garage‑like office with a three‑person sales team.",
+   "quote": "At the start of 2014 we were still operating out of a garage‑like office with a three‑person sales team.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "The first email that secured the Calloway Shipping meeting was a single prospect‑centric sentence about 30 new refrigerated trucks.",
+   "quote": "The email that secured the meeting began with a single, prospect‑centric sentence: “I saw Calloway added 30 refrigerated trucks last quarter; I’m curious how you’re handling the routing complexity that comes with that kind of growth.”",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "The $410,000‑a‑year contract with Calloway Shipping was described as a natural next step after the relevance‑focused call.",
+   "quote": "The $410,000‑a‑year contract was a natural next step.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Relevance hook follows the formula: Recent Event + Implied Problem + Open Question.",
+   "quote": "The formula looks like this: [Recent Event] + [Implied Problem] + [Open Question]",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The “listen‑first” rule: spend 80 percent of the time hearing and 20 percent speaking.",
+   "quote": "The “listen‑first” rule: you spend 80 percent of the time hearing, 20 percent speaking.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Routewise created a “Relevance Playbook” with a library of 50 pre‑tested relevance hooks sorted by industry segment.",
+   "quote": "We codified a “Relevance Playbook” that every new hire reviewed during onboarding. The playbook included: – A library of 50 pre‑tested relevance hooks sorted by industry segment (carrier, shipper, 3PL).",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "During the weekly Tuesday Review, five minutes were allocated to a “Relevance Health Check”.",
+   "quote": "During the weekly Tuesday Review, we dedicated five minutes to “Relevance Health Check”: each rep shared one recent hook, the prospect’s reaction, and any adjustments made.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Over three years the meeting‑to‑close ratio rose from 18 percent to 34 percent.",
+   "quote": "Over the next three years, the average meeting‑to‑close ratio improved from 18 percent to 34 percent.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "First‑outreach response rate increased from 4 percent to 21 percent after adopting relevance.",
+   "quote": "Response Rate to First Outreach – jumped from 4 percent (pre‑relevance) to 21 percent (post‑relevance).",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "42 percent of prospects had not been contacted in more than a week during early 2014.",
+   "quote": "when we ran the Tuesday Review, we discovered that 42 percent of those prospects had not been contacted in more than a week.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Those “ghost leads” accounted for most of the missed revenue in Q2 2016.",
+   "quote": "Those “ghost leads” accounted for most of the missed revenue in Q2 2016, the quarter where we fell short of target by 35 percent.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "After the first relevance‑driven email to Calloway Shipping, a discovery call was scheduled and a follow‑up was sent within 48 hours, and the same rhythm was repeated after every subsequent meeting.",
+   "quote": "Within 48 hours of that call we sent a concise recap, a data point that reinforced the problem, and a clear next step. We repeated that rhythm after every subsequent meeting.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Maximum of three touches per prospect per seven‑day window unless the prospect explicitly asks for more.",
+   "quote": "My guideline is: never send more than three touches in any seven‑day window unless the prospect explicitly asks for more information.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Tuesday Review agenda: walk‑through each prospect’s stage; identify missed 48‑hour follow‑ups; flag prospects exceeding three touches per week; assign owners for overdue follow‑ups.",
+   "quote": "The agenda was fixed: 1. Quick walk‑through of each prospect’s stage. 2. Identify any prospect that missed the 48‑hour follow‑up deadline. 3. Flag any prospect that exceeded the three‑touches‑per‑week limit. 4. Assign owners for overdue follow‑ups and set new next‑step dates.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "In Q2 2016 the Review showed refrigerated‑truck prospects needed a bi‑weekly rhythm, leading to an 8 percent uplift in close rates for that vertical by Q4 2016.",
+   "quote": "In Q2 2016, the Review showed that a cluster of prospects in the refrigerated‑truck segment were consistently requesting longer decision timelines… We adjusted the cadence for that segment to a bi‑weekly rhythm… The adjustment contributed to a modest 8 percent uplift in close rates for that vertical",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The loss of Mendes Cold Chain in 2017 was caused by a three‑week delayed follow‑up, not by price.",
+   "quote": "After a promising discovery call, we followed up with a detailed feature list three weeks later—well beyond the 48‑hour window… By the time we finally sent a proposal, the prospect’s budget had already been allocated elsewhere.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "A Rhythm Playbook was created for onboarding new hires, containing a checklist of follow‑up tasks, a pre‑filled email template, and a “Touch‑Count” dashboard in Salesforce.",
+   "quote": "We codified a “Rhythm Playbook” that every new hire reviewed during onboarding… a checklist of required follow‑up tasks for each stage… a “Touch‑Count” dashboard in Salesforce that highlighted reps who exceeded three touches in a week.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Dana’s personal daily schedule while still writing code and fundraising included a 30‑minute Tuesday Review at 8 a.m., prospecting block at 9:30 a.m., call block at 10:30 a.m., demo block at 2 p.m., and a 30‑minute end‑of‑day follow‑up sweep at 4:30 p.m.",
+   "quote": "8:00 a.m. – Tuesday Review – … 9:30 a.m. – Morning Prospecting Block (1 hour)… 10:30 a.m. – First Call Block (2 hours)… 2:00 p.m. – Demo/Deep‑Dive Block (2 hours)… 4:30 p.m. – End‑of‑Day Follow‑Up Sweep (30 minutes)…",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The Review agenda consists of four specific questions: deals moved forward, stalled deals, actions to reactivate, and forecast for the next 30, 60, and 90 days.",
+   "quote": "The core of the Review is a four‑question framework. … The questions are: 1. What deals moved forward this week? 2. Which deals stalled, and why? 3. What data or actions do we need to reactivate stalled opportunities? 4. What is our forecast for the next 30, 60, and 90 days?",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "Each rep must spend five minutes before the Review updating the CRM with a one‑sentence note and flagging red items.",
+   "quote": "The key is discipline: each rep spends five minutes before the meeting updating the deal stage, adding a one‑sentence note on progress, and flagging any “red” items that need attention.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "During the Review, each deal is limited to a two‑sentence update.",
+   "quote": "We deliberately kept the discussion to thirty minutes, and we enforced a strict “two‑sentence limit” per deal.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The Review uses a shared Google Sheet with columns: Last Contact, Next Action Due, Touch Count (7 days), Stage, Deal Value, Owner.",
+   "quote": "All owners write the action into the shared pipeline spreadsheet with a due date. The spreadsheet is color‑coded … A shared Google Sheet held the pipeline, with columns for “Last Contact,” “Next Action Due,” “Touch Count (7 days),” “Stage,” “Deal Value,” and “Owner.”",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Rows that miss the 48‑hour follow‑up turn red; rows with more than three touches in a week turn orange.",
+   "quote": "Conditional formatting turned any row that missed the 48‑hour follow‑up into red, and any row with more than three touches in a week into orange.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "A Zapier workflow sends a Slack reminder to the owner when a red row is detected.",
+   "quote": "A simple Zapier workflow sent a Slack reminder to the owner when a red row was detected.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Weighted forecast probabilities: 70% for Proposal Sent stage, 30% for Discovery Call stage.",
+   "quote": "For instance, a prospect in the “Proposal Sent” stage carried a 70 percent probability, while a prospect in “Discovery Call” carried 30 percent.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Follow‑Up Compliance improved from 62% (pre‑Review, 2013) to 96% (post‑Review, 2015 onward).",
+   "quote": "Follow‑Up Compliance – The percentage of meetings that received a 48‑hour follow‑up. Pre‑Review (2013) it hovered at 62 percent; post‑Review (2015 onward) it climbed to 96 percent.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Pipeline Velocity dropped from an average of 180 days (2013) to 112 days (2020).",
+   "quote": "Pipeline Velocity – Average days from first outreach to closed‑won. The metric dropped from 180 days in 2013 to 112 days by 2020.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Deal Conversion Rate rose from 22% (2014) to 38% (2018).",
+   "quote": "Deal Conversion Rate – Percentage of qualified leads that progressed to a second meeting. It rose from 22 percent in 2014 to 38 percent in 2018.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The first outreach email to Jeff Miller was sent on 18 November 2014.",
+   "quote": "I sent the email on 18 November 2014 and immediately set a 48‑hour follow‑up task in Outlook...",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "The discovery call with Jeff Miller took place on Thursday, 20 November 2014 and lasted 27 minutes.",
+   "quote": "The discovery call on Thursday, 20 November 2014 lasted 27 minutes.",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "A follow‑up email summarising the discovery call was sent on 22 November 2014.",
+   "quote": "The follow‑up email, sent on 22 November, was concise and data‑driven...",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "The product demo was delivered on 2 December 2014 and lasted 45 minutes.",
+   "quote": "The demo on 2 December was the third R in action: Rhythm... I allocated a full 45 minutes...",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "A technical deep‑dive call with IT lead Sarah Nguyen occurred on 9 December 2014.",
+   "quote": "Sarah joined a 60‑minute call on 9 December.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "The proof‑of‑concept (PoC) trial ran from 15 December 2014 through 22 December 2014.",
+   "quote": "The PoC ran from 15 December 2014 through 22 December.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "PoC results showed a 5 percent mileage reduction, $4,800 fuel savings, and planning time cut from 2 hours to 30 minutes.",
+   "quote": "Routing Efficiency: 5 percent reduction in total miles... Fuel Savings: $4,800 saved... Planning Time: Reduction from 2 hours to 30 minutes...",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The CFO meeting to review the financial model was held on 5 January 2015.",
+   "quote": "I scheduled the meeting for 5 January 2015.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The formal proposal was sent on 6 January 2015, pricing the solution at $410,000 per year, payable quarterly, with a 12‑month minimum and a 10 percent early‑termination discount after the first year.",
+   "quote": "Pricing & Terms – $410,000 per year, payable quarterly, with a 12 month minimum commitment and a 10 percent early‑termination discount if the contract ends after the first year.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The board gave final approval on 20 January 2015.",
+   "quote": "On 20 January, I received the board’s approval email: “We are pleased to move forward with Routewise at the terms outlined...”.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "A performance‑bond clause was offered: a month’s subscription credit if integration exceeds the six‑week timeline.",
+   "quote": "I offered a performance‑bond clause that would credit a month’s subscription if the integration exceeded the six‑week timeline.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Mendes Cold Chain appeared on a trade‑show exhibitor list for the 2017 International Food Logistics Expo.",
+   "quote": "Mendes Cold Chain appeared on a trade‑show exhibitor list for the 2017 International Food Logistics Expo.",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "Mendes operates a fleet of 95 trucks, 40 of which are reefers.",
+   "quote": "The brochure highlighted that they operated a fleet of 95 trucks, 40 of which were reefers.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "Mendes had just secured a three‑year contract with a regional grocery cooperative.",
+   "quote": "they had just secured a three‑year contract with a regional grocery cooperative.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "The CFO of Mendes is Luis Alvarez.",
+   "quote": "Their CFO, Luis Alvarez, was quoted saying, “We need a dispatch system that can guarantee temperature compliance while keeping costs tight.”",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "A 30‑minute research window titled “Research – Mendes Cold Chain” was logged in Dana’s calendar.",
+   "quote": "I logged a 30‑minute research window in my calendar, titled “Research – Mendes Cold Chain,”",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "Mendes was estimated to have $45 million in annual revenue with 12 percent recent growth.",
+   "quote": "Company Overview – $45 million in annual revenue (estimated from industry reports), recent growth of 12 percent",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Decision‑maker map includes Luis Alvarez (CFO), Ana Ramos (VP of Operations), and Marco Pereira (Head of IT).",
+   "quote": "Decision‑Maker Map – Luis Alvarez (CFO), Ana Ramos (VP of Operations), and Marco Pereira (Head of IT).",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Mendes’s 2016 capital‑expenditure budget allocated $200,000 for software upgrades.",
+   "quote": "the company’s public filings revealed a 2016 capital‑expenditure budget of $1.2 million, of which only $200,000 was earmarked for software upgrades.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Discovery call on 14 March 2017 revealed fuel cost $800,000 per year and a required 10 percent reduction.",
+   "quote": "Current fuel cost for refrigerated trucks: roughly $800,000 per year… Desired ROI: a $80,000 reduction in fuel spend within six months.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "The standard subscription fee for a fleet of Mendes’s size was $410,000 per year.",
+   "quote": "the subscription fee we typically priced for a fleet of Mendes’s size: $410,000 per year.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "A revised proposal offered a $280,000 per year subscription plus a $30,000 implementation fee.",
+   "quote": "I sent a revised proposal on 12 April… listing a subscription fee of $280,000 per year, a $30,000 implementation fee",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "FrostLine Solutions offered a $150,000 annual subscription for a comparable routing engine.",
+   "quote": "FrostLine Solutions, which was offering a $150,000 annual subscription for a comparable routing engine",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "The proposal must be sent within 48 hours of the final review meeting.",
+   "quote": "The proposal is sent within 48 hours of the final review meeting.",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The proposal template has six sections and must be no more than two pages total.",
+   "quote": "We refined a six‑section template at Routewise... Keep each section short—no more than two pages total.",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "A “Proposal Ready” checklist of eight items is used before sending a proposal.",
+   "quote": "Below is the checklist I use for every prospect that reaches the proposal stage... 1. Verify Decision‑Maker Alignment ... 8. Document in the Review.",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Mendes Cold Chain’s software budget cap was $200,000.",
+   "quote": "Luis responded that the figure far exceeded the $200,000 software budget his CFO had allocated.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "Mendes Cold Chain’s standard subscription fee was $410,000 per year.",
+   "quote": "Our standard subscription at $410,000 per year.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Calloway Shipping’s CFO review meeting occurred on 5 January 2015.",
+   "quote": "After the second meeting (the CFO review on 5 January 2015)...",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "The Calloway Shipping proposal was scheduled to be sent on 7 January 2015.",
+   "quote": "we drafted the proposal within minutes after the CFO meeting, populated the template, and scheduled the delivery for 7 January.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The Calloway Shipping contract was executed on 2 March 2015, exactly seven months after the first email.",
+   "quote": "The contract was executed on 2 March—exactly seven months after the first email.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The Mendes proposal email body mentions a projected $58,000 annual net benefit and a 20 percent payback requirement.",
+   "quote": "I’ve attached a detailed proposal that outlines ... projected $58,000 annual net benefit. ... meet your 20 percent payback requirement.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "The first dedicated salesperson was titled “Enterprise Account Executive”.",
+   "quote": "At Routewise the first dedicated salesperson we hired after closing ten deals was titled “Enterprise Account Executive.”",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "The first rep’s quota is $1.5 million ARR in the first 12 months.",
+   "quote": "Quota: $1.5 million in ARR in the first 12 months, equivalent to roughly 3‑4 new customers at the average contract size we had proven in our ten deals.",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Base salary for the first rep is $85,000 USD.",
+   "quote": "Base Salary: $85,000 USD.",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "Variable pay (On‑Target Earnings) for the first rep is $115,000 USD.",
+   "quote": "Variable Pay (On‑Target Earnings, OTE): $115,000 USD, split as follows:",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Compensation split: 40 % tied to Qualified Opportunities, 30 % to Demo‑to‑Proposal conversion, 30 % to Proposal‑to‑Close conversion.",
+   "quote": "40 percent tied to Qualified Opportunities (meeting the 8 Qo/month target). … 30 percent tied to Demo‑to‑Proposal Conversion. … 30 percent tied to Proposal‑to‑Close Conversion.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "Quarterly Accelerator multiplies the variable component by 1.25 if quota is exceeded by more than 20 %.",
+   "quote": "We also added a Quarterly Accelerator: if the rep exceeds the quarterly quota by more than 20 percent, the variable component for that quarter is multiplied by 1.25.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "First 30‑day milestones: weeks 1‑2 complete at least five research dossiers and send relevance‑first outreach; weeks 3‑4 conduct at least three discovery calls with 48‑hour recap emails; end of month present a mini‑pipeline Review.",
+   "quote": "Week 1‑2: Complete at least five research dossiers and send relevance‑first outreach to each.\nWeek 3‑4: Conduct at least three discovery calls, each followed by a 48‑hour recap email.\nEnd of Month: Present a mini‑pipeline Review to the leadership team, highlighting qualified opportunities, demo sche",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "For the first six weeks, the founder and the new rep sat together during the Tuesday 8 a.m. Review.",
+   "quote": "For the first six weeks, the founder and the new rep sat together during the Tuesday 8 a.m. Review.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "A “Feature Friday” 30‑minute session where the product team demos a single feature and the sales team practices fielding objections.",
+   "quote": "We instituted a “Feature Friday”—a 30‑minute session where the product team demos a single feature and the sales team practices fielding objections.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "A new pricing tier called “Core Package” was created at $280,000 per year after the first rep reported midsize shippers balked at $410,000.",
+   "quote": "When the rep reported that several midsize shippers balked at the $410,000 price, we created a “Core Package” priced at $280,000 (the same adjustment we eventually made in the Mendes negotiation).",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The first rep’s territory is North America, focusing on carriers with 100‑250 trucks and shippers handling temperature‑controlled freight.",
+   "quote": "Territory: North America, focusing on carriers with 100‑250 trucks and shippers handling temperature‑controlled freight.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Q2 2016 booked only $1.16 million in new ARR, 35 percent shy of target.",
+   "quote": "By the end of Q2 we had booked only $1.16 million in new ARR—35 percent shy of where we needed to be to stay on track.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "Quarterly ARR target was roughly $1.78 million.",
+   "quote": "The quarterly targets were therefore roughly $1.78 million each.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "The CRM showed 127 active opportunities, only 12 had moved beyond the Research stage.",
+   "quote": "Our CRM showed 127 active opportunities, but only 12 of them had moved beyond the “Research” stage.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Discovery‑to‑Demo conversion fell from 45 percent to 28 percent; Demo‑to‑Proposal fell from 35 percent to 19 percent.",
+   "quote": "The Discovery‑to‑Demo conversion fell from our historic 45 percent to 28 percent; Demo‑to‑Proposal slipped from 35 percent to 19 percent.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "Closed deals were delayed an extra 30‑45 days because implementation discussions stalled.",
+   "quote": "Even the deals that did close were delayed an extra 30‑45 days because the implementation discussions stalled.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "By mid‑2016 the team had added ten new SDRs and three junior Account Executives.",
+   "quote": "By mid‑2016 we had hired ten new SDRs and three junior Account Executives.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "The research checklist had been reduced to a quick “Google the company and add a name.”",
+   "quote": "the research checklist … had been stripped down to a quick “Google the company and add a name.”",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "Second‑meeting rate dropped from 22 percent to 13 percent.",
+   "quote": "the rate at which we earned the second meeting … dropped from an average of 22 percent of initial contacts to 13 percent.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "41 percent of meetings in Q2 did not receive a follow‑up within 48 hours.",
+   "quote": "Our CRM showed that 41 percent of meetings in Q2 did not receive a follow‑up within 48 hours.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "A missed follow‑up after an April 7 demo cost an estimated $120,000 ARR.",
+   "quote": "the prospect’s decision‑maker turned to a competitor … missed follow‑up cost us an estimated $120,000 ARR that quarter.",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "The weekly Review stopped using conditional formatting to flag overdue follow‑ups or “red” rows.",
+   "quote": "We stopped using conditional formatting to flag overdue follow‑ups or “red” rows, and the Review devolved into a quick walk‑through of numbers.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "A fifth question was added to the Review agenda: “Are there any price or budget alerts that need escalation?”",
+   "quote": "we added a fifth: “Are there any price or budget alerts that need escalation?”",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "The author creates a shared Google Drive folder titled “Sales Playbook – 2026”.",
+   "quote": "Create a shared Google Drive folder titled “Sales Playbook – 2026.”",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "An Outlook macro is installed that automatically creates a “48‑Hour Follow‑Up” task whenever a meeting is logged.",
+   "quote": "Install the Outlook macro (or your email client’s equivalent) that automatically creates a “48‑Hour Follow‑Up” task whenever you log a meeting.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "The Ideal Customer Profile (ICP) includes fleet size 80‑200 trucks, recent refrigerated‑fleet expansion, and annual logistics spend > $4 million.",
+   "quote": "Write three to five attributes that matter most (e.g., fleet size 80‑200 trucks, recent refrigerated‑fleet expansion, annual logistics spend > $4 million).",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "The plan requires completing ten prospect dossiers in the first two weeks.",
+   "quote": "Populate the First 10 Dossiers – Identify ten companies that meet your ICP.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "A library of at least five proven relevance‑hook templates per primary vertical must be built by week 3.",
+   "quote": "A library of at least five proven hook templates per primary vertical.",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "A “Touch Count (7 days)” column is added to the pipeline sheet with orange conditional formatting if the count exceeds three.",
+   "quote": "Set conditional formatting to turn orange if the count exceeds three.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "The “ten‑deal rule” is introduced: the founder must close ten customers before hiring the first sales rep.",
+   "quote": "the ten‑deal rule, and the weekly Review kept the engine from stalling",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "A “Rhythm compliance score” target of ≥ 90 % is set for weekly tracking.",
+   "quote": "Rhythm Compliance Score | ≥ 90 % | Reflects adherence to the 48‑hour rule.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "A visual “90‑Day Success Map” board is provided to track weekly progress across the four Rs.",
+   "quote": "Below is a visual shorthand you can copy onto a whiteboard or a Confluence page.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "The hiring checklist includes a compensation split of 40 % Qo, 30 % D2P, 30 % P2C.",
+   "quote": "compensation structure (40 % Qo, 30 % D2P, 30 % P2C).",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "The first sales hire’s quota is $1.5 million ARR in the first 12 months.",
+   "quote": "quota ($1.5 million ARR in 12 months)",
+   "ch": 12,
+   "id": "E128"
+  }
+ ],
+ "done": true
+}

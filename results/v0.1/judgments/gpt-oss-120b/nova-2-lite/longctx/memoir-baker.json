@@ -1,0 +1,1120 @@
+{
+ "brief": "memoir-baker",
+ "model": "Nova 2 Lite",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I was born on the 3rd of March, 1951, in the Croix-Rousse district of Lyon... My father, Marcel Vasseur, worked as a mechanic at the railway depot... Odette came along three years after me, in 1954... our flat was small, tucked above a silk workshop",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2090,
+    "out": 1620,
+    "sec": 13.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "In 1973, on my seventeenth birthday, Monsieur Charvet took me aside.",
+     "why": "Henri, born 3 March 1951, would be 22 in 1973, not 17.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In November of that same year, my father died.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3171,
+    "out": 2719,
+    "sec": 15.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The decision to leave France wasn’t made lightly. It was the winter of 1974, and I was twenty-three years old... I boarded the plane in late August 1974, my stomach a mix of nerves and excitement.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3094,
+    "out": 2428,
+    "sec": 11.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "The winter of 1974 had been a trial by ice and snow, but by the time spring warmed the city, I was twenty-three years old",
+     "why": "Henri would be 24 in spring 1975 after his March 3 birthday, so age 23 contradicts his birth date",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I continued working nights at Jean Duclos’s bakery on rue Saint-Henri... I worked from 2 a.m. until the afternoon... I enrolled in evening classes to improve my English and Canadian French... Every Sunday, I sat down to write a letter to Mum and Odette.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3596,
+    "out": 3041,
+    "sec": 19.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "The bakery on rue Saint-Denis had become more than just a place to sell bread.",
+     "why": "Chapter 5 is set in 1976‑1977, but F08 states the bakery opened on 2 May 1986, so it could not already be an established community hub.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "On June 18, 1977, we stood before our friends and family in the church of Saint-Jean-Baptiste, the same place where we had first met.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3489,
+    "out": 2313,
+    "sec": 12.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "The day Paul was born, the bakery was quiet, the air still carrying the scent of dough from the night before.",
+     "why": "Implies the bakery existed in 1979, but it officially opened on 2 May 1986.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "In 1983, three years after Paul’s birth, Hélène gave birth to our daughter, Claire.",
+     "why": "States Paul was born three years before 1983, i.e., in 1980, contradicting his birth year of 1979.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4123,
+    "out": 2672,
+    "sec": 15.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "By 1986, Hélène and I had been running the bakery on rue Saint-Denis for almost ten years.",
+     "why": "The bakery is stated in F08 to have opened on 2 May 1986, so it could not have been running for ten years by 1986.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "On May 2, 1986, we opened the doors of Le Pain Doré.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4635,
+    "out": 3546,
+    "sec": 14.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On the ninth day, the storm finally began to ease. The power came back on, a slow and gradual restoration that brought relief to the entire city... I continued to keep Bertha burning, not just for the bakery, but for the neighbourhood. I packed the bread into warm bags and took it to my neighbours.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4448,
+    "out": 3282,
+    "sec": 13.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Hélène was at home with Paul and Claire, who were now twelve and eight years old.",
+     "why": "In 2008 Paul would be 29 (born 1979) and Claire 25 (born 1983), not 12 and 8.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "My right forearm brushed against the hot door, and the searing pain was instant and intense... I called Hélène... I was taken to a small examination room... The doctors confirmed that the burn was severe but not life‑threatening... I would slow down, but I wouldn’t step away entirely.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5270,
+    "out": 2822,
+    "sec": 11.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F12",
+     "quote": "The following morning, I arrived at the bakery one last time as the owner.",
+     "why": "F12 states that after the 2015 sale Henri no longer owns or runs the bakery.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "As we locked up the bakery that night, I handed Malik the keys.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5829,
+    "out": 3023,
+    "sec": 17.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Paul, now a young man of twenty, was off at university",
+     "why": "Paul was born in 1979 (or 1980) so he would be about 38‑39 in 2018, not twenty",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "Paul, now twenty‑one, was patient",
+     "why": "Paul’s birth year makes him far older than twenty‑one in 2018‑2019",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "Claire, thirteen, was growing into a bright, curious young woman",
+     "why": "Claire was born in 1983, so she would be about 35 in 2018, not thirteen",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F12",
+     "quote": "I would sit in the back, tending to Bertha, baking bread as I had always done",
+     "why": "After selling the bakery in 2015 Henri neither owns nor runs it, yet he is described as baking bread",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "On March 12, 2019, she died in her sleep.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6152,
+    "out": 2823,
+    "sec": 24.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E98",
+     "quote": "Paul was born in 1979, and Claire in 1983.",
+     "why": "E98 says Paul was twelve in 2008, implying a birth year around 1996, which conflicts with the 1979 birth year stated here.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Now, in 2026, at seventy‑five years old, I write to you, my grandchildren, to share what bread and a life of work have taught me.",
+    "verified": true
+   },
+   "new_facts_kept": 5,
+   "new_facts_offered": 5,
+   "call": {
+    "in": 5706,
+    "out": 4807,
+    "sec": 29.7,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Henri Vasseur was born on 3 March 1951 in the Croix‑Rousse district of Lyon.",
+   "quote": "I was born on the 3rd of March, 1951, in the Croix‑Rousse district of Lyon",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Henri’s father is Marcel Vasseur, a mechanic at the railway depot.",
+   "quote": "My father, Marcel Vasseur, worked as a mechanic at the railway depot",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Henri’s mother was a seamstress who made garments for ladies in Lyon.",
+   "quote": "My mother, Odette’s mother, was a seamstress. She stitched garments for ladies in Lyon",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Henri has one younger sister, Odette, born in 1954.",
+   "quote": "Odette came along three years after me, in 1954",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The family lived in a small flat above a silk workshop in Croix‑Rousse.",
+   "quote": "Our flat was small, tucked above a silk workshop",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The silk workshop below their flat closed in 1965 when Henri was fourteen.",
+   "quote": "In 1965, when I was fourteen, everything began to shift. The silk workshop below our flat was closing down",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The owner of the silk workshop fell ill, prompting the closure.",
+   "quote": "The owner had fallen ill, and the business ... was shutting its doors",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Henri’s first exposure to baking was watching the local boulangerie’s baker shape dough.",
+   "quote": "I’d watch through the window as the baker worked, his hands moving with practiced ease, shaping dough into perfect loaves",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Henri helped his mother with simple kitchen tasks such as stirring a pot and kneading dough.",
+   "quote": "Mum would sometimes let me help with simple tasks—stirring a pot, kneading dough",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Henri’s childhood included playing on the rooftop of their building.",
+   "quote": "One of our favourite places was the rooftop of our building",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Henri’s father built a small handmade model of a train for him during a break.",
+   "quote": "He came home with a small, handmade model of a train. He had built it during his breaks",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Henri’s mother prepared simple meals such as stew or soup for the family.",
+   "quote": "Mum would have supper ready—simple things, usually, like stew or soup",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Henri began his apprenticeship at Boulangerie Charvet in Lyon at age 15 in 1966.",
+   "quote": "I was fifteen when I began my apprenticeship at Boulangerie Charvet, a small, well‑respected bakery on the other side of Lyon. It was 1966",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The bakery is named Boulangerie Charvet and is located on the other side of Lyon.",
+   "quote": "Boulangerie Charvet, a small, well‑respected bakery on the other side of Lyon",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Monsieur Charvet is a tall, thin man with arms like tree trunks.",
+   "quote": "Monsieur Charvet, the baker, was a tall, thin man with arms like tree trunks",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Henri worked from three in the morning until the afternoon.",
+   "quote": "you start at three in the morning… I worked from three in the morning until the afternoon",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Henri learned to use a sourdough starter kept in a glass jar on the back shelf.",
+   "quote": "Monsieur Charvet had a small starter, a thick, bubbly mixture that he kept in a glass jar on the back shelf",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Henri was told that \"Sourdough is life\" by Monsieur Charvet.",
+   "quote": "“Sourdough is life,” he told me once",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Monsieur Charvet predicted Henri would one day have his own bakery.",
+   "quote": "“One day, you’ll have your own bakery.”",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Regular customer Monsieur Dubois buys a small loaf of sourdough and a pain au chocolat each morning.",
+   "quote": "He came in every morning at seven… always bought the same thing: a small loaf of sourdough and a single pain au chocolat",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Henri’s mother made him a packed lunch of cheese, bread, and a small apple on his first apprenticeship day.",
+   "quote": "Mum had made me a packed lunch—cheese, bread, and a small apple",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Henri occasionally had midnight snacks with his sister Odette.",
+   "quote": "I had never been up at that hour in my life, except for the occasional midnight snack with Odette",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Henri’s father worked as a mechanic at the railway depot.",
+   "quote": "the funeral was small, just family and a few of Dad’s colleagues from the railway depot",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Marcel Vasseur died of a heart attack in November 1973.",
+   "quote": "the memory of my father’s death the previous November still lingered",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Henri boarded a plane to Montreal in late August 1974.",
+   "quote": "I boarded the plane in late August 1974, my stomach a mix of nerves and excitement.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Henri stayed with a distant cousin named Claire Lambert in the Plateau Mont‑Royal neighbourhood.",
+   "quote": "I had arranged to stay with a distant cousin, Claire Lambert, who had emigrated to Montreal a few years earlier.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Henri enrolled in evening classes to improve his English and Canadian French.",
+   "quote": "I enrolled in evening classes to improve my English and Canadian French",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Jean Duclos told Henri, “You’ve got baker’s hands… we’ll see how you fare at three in the morning.”",
+   "quote": "“You’ve got baker’s hands,” he said, examining them. “We’ll see how you fare at three in the morning.”",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Henri wrote letters to his mother and sister Odette every Sunday.",
+   "quote": "I wrote to Mum and Odette every Sunday, my letters filled with descriptions of the city",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Henri’s first Montreal winter (1974‑1975) was brutal and snowy.",
+   "quote": "My first Montreal winter was brutal. The cold was a physical presence, seeping into my bones",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Henri heard whispers of opening his own bakery at a local community centre.",
+   "quote": "It was there that I first heard whispers of opening my own bakery.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Henri imagined his future bakery would be filled with the scent of fresh sourdough.",
+   "quote": "I imagined a place where the air would be filled with the scent of fresh sourdough",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Henri’s sister Odette was alive and receiving his letters in 1974‑1975.",
+   "quote": "I wrote to Mum and Odette every Sunday",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Henri’s cousin Claire Lambert lived in a small apartment in the Plateau Mont‑Royal neighbourhood.",
+   "quote": "Claire welcomed me into her small apartment in the Plateau Mont‑Royal neighbourhood",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Henri works nights at Jean Duclos’s bakery on rue Saint-Henri",
+   "quote": "I continued working nights at Jean Duclos’s bakery on rue Saint-Henri",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Henri works from 2 a.m. until the afternoon",
+   "quote": "I worked from 2 a.m. until the afternoon",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Henri enrolls in evening classes to improve his English and Canadian French",
+   "quote": "I enrolled in evening classes to improve my English and Canadian French",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Henri lives in Claire’s apartment in the Plateau Mont‑Royal neighbourhood",
+   "quote": "the small table in my corner of Claire’s apartment",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Mum writes Henri a letter every week",
+   "quote": "Mum’s letters were my anchor. She wrote every week",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Mum tells Henri about a bakery for sale on rue Saint‑Denis",
+   "quote": "Mum wrote about a small bakery for sale in the neighbourhood. It was on rue Saint-Denis",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The bakery for sale is owned by Pierre Lavoie, who has run it for over thirty years",
+   "quote": "the owner was retiring, and the business was available... a kind man named Pierre Lavoie. He had run the bakery for over thirty years",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Henri negotiates a lease and plans to take over the bakery on rue Saint‑Denis",
+   "quote": "We agreed on a lease, and I began to make plans to take over the business",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Regular customer Marie‑Claire is a schoolteacher who comes every morning for a baguette and croissant",
+   "quote": "One of my regulars was a woman named Marie-Claire, a schoolteacher who lived a few blocks away. She came in every morning for a baguette and a croissant",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Regular customer Luc is a university student who comes every afternoon for a pain au chocolat and coffee",
+   "quote": "Another regular was a young man named Luc, a student at the university. He came in every afternoon for a pain au chocolat and a coffee",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Henri continues to write letters to Mum and Odette from his bakery",
+   "quote": "In the quiet moments between baking sessions, I would sit at the small table in the back of the bakery... and write to Mum and Odette",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Henri recalls his father’s quiet strength as motivation",
+   "quote": "I remembered Dad’s quiet strength, Mum’s meticulous care, and Odette’s boundless energy",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Henri turned twenty‑five in the fall of 1976.",
+   "quote": "In the fall of 1976, I turned twenty‑five.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Henri works from 2 a.m. until the afternoon at his bakery on rue Saint‑Denis.",
+   "quote": "Work kept me busy from 2 a.m. until the afternoon",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Henri writes letters to Mum and Odette most evenings.",
+   "quote": "most evenings I spent writing letters to Mum and Odette",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Henri attended a dance at the church hall of Saint‑Jean‑Baptiste in fall 1976.",
+   "quote": "I had heard about a dance being held at the church hall of Saint‑Jean‑Baptiste",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Henri met Hélène Tremblay at that dance.",
+   "quote": "It was near the end of the evening when I first saw her. Hélène Tremblay stood near the edge of the dance floor",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Hélène is a teacher working at a nearby school.",
+   "quote": "She told me she was a teacher, working at a school just a few streets over.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Hélène speaks English with a Quebec accent.",
+   "quote": "Her English was still marked with a Quebec accent",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Henri and Hélène walked together on a Sunday along Saint‑Laurent Boulevard.",
+   "quote": "One Sunday, I closed the bakery early and we went for a walk along the Saint‑Laurent Boulevard.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Hélène declared her love to Henri on her balcony.",
+   "quote": "she turned to me and said, “Henri, I love you.”",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Henri and Hélène married on 18 June 1977 at the church of Saint‑Jean‑Baptiste.",
+   "quote": "On June 18, 1977, we stood before our friends and family in the church of Saint‑Jean‑Baptiste",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Henri and Hélène plan to have a family together.",
+   "quote": "We began planning our future, talking about marriage and the life we wanted to build together.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The bakery on rue Saint‑Denis serves as a community hub where people gather.",
+   "quote": "The bakery on rue Saint‑Denis had become more than just a place to sell bread. It was a community hub, a place where people gathered, shared stories, and supported one another.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Paul was born (implied year 1980) on a day when the bakery was already operating.",
+   "quote": "The day Paul was born, the bakery was quiet, the air still carrying the scent of dough from the night before.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Claire was born in 1983, three years after Paul’s birth.",
+   "quote": "In 1983, three years after Paul’s birth, Hélène gave birth to our daughter, Claire.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Henri took the morning off on the day Paul was born.",
+   "quote": "I had taken the morning off, my hands trembling with a mixture of fear and excitement.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Henri worked extra jobs: helped other bakeries, worked as a dishwasher at a small café near the university, and did odd jobs around the neighbourhood.",
+   "quote": "I helped out at other bakeries during their peak hours, worked as a dishwasher at a small café near the university, and even did odd jobs around the neighbourhood.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The family lived in a small apartment shared by Henri, Hélène, Paul and Claire.",
+   "quote": "the small apartment we shared with Hélène",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Henri often sat at a small table in the back of the bakery, drinking coffee and reviewing the day’s sales numbers.",
+   "quote": "I would sit at the small table in the back of the bakery, a cup of coffee in hand",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Paul helped Henri shape dough in the bakery as he grew older.",
+   "quote": "Paul would help me shape dough, his small hands carefully following my movements.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Claire sat at the counter watching Henri work, fascinated by the bakery.",
+   "quote": "Claire would sit at the counter, watching me work, her eyes wide with fascination.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Henri’s mother (referred to as Mum) is remembered for meticulous care, influencing Henri’s work ethic.",
+   "quote": "I thought of my father, of the quiet strength he had shown, and of Mum’s meticulous care.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Henri’s father, Marcel, is recalled for quiet strength, despite having died before Henri left France.",
+   "quote": "In those moments, I thought of my father, of the quiet strength he had shown",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "The bakery’s sign features a golden sun rising over the words “Le Pain Doré”—The Golden Bread.",
+   "quote": "The sign above the door was simple, a golden sun rising over the words “Le Pain Doré”—The Golden Bread.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The bakery’s walls are painted a warm, earthy tone.",
+   "quote": "The walls were painted a warm, earthy tone, and the shelves were stocked with an assortment of breads, pastries, and cakes.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The bakery’s wooden counter shows marks of years of use.",
+   "quote": "a wooden counter that wore the marks of years of use",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The rent for the bakery was affordable.",
+   "quote": "The rent was affordable, and the location was ideal—right in the heart of the city",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "The first day the bakery sold out its breads by noon.",
+   "quote": "We sold out of our breads by noon, and the atmosphere was electric.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Money remained tight during the early years of the bakery.",
+   "quote": "Money remained tight, but we made do, finding joy in the small moments",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Henri built a wood‑fired oven called Bertha, a massive structure of refractory brick and steel with a dome‑shaped top.",
+   "quote": "I built Bertha myself... the oven was a massive structure, made of refractory brick and steel, with a dome-shaped top",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Bertha is fueled with oak, maple, and ash wood sourced from local suppliers.",
+   "quote": "I sourced the wood—oak, maple, and ash—from local suppliers, each piece carefully selected for its density and ability to burn evenly.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Regular customer Madame Rousseau, an elderly woman, comes every morning for a loaf of sourdough and a pain au chocolat.",
+   "quote": "One of our regular customers was an elderly woman named Madame Rousseau. She lived a few blocks away and came in every morning for a loaf of sourdough and a pain au chocolat.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Regular customer Malik Benali, a university student, comes every afternoon for coffee and a baguette and later helps at the bakery.",
+   "quote": "Another regular was a young man named Malik Benali. He was a student at the university, always busy, always in a hurry. He came in every afternoon for a coffee and a baguette, and we would talk about everything… over time, he began to help out at the bakery",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Henri often sat at a small table in the back of the bakery, drinking coffee and reviewing the day’s sales numbers.",
+   "quote": "I would sit at the small table in the back of the bakery, a cup of coffee in hand, and think about the future.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The ice storm hit on the evening of January 5 1998.",
+   "quote": "The storm hit on the evening of January 5th.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "The bakery had no power for nine days, ending on the ninth day of the storm.",
+   "quote": "On the ninth day, the storm finally began to ease. The power came back on, a slow and gradual restoration...",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Henri kept the wood‑fired oven Bertha burning throughout the outage.",
+   "quote": "I knew that keeping her burning would be crucial... I continued to keep Bertha burning, not just for the bakery, but for the neighbourhood.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Henri gave free bread to neighbours, including Madame Rousseau.",
+   "quote": "I packed the bread into warm bags and took it to my neighbours. Madame Rousseau, who lived a few blocks away, was one of the first to receive some.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Henri’s wife Hélène, and children Paul and Claire were at home during the storm.",
+   "quote": "When I arrived at our apartment, Hélène greeted me with a warm smile and a cup of tea. Paul and Claire were bundled up on the couch...",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Hélène prepared tea and lit candles in the apartment during the power outage.",
+   "quote": "the only light came from the candles Hélène had lit.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Henri drank hot chocolate while tending to Bertha during the outage.",
+   "quote": "I sat by it, my hands wrapped around a mug of hot chocolate, and watched the flames.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Neighbouring water pipes froze; Henri helped prevent them from bursting by using hot water and blankets.",
+   "quote": "There’s a problem. The water pipes have frozen... We’ll use hot water and blankets to thaw them out.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The storm caused trees to fall, blocking roads and bringing down power lines.",
+   "quote": "Trees had fallen, blocking some roads, and the power lines were down in several places.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Henri thought about his father’s quiet strength during the crisis.",
+   "quote": "I thought about my father, about the quiet strength he had shown, and about the lessons he had taught me.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "The bakery served as a community beacon, offering warmth and bread during the ice storm.",
+   "quote": "I continued to keep Bertha burning, not just for the bakery, but for the neighbourhood.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Henri’s oven Bertha was still burning strongly after nine days of continuous use.",
+   "quote": "Bertha was still burning, her fire strong and steady.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Henri has an apprentice named Malik.",
+   "quote": "I left a note for my apprentice, Malik, explaining the situation...",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The burn occurred on Henri's right forearm.",
+   "quote": "My right forearm brushed against the hot door, and the searing pain was instant and intense.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The nurse spoke Portuguese to Henri.",
+   "quote": "“Você precisa ficar aqui por um tempo,” she said, her voice soothing.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Henri was kept overnight in the hospital for observation.",
+   "quote": "They kept me overnight for observation, and I spent the night in a hospital bed, my arm elevated and bandaged.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Henri decided to delegate more responsibilities to Malik after the injury.",
+   "quote": "I began to step back from the long hours, to focus on the things that brought me joy—spending time with my family, exploring new recipes, and connecting with the community.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Henri plans to slow down but not leave the bakery entirely.",
+   "quote": "I would slow down, but I wouldn’t step away entirely.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Paul and Claire are described as twelve and eight years old in 2008.",
+   "quote": "Hélène was at home with Paul and Claire, who were now twelve and eight years old.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The bakery was busy on a cold March morning in 2008.",
+   "quote": "On a particularly cold morning in March, the bakery was busy as usual.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Henri called Hélène from the bakery after the burn.",
+   "quote": "I called Hélène, my voice strained.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Henri wrapped a cloth tightly around his forearm after the burn.",
+   "quote": "I grabbed a cloth and wrapped it tightly around my forearm, trying to stem the pain.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Henri expects a scar to remain on his forearm.",
+   "quote": "I thought about the scar that would remain on my forearm.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Henri returned to the bakery a few days after the injury.",
+   "quote": "When I returned to the bakery a few days later, I felt a sense of calm.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "Henri sold Le Pain Doré on April 1, 2015.",
+   "quote": "On the morning of April 1, 2015, I arrived at the bakery as usual, my hands still flour-dusted from the night before.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "Malik Benali had been Henri's apprentice for over a decade.",
+   "quote": "Malik Benali had been with me for over a decade.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Malik purchased the bakery using his savings and a small loan.",
+   "quote": "Malik had indeed saved up, and with the help of a small loan, he was able to purchase Le Pain Doré from me.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "The transfer of ownership was completed in early April 2015.",
+   "quote": "As the day of the transfer approached, I felt a mix of emotions—pride, gratitude, and a hint of sadness.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "After the sale Henri still visited the bakery frequently as a friend, not as owner.",
+   "quote": "I still visited the bakery often, not as an owner, but as a supporter and a friend.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Henri’s hands were still flour‑dusted the morning after the sale.",
+   "quote": "I would arrive in the morning, my hands still flour‑dusted from the night before, and watch as Malik moved through the bakery.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Henri handed the bakery keys to Malik on the night of the transfer.",
+   "quote": "As we locked up the bakery that night, I handed Malik the keys.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Henri thought about his wife Hélène and children Paul and Claire during the transition.",
+   "quote": "I thought about Hélène, about Paul and Claire, and about the life we had built together.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Malik Benali became the new owner and baker of Le Pain Doré.",
+   "quote": "Malik Benali is now the owner and baker of this wonderful bakery.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The bakery’s regular customers continued to come during the ownership change.",
+   "quote": "Customers came and went, their familiar faces a comfort in the midst of change.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Henri continued to tend to the oven Bertha after the sale.",
+   "quote": "I moved through the space, tending to Bertha, checking on the loaves, and saying goodbye to the people who had become like family.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Hélène was diagnosed with early‑stage Alzheimer’s disease in 2018",
+   "quote": "The tests show signs of early‑stage Alzheimer’s disease.",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "The diagnosis was made by Dr. Lavoie",
+   "quote": "Dr. Lavoie said gently, his voice soft but firm. “We’ll start with blood work… I’m sorry, Henri.”",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Hélène’s forgetfulness began in the winter of 2018",
+   "quote": "It began subtly, in the winter of 2018. … she began to tire more easily.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Hélène died on March 12, 2019",
+   "quote": "On March 12, 2019, she died in her sleep.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "After Hélène’s death the bakery was run by Malik",
+   "quote": "In the days that followed, I returned to the bakery, now run by Malik.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Henri returned to the bakery after Hélène’s death and baked bread",
+   "quote": "I would sit in the back, tending to Bertha, baking bread as I had always done.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Paul was a university student in 2018, described as twenty‑one",
+   "quote": "Paul, now twenty‑one, was patient",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Claire was thirteen in 2018",
+   "quote": "Claire, thirteen, was growing into a bright, curious young woman.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The funeral was small, held at the church where Henri and Hélène married",
+   "quote": "The funeral was small, just family and a few close friends. We gathered at the church where we had married",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Henri’s hands were still flour‑dusted the morning after the sale (implied earlier) but later he no longer woke before dawn to tend to Bertha",
+   "quote": "I no longer woke before dawn to tend to Bertha, no longer spent my mornings shaping dough",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Henri’s mother (Mum) wrote letters weekly (implied earlier) but no longer mentioned in this chapter",
+   "quote": "I called Paul and Claire, and they came home immediately",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Henri emigrated to Montreal carrying a small duffel bag with his baking tools and a notebook of recipes.",
+   "quote": "I was twenty‑three, full of nerves and excitement, carrying with me a small duffel bag containing my baking tools and a notebook filled with recipes and ideas for my future bakery.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "Henri’s grandchildren live far from Montreal and write to him often.",
+   "quote": "Paul and Claire’s children—my grandchildren—are grown now, with lives of their own. They live far from Montreal, but they write to me often.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "After selling the bakery, Henri visits Malik frequently as a supporter and friend, not as the owner.",
+   "quote": "I visit Malik at the bakery often, not as an owner, but as a supporter and a friend.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Henri often counted the cash from the day’s sales at night, worrying whether it would be enough.",
+   "quote": "Money was tight, and there were nights when I counted the cash from the day’s sales, wondering if it would be enough.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Henri sits in the back of the bakery, tending to the oven Bertha and baking bread after the sale.",
+   "quote": "I sit in the back, tending to Bertha, baking bread as I have always done.",
+   "ch": 12,
+   "id": "E130"
+  }
+ ],
+ "done": true
+}

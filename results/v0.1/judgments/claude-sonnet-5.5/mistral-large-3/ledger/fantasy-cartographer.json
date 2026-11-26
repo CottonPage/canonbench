@@ -1,0 +1,1209 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "Mistral Large 3",
+ "mode": "ledger",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Master Ilse Varga did not look up from her work as Kael slipped into the room.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3442,
+    "out": 2291,
+    "sec": 15.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "For the first time since his mother had given it to him, the needle didn't point toward Veyra.",
+     "why": "The compass always points toward Veyra, with no exceptions, so it cannot point anywhere else.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "They're saying there's a second map missing. A map of the vault itself.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4875,
+    "out": 2881,
+    "sec": 19.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "But it was also the only place the compass pointed.",
+     "why": "The compass always points toward Veyra, and the chapter's opening says the needle points toward Veyra, so it cannot point to the Saltmarsh.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Swallowing hard, Kael followed.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5420,
+    "out": 3537,
+    "sec": 24.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle no longer pointed toward Veyra. Instead it oscillated between northeast and something like true east, pulled by currents he could not name.",
+     "why": "The compass always points toward Veyra, so it cannot stop pointing at it or drift toward east.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F04",
+     "quote": "Not toward Veyra. Toward something else.",
+     "why": "The brief says the compass always points toward Veyra, and the text gives no explanation for a change.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "His bad eye interpreted the grey world as a watercolor left in the rain, edges bleached, depth flattened.",
+     "why": "Kael has been blind in his right eye since birth, so it cannot see the landscape as a watercolor.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "North is the sea, and no smuggler worth their salt lands without payment.",
+     "why": "Veyra is on the northern shore of the Ashen Sea, so the sea lies to the south, not the north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "We move east before they swing back.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6702,
+    "out": 3302,
+    "sec": 23.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E2",
+     "quote": "the silver streak in her black hair",
+     "why": "Ilse is established as having silver hair, not black hair with a single silver streak.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The rider's blade found her chest. The impact knocked her backward, into the water, blood blooming like ink on parchment.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6781,
+    "out": 3500,
+    "sec": 24.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"Your mother's face,\" Tamsin said.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7518,
+    "out": 3425,
+    "sec": 24.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "“Because I’ve worked for him.”",
+     "why": "Tamsin admits to Kael that she has worked for the Hollow King, but F08 says Kael does not learn of her secret allegiance until her betrayal is revealed in chapter 8.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "The world on his right blurred into a haze of grey stone, white snow, and black shadows..",
+     "why": "Kael has been blind in his right eye since birth, yet the text has that eye seeing grey stone, white snow and black shadows.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E62",
+     "quote": "Ink stains darkened his fingertips, though he hadn’t drawn in days.",
+     "why": "Kael inked the bridge in chapter 6, immediately before this chapter, so he has not gone days without drawing.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“We keep going west,” he said.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8896,
+    "out": 2819,
+    "sec": 20.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“I brought him.”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9675,
+    "out": 3721,
+    "sec": 26.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "Kael exhaled, his breath curling into the storm. North. Toward the Ashen Sea.",
+     "why": "The compass always points toward Veyra and never north, yet here its needle points north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E94",
+     "quote": "He reached for the canvas pouch at his belt, his fingers brushing the smooth surface of his mother's inkwell.",
+     "why": "Kael left his pouch, pack and cloak against the cavern wall before going through the stone, so he cannot have it at his belt in the chamber.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Then he turned west and started walking.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 9804,
+    "out": 2665,
+    "sec": 17.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "His bad eye ached, the world on his right a blur of grey and white.",
+     "why": "Kael has been blind in his right eye since birth, so he cannot see a blur of grey and white on that side.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I remember… hunger. Purpose. But not *what*. Not who I was before.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10607,
+    "out": 3992,
+    "sec": 28.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "His mother's voice, slipping away like smoke. Ilse's laugh, dissolving into static. The scent of Veyra's streets, the taste of her salted fish, the sound of the Ashen Sea against the docks—all of it unraveling, thread by thread, memory by memory.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9333,
+    "out": 3339,
+    "sec": 23.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "He blinked, his bad eye aching with the effort, the world on his right a watery blur.",
+     "why": "Kael is blind in his right eye since birth, so he cannot see a blur of the world on that side.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "His bad eye throbbed, the world on his right out of focus.",
+     "why": "A right eye that has been blind since birth cannot show the world out of focus.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F04",
+     "quote": "But now, for the first time, it pointed *away* from his city.",
+     "why": "The compass always points toward Veyra and never north, yet here it points north, away from Veyra, while Kael is in the city.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He had lost *Veyra*.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 9683,
+    "out": 3489,
+    "sec": 24.8,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Kael is an apprentice who carries his mother's brass compass, which hums and is warm against his chest.",
+   "quote": "The brass compass was warm against Kael’s chest, humming softly as if it had a heartbeat of its own.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Master Ilse Varga has silver hair and works as a master cartographer who inks mountain ranges.",
+   "quote": "her silver hair bound tightly at the nape of her neck",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Kael was assigned to sketch Veyra's eastern district.",
+   "quote": "He had been assigned to sketch the outline of Veyra’s eastern district",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Kael's mother died through inking, and the compass was her last gift to him.",
+   "quote": "Only that the compass had been her last gift to him before the ink took her.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Lira is one of the younger apprentices and brings the emergency summons.",
+   "quote": "A breathless apprentice—Lira, one of the younger ones—stumbled inside",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The Guildhall has seven spires, one for each master, and Kael had never been inside it before.",
+   "quote": "Seven spires rose from its heights, one for each of the Guild’s masters.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Ilse's chair is the fourth from the left and is carved with a compass rose.",
+   "quote": "slipping into her own chair—the fourth from the left, its arms carved with the symbol of a compass rose",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Masters Harkon and Seris were seated first, and Master Ossian arrived last with a braided silver beard.",
+   "quote": "The last to enter was Master Ossian, his silver beard braided with thin strips of parchment.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Two masters are missing from the emergency session.",
+   "quote": "“We are missing two,” he said",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The map of the Hollow King's court was stolen from the vault.",
+   "quote": "“A map was stolen,” Ilse said, her voice calm despite the chaos. “The map of the Hollow King’s court.”",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The vault lock was unwritten, which is a forbidden act that no one in Veyra has done in over a century.",
+   "quote": "No one in Veyra had done such a thing in over a century.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Kael believes he is the thief, and Ilse has forbidden anyone to leave the city without her leave.",
+   "quote": "For a heartbeat, he was certain she could see the truth—that he was the one, that he had done it.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "A second map, a map of the vault itself, is reported missing in addition to the map of the Hollow King's court.",
+   "quote": "They're saying there's a second map missing. A map of the vault itself.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Master Ossian is allied with the Hollow King and holds a stolen map.",
+   "quote": "The Hollow King isn't known for his patience, girl.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The Hollow King already has the other map, the one that mattered.",
+   "quote": "He doesn't need it,\" the voice snapped. \"He has the other one.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Tamsin is a girl who works for Ossian and is known to hate owing debts.",
+   "quote": "But I know what *you* are capable of, Tamsin. And I know you hate owing debts.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The girl who rescues Kael is older than him and has dark hair tied in a knot, a leather vest over a linen shirt, and a crow on her shoulder.",
+   "quote": "Dark hair tied back in a knot, a leather vest stretched over a linen shirt. A crow perched on her shoulder",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The crow is named Pilot.",
+   "quote": "Pilot, she'd called it earlier.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "A hidden passage opens in a dead-end lane and leads to an inked door and then to the docks.",
+   "quote": "A crack in the stone, barely wider than his hand.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Ossian says Kael can barely ink a straight line, and that an unwriting would cost the unwriter dearly.",
+   "quote": "The boy can barely ink a straight line.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Rumor holds that Kael is the reason the vault was unwritten, and Kael fears the masters will blame him.",
+   "quote": "I heard he's the reason the vault was unwritten.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Kael sleeps in a narrow cot above the workshop.",
+   "quote": "Kael should have been in his narrow cot above the workshop by now",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "At the end of the chapter the compass points northeast, toward the Saltmarsh, and Kael decides he cannot go home.",
+   "quote": "It pointed northeast.\n\nToward the Saltmarsh.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Ossian wears a dark cloak and a silver braid.",
+   "quote": "his silver braid swinging against his spine",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Kael fled with a pack from the workshop containing parchment, ink and a half-used candle.",
+   "quote": "a meager haul of parchment, ink, and a half-used candle",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Tamsin gives Kael a canvas pouch of rations with a knife inside.",
+   "quote": "a small canvas pouch",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Tamsin openly admits to Kael that she works for Ossian for pay.",
+   "quote": "He pays well.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Tamsin says Veyra is not her city.",
+   "quote": "Veyra isn’t my city.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The Hollow King's riders are hunting Kael and will not wait for sunrise.",
+   "quote": "The Hollow King’s riders won’t wait for sunrise.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The Hollow King is described as having no name, no past and a face his own people don't recognize.",
+   "quote": "No name, no past, no face even his own people recognize.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Tamsin claims the masters are trying to trade with the Hollow King for power, safety or a crown.",
+   "quote": "They think if they give the Hollow King what he wants",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Master Ilse's hands trembled when she spoke of the stolen map, and she believed in Kael.",
+   "quote": "the way her hands had trembled when she spoke of the stolen map",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Tamsin calls Kael 'apprentice'.",
+   "quote": "Look, apprentice, I’m not offering to hold your hand.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Tamsin's home is a settlement of driftwood-and-sailcloth buildings on a strip of solid ground in the Saltmarsh.",
+   "quote": "low, squat buildings huddled on a narrow strip of solid ground, half-fallen into the marsh",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Tamsin calls the marsh settlement her home 'for now'.",
+   "quote": "Home. At least for now.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Tamsin says she will not turn Kael in 'yet' and has her own reasons for helping him.",
+   "quote": "I won’t,” she interrupted. “Not yet. Like I said, I have my reasons.",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Tamsin's settlement door is secured with a padlock whose key she wears on a cord around her neck.",
+   "quote": "unlocking a padlock with a key she kept on a cord around her neck",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Kael has a compass-and-quill tattoo on his left wrist, inked last spring by Master Ilse at the cost of one of her memories.",
+   "quote": "He touched the tattoo on his left wrist, the compass-and-quill inked there last spring.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Tamsin saw seven riders' mounts pass the settlement heading north the night before.",
+   "quote": "Riders passed last night. Seven mounts, heading north",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Master Ilse told Kael that ink needs truth beneath it, and inking on uncertain ground makes the price bite twice as deep.",
+   "quote": "*Ink needs truth beneath it. Draw on uncertain ground, and the price bites twice as deep.*",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Kael has never crossed the marsh before.",
+   "quote": "“I’ve never crossed the marsh,” Kael said.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Tamsin carries the canvas pouch of food, including a tarred cloth, and keeps the compass in it after taking it from Kael.",
+   "quote": "she tucked the compass into her pouch",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "A creature in the marsh, which Tamsin calls older than riders or ghosts, hunts Kael and demands the map for the Hollow King.",
+   "quote": "“Little ink… little thief…”",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Tamsin says the old magic of the compass cannot break and is 'choosing'.",
+   "quote": "“Nothing breaks the old magic. It’s choosing.”",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Tamsin says the Teeth are impassable with winter coming.",
+   "quote": "“Because west are the Teeth,” she said finally. “Mountains. No way through with winter coming.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Master Ilse's inkwell was nearly dry, and she told Kael 'You will do fine, Kael' before the emergency session.",
+   "quote": "her inkwell nearly dry, the way she had placed a shaking hand on his shoulder before the emergency session",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Kael's compass is carried in his pocket.",
+   "quote": "He touched the compass in his pocket; the brass was warm.",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Pilot brings food to Tamsin and Kael, including a fish head, a silver sardine and mussels.",
+   "quote": "Pilot returned, bearing a branch laden with mussels.",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "Seven Hollow King riders attack, mounted on horses, wearing black tabards with silver thread and skull-shaped helmets.",
+   "quote": "The riders wore black tabards stitched with silver thread, their helmets shaped like elongated skulls, hollow cheeks and empty sockets.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The riders carry a badge of a silver compass needle tipped with red ink, and they use serrated curved swords.",
+   "quote": "a silver compass needle, tipped with blood-red ink.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The riders know Kael's name and title ('Apprentice Oren') and say the marsh tells them where he is.",
+   "quote": "“Apprentice Oren,” the rider called, voice hollow beneath his helm. “Step forward.”",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Master Ilse Varga appears as an archer in doeskin and kills several riders with a bow.",
+   "quote": "a figure clad in doeskin, bow drawn, arrows singing from her quiver. Master Ilse Varga.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Ilse Varga is killed by a rider's sword to the chest, and Kael sees her body floating in the water.",
+   "quote": "Ilse floated face-up, eyes open, fixed on the sky.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Tamsin says Ilse drew something, at the cost of a memory, to gain the ability to fight.",
+   "quote": "“She drew something. To get here. To fight.”",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Ilse tells Kael to go east, and Tamsin shoves him eastward.",
+   "quote": "“Go, apprentice,” she called, not turning. “East. Now.”",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Tamsin owns her own iron, unmarked compass that points true north.",
+   "quote": "Tamsin lifted her own compass—iron, unmarked, pointing true north.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Kael's compass now steadily points west and he says it is wrong. Tamsin says it wants to return to the place it last knew balance.",
+   "quote": "Kael touched his compass. The needle no longer wavered. It pointed west.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Kael's memories of Ilse's voice and laughter are fading or gone after her death.",
+   "quote": "But the memories were gone, washed away like ink in rain.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Pilot the crow attacks a rider's face and brings the pair food, including a frog.",
+   "quote": "Pilot returned with mussels, fish, a limp frog he proudly dropped at Kael’s feet.",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "Kael and Tamsin decide to travel west, leaving the Saltmarsh behind them.",
+   "quote": "“Then west it is.”",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "Three Hollow King riders on horses pursue Kael and Tamsin to the edge of the Teeth.",
+   "quote": "riders, three of them, their black tabards stark against the grey. They spurred their horses",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Kael inks the bridge with a pen taken from his belt, drawing on his own arm.",
+   "quote": "pulled his pen from his belt.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The bridge Kael inks collapses into the marsh and the pursuing riders fall in and are lost.",
+   "quote": "Through the fissure's mouth, he saw the bridge collapse.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "The memory the bridge cost Kael is his mother's face. He still has her voice and other details, such as lavender in her hair.",
+   "quote": "Your mother's face,\" Tamsin said.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Kael's mother's saying: the compass points 'always toward home, little cartographer'.",
+   "quote": "*Always toward home, little cartographer.*",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The fissure is called the Teeth's toe, a backdoor into the mountains that is off the maps.",
+   "quote": "\"Teeth's toe,\" Tamsin said. \"A backdoor into the mountains. Off the maps.\"",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Tamsin claims the magic favors taking faces, names and love.",
+   "quote": "The magic favors faces. Names. Love.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "At the fork in the fissure Kael picks the left path, which climbs, and Tamsin follows without question.",
+   "quote": "Kael touched his compass. The needle wavered, then steadied. \"Left.\"",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "The compass keeps pointing west throughout the chapter.",
+   "quote": "The compass in his pocket hummed softly. West. Always west.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Tamsin and Kael shelter for the night in a hollow beneath an overhang on a snowy slope, and Tamsin keeps watch.",
+   "quote": "Tamsin found a hollow beneath an overhang, sheltered from the wind.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "Pilot brings Tamsin a dead mouse, which she skins and cooks over a bark fire lit with flint.",
+   "quote": "Pilot returned with a dead mouse, dropping it at Tamsin's feet. She skinned it deftly, built a tiny fire with bark and flint.",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "Tamsin says she is not used to having nothing to give, but is getting there.",
+   "quote": "\"No,\" she said finally. \"But I'm getting there.\"",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "Tamsin tells Kael she has worked for the Hollow King.",
+   "quote": "“Because I’ve worked for him.”",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Tamsin carries a folded, yellowed map of the Teeth, taken from Ossian, with a red path and X's clustered around a central peak marked with a tooth symbol.",
+   "quote": "The summit was labelled with a single, jagged symbol: a tooth.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Ossian told Tamsin the map was for the Hollow King, who needs to know the way in.",
+   "quote": "Said it was for the Hollow King. Said he needed to know the way in.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Tamsin carries a clay bottle of sharp, fruity liquor.",
+   "quote": "pulling out the clay bottle he’d seen before.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Tamsin is seventeen, a year older than Kael.",
+   "quote": "She was seventeen, only a year older than him",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Tamsin says she wants to stop being afraid.",
+   "quote": "“I want to not be afraid.”",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Tamsin warns that things watch from the ice in the Teeth, and that Ossian's men or scavengers may be on the slopes.",
+   "quote": "“Avalanches. Crevasses. Things that watch from the ice.”",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "They spend the night in a deeper cavern with a narrow slit entrance and ice-covered walls, and Tamsin keeps watch.",
+   "quote": "The entrance was narrow—a slit in the rock that forced them to turn sideways to enter.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Kael suspects the Hollow King's court lies beyond the mountains, along with whatever Ossian helped steal.",
+   "quote": "Somewhere beyond them was the Hollow King’s court.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "Kael recalls Master Harkon's cold eyes and Seris's ink-stained hands.",
+   "quote": "Seris, with her quiet intensity, her hands always stained with ink.",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "Tamsin tells Kael ink's price is a memory now for a place later, and that it never gets easier but you get used to the shape of the hole.",
+   "quote": "“But you get used to the shape of the hole.”",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "Tamsin tells Kael she has been working for the Hollow King since before the Saltmarsh, when Ossian found her.",
+   "quote": "“Since before the Saltmarsh. Since Ossian found me.”",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Ossian promised Tamsin safety in exchange for delivering Kael.",
+   "quote": "Because Ossian promised me safety if I did this.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Tamsin says she meant to make sure the Hollow King took Kael last.",
+   "quote": "I wanted to make sure he took you last.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Tamsin's map of the Teeth, with red ink on yellowed parchment, is taken by the Hollow King's rider.",
+   "quote": "pulling out a rolled parchment—Tamsin’s map. The red ink gleamed in the firelight",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The Hollow King's face is a smooth expanse of darkness with no features, only hollow eye sockets and a smudged slash of a mouth.",
+   "quote": "No features. No skin. No face at all—just a smooth expanse of darkness, like a silhouette cut from the world.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The Hollow King says he seeks a map to what was taken from him, which is himself.",
+   "quote": "“A map to what was taken from me.”",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "A plateau in the Teeth holds a circle of standing stones carved with spirals and teeth, and one stone glows blue like a door.",
+   "quote": "One of the carvings pulsed, a faint blue glow seeping from its edges.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Kael never told Tamsin about the marsh-creature's offer of memory, but the Hollow King knows of it.",
+   "quote": "He hadn’t told Tamsin about that part.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The Hollow King states that the cartographer's debt is not Tamsin's to settle, and he threatens force if Kael will not come willingly.",
+   "quote": "“But the cartographer’s debt is not yours to settle.”",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "The Hollow King's rider wears a silver skull mask and carries a serrated dagger.",
+   "quote": "a figure cloaked in black, their face obscured by a silver mask shaped like a skull.",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "Kael leaves his cloak, pack and pouch against the cavern wall before going with the rider.",
+   "quote": "He unbuttoned his cloak, letting it slip from his shoulders.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Pilot flies off into the storm as Kael walks toward the glowing stone.",
+   "quote": "Pilot took flight, circling once before disappearing into the storm.",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "The blue standing stone is a portal leading to a black stone passage with blue veins.",
+   "quote": "Kael stood in a narrow passage of smooth, black stone, its walls curved and seamless, like the inside of a rib.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "A cavern beyond the portal has a black lake with faces pressed into the stone beneath its surface.",
+   "quote": "Dozens of them. Hundreds. Men, women, children—all pressed into the stone beneath the glassy sheet",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "The Hollow King's symbol is a spiral, carved around the dais.",
+   "quote": "And around the dais, carved into the floor, was the same spiral from the standing stones.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The great map sits on a pedestal on a black stone dais in a stalactite chamber. Its ink is shifting silver, blue and crimson, with a dark void at its core.",
+   "quote": "At its center stood a dais of black stone, upon which rested a pedestal. And on the pedestal, a map.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Kael believes the map is what was taken from the Hollow King, and that it asks for memory rather than ink.",
+   "quote": "This map *was* what was taken.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Kael owns his mother's inkwell, which is nearly empty and which he has not used since the bridge.",
+   "quote": "his fingers brushing the smooth surface of his mother's inkwell. It was nearly empty. He hadn't dared to use it since the bridge.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Kael believes he has lost both Ilse's face and his mother's face.",
+   "quote": "Ilse's face, his mother's, both gone, swallowed by ink and time.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Kael refuses to give the map or the Hollow King anything more and leaves the passage.",
+   "quote": "He wasn't giving them anything else.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "Kael retrieves his cloak, pack and pouch from the small cavern at the fissure.",
+   "quote": "His cloak was still where he'd left it, the canvas pouch and pack beside it.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "The compass now points north, and Kael heads north into the storm alone.",
+   "quote": "North. Toward the Ashen Sea. Toward something—anything—else.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "Kael tastes copper when memory magic is near.",
+   "quote": "He touched his tongue to his upper lip and tasted copper.",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "The Hollow King wears a silver skull mask and a void-black cloak, and is addressed and described with 'they' pronouns.",
+   "quote": "The silver mask gleamed, the skull’s hollow sockets empty, the jaw unhinged as if caught mid-scream.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The Hollow King's wrists carry spiraling scars that match the carvings on the standing stones and the passage walls.",
+   "quote": "revealing wrists marked with spiraling scars",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "The Hollow King calls Kael 'little cartographer'.",
+   "quote": "“Choice is an illusion, little cartographer.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The Hollow King says his masters or guides whisper promises of power and his name, and he calls them liars.",
+   "quote": "My masters. My guides. They whisper in my ear, promise me power, promise me my name.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The Hollow King intends to unmake the Guild and its masters, and names Ossian, Harkon and Seris.",
+   "quote": "“And Harkon. And Seris. And the others.”",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The Hollow King says the map is what was taken from him, and that whoever took it is now gone.",
+   "quote": "“Does it matter? They are gone now. Erased by time and ink and their own greed.”",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The Hollow King's court is a vast stalactite chamber with a spiral-carved dais and a pedestal holding the map, which shows Veyra with a compass rose, the Saltmarsh, the Teeth and a central void.",
+   "quote": "This is my court,” they said, their voice echoing in the vast space.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Kael takes the Hollow King's hand and is pulled by magic from the plateau to the court, with the standing stones pulsing blue.",
+   "quote": "Then, slowly, he reached out and took it.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "In the court the compass needle stops pointing north or west and points at the map.",
+   "quote": "Not pointing north. Not pointing west.\n\nIt pointed at the map.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "At the chapter's end Kael steps forward and touches the map, and the Hollow King guides his hand to it.",
+   "quote": "The parchment pulsed beneath his fingertips, warm and hungry.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Kael carries his mother's inkwell, nearly dry, in the canvas pouch at his belt.",
+   "quote": "Kael’s fingers brushed the canvas pouch at his belt. His mother’s inkwell was nearly dry.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Ossian is recalled with a smug smile and a silver braid, Harkon with cold eyes, and Seris with a sharp tongue.",
+   "quote": "Of Harkon’s cold eyes, Seris’s sharp tongue.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "Inside the map, Kael is given an ink brush that forms from the air, and the Hollow King says the map takes memory rather than ink.",
+   "quote": "The air shimmered, solidifying into an ink brush, its bristles black as the void.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "The Hollow King says that what Kael's inking would give them is themselves.",
+   "quote": "The Hollow King tilted their head, the darkness of their face seeming to twist. “Myself.”",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Kael concludes that the void is the Hollow King's very self, erased by someone else, and links it to the unwritten vault.",
+   "quote": "Their very self, inked away by someone else’s hand. Erased. Unwritten.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Kael redraws the Hollow King's face and briefly restores them. They appear as a person with sharp, angular features, pale skin, dark eyes and ink-black hair, and they say they remember.",
+   "quote": "Their hair was ink-black, their lips parted in shock.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The restored Hollow King's gender and age are given as neither male nor female, neither young nor old.",
+   "quote": "They were neither young nor old, neither male nor female.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The redrawn face dissolves back into the map and the void pulls at both Kael and the Hollow King.",
+   "quote": "The ink Kael had drawn—the Hollow King’s face, their self—began to *bleed*, dissolving into the black nothingness",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Kael's final act is to cross out or unwrite the void itself, tearing the map. He falls into darkness and passes out or dies.",
+   "quote": "not drawing lines, but crossing them out. Unwriting. Not the Hollow King’s face. Not their self. But the *void itself*.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Kael's inking cost him memories, including his mother's voice, Ilse's laugh, and Veyra's scents, tastes and sounds.",
+   "quote": "His mother’s voice, slipping away like smoke. Ilse’s laugh, dissolving into static.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The compass burns Kael's hand while he inks, and turns cold at the end.",
+   "quote": "It was cold in his hand.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "Inside the map the compass first points west, toward the void, and then stops pointing north and points into the void.",
+   "quote": "But the compass wasn’t pointing north anymore. It was pointing into the void.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "Ilse's last words to Kael were 'Go, apprentice. East. Now.'",
+   "quote": "*Go, apprentice. East. Now.*",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "The Hollow King wears gloves, and the silver mask disappears inside the map.",
+   "quote": "The silver mask was gone, leaving only smooth darkness where their face should have been.",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "Kael wakes at dawn on a street behind the old tannery in Veyra, with his cloak and pack gone.",
+   "quote": "The one that ran behind the old tannery, where the cobbles were always slick with runoff.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "The compass is tucked into Kael's belt, and in Veyra its needle points north.",
+   "quote": "The brass compass was still there, tucked into his belt.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Ossian sits at the head of the Guildhall table with a full inkwell and a new map before him.",
+   "quote": "Ossian sat at the head of the table, his silver braid gleaming in the half-light.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "Masters Harkon and Seris have recused themselves from the guild.",
+   "quote": "Masters Harkon and Seris have… recused themselves.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Ilse's chair, with the compass rose insignia, stands empty beside Ossian's.",
+   "quote": "He looked at the chair beside Ossian—the one with the compass rose insignia.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Ossian knows Ilse is dead and that Kael fled into the Saltmarsh with a smuggler, and he seems afraid of Kael.",
+   "quote": "I know that Master Varga is dead. I know that you fled into the Saltmarsh with a smuggler.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Kael believes Ossian fed the Hollow King's court rather than fixing it.",
+   "quote": "“You didn’t fix it. You fed it.”",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Kael puts on Ossian's table a rock Tamsin picked up from the Saltmarsh.",
+   "quote": "The rock she’d picked up from the Saltmarsh, warm from her touch.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "Kael draws a new map at the docks with his own blood, on a saved scrap of parchment, using the knife from his belt.",
+   "quote": "He nicked his thumb, wincing as the blood welled to the surface.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "Kael does not know whether Tamsin or the Hollow King survived.",
+   "quote": "If the Hollow King had survived the collapse. If Tamsin was still out there, somewhere in the storm.",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "Kael tells Ossian he is going to draw a new map, and he leaves the Guildhall.",
+   "quote": "Kael didn’t look back. “To draw a new map.”",
+   "ch": 12,
+   "id": "E141"
+  }
+ ],
+ "done": true
+}

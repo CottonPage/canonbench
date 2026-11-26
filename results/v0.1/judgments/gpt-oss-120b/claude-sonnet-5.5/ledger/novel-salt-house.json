@@ -1,0 +1,1078 @@
+{
+ "brief": "novel-salt-house",
+ "model": "Claude Sonnet 5.5",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Anne was ten that spring ... Loïc, who was seven, ... The Marie-Jeanne lay at her mooring where he had left her the evening before ... the new puppy Biscuit",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2754,
+    "out": 1816,
+    "sec": 9.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"She remembered a stiff paper, a stamp, the name of a bank in a town she had never seen. ... He said, *It is only paper, Odile. It is how men with boats are made to wait.*\"",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2793,
+    "out": 2228,
+    "sec": 21.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The Marie-Jeanne was not found. It was said she had gone down on the Teign shoal, in sixty fathoms, where nothing could be raised. Nor is Yann.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3066,
+    "out": 5113,
+    "sec": 42.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E20",
+     "quote": "The first letter from the bank came in the second week of November, on the mail boat",
+     "why": "E20 states the mail boat arrives on the fourth Thursday of the month, not in the second week",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E8",
+     "quote": "Anne, who was eleven, took the key and let herself in after school",
+     "why": "E8 says Anne is ten in spring 1962 and she was born in 1952, making her ten in November 1962, not eleven",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She went on the first Monday of December... It was Fañch Morvan who first saw what she needed, without being told.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3546,
+    "out": 4313,
+    "sec": 16.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He did not stop stuttering. ... Fañch ... put a book in front of Loïc and asked what it said, and when Loïc stumbled he waited, and when Loïc could not wait any longer he said the word himself...",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3459,
+    "out": 3680,
+    "sec": 28.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E5",
+     "quote": "the scar showed shiny and tight across the knuckles, the coin-sized patch with its tail.",
+     "why": "Fact states the scar is on the back of the left hand, but the text places it on the knuckles (front side).",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She was nineteen... the letter from the school in Montreal, folded small. ... \"We are pleased to offer you a place.\" ... \"The ferry is at ten.\"",
+    "verified": false
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3827,
+    "out": 3433,
+    "sec": 27.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "M-mine. I b-bought her f-from Madame Hamon's s-sister-in-law. Three hundred and t-twenty francs. I p-paid it all... \"Yann,\" he said.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4485,
+    "out": 5178,
+    "sec": 24.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She did not write any of it. ... So she wrote: *I am well. We want for nothing. Loïc is a good son to me and he is tall, you will not know him. Eat properly, wear the cardigan, and do not work nights if you can help it. Your loving mother.*",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4863,
+    "out": 6448,
+    "sec": 27.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She untied the ribbon. ... the others were typed, courteous and cold, a bank's courtesy, from a town on the mainland she knew only as a word on the mail boat's board.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4979,
+    "out": 3436,
+    "sec": 31.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E61",
+     "quote": "So on the last night of August, with the ferry at half past nine in the morning ...",
+     "why": "E61 states the ferry departs at ten o’clock, but chapter 10 says the ferry is at half past nine.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Anne stopped in the doorway... \"The loan was only his. His name. Only his name was on it, I read it. You signed nothing.\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5297,
+    "out": 3584,
+    "sec": 32.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He stayed in the lantern room with a blanket and the log, and every three hours he wound the clockwork, and between the windings he watched the beam go out into the thick white dark and come back... Light lit at four... Light put out at 7.12.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5435,
+    "out": 6530,
+    "sec": 28.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On the morning of her sixty-fourth birthday Odile Le Guen ... Anne stopped at the gate. She was forty-two ... \"And this is Margaux.\" ... a tall girl for ten",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5780,
+    "out": 3709,
+    "sec": 6.9,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The story takes place in spring 1962.",
+   "quote": "Chapter 1: Spring, 1962",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The house is at the very end of Rue du Phare on the island of Kerbrat.",
+   "quote": "It stood at the very end of Rue du Phare",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The house has white walls two feet thick and green shutters.",
+   "quote": "white walls two feet thick, green shutters",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The house gets a salt bloom in wet winters.",
+   "quote": "the house took its name from the salt that came out of the walls in wet winters",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Odile has a burn scar on the back of her left hand from a fire in 1944.",
+   "quote": "the old scar on the back of her left hand tightened, ... the fire had been in 1944",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Yann's boat is the Marie-Jeanne and it has a blue hull.",
+   "quote": "The Marie-Jeanne lay at her mooring ... Odile could pick out her blue",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Yann is a fisherman who goes out for mackerel.",
+   "quote": "\"Mackerel are in. Pierre saw them off the Teign rocks\"",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Anne is ten years old in spring 1962.",
+   "quote": "Anne was ten that spring",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Loïc is seven years old in spring 1962.",
+   "quote": "Loïc, who was seven",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Loïc stutters, especially when frightened.",
+   "quote": "The stutter was worst when he was frightened",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Yann repaints the green shutters every second April.",
+   "quote": "green shutters that Yann repainted every second April",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The chapter takes place in summer 1962.",
+   "quote": "Chapter 2: Summer, 1962",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "By July the mackerel had gone.",
+   "quote": "By July the mackerel had gone, and the island knew it before anyone said so.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The Marie‑Jeanne went out each morning and returned each afternoon riding a little higher in the water than she should have.",
+   "quote": "The Marie‑Jeanne went out each morning on the turn and came back each afternoon riding a little higher in the water than she should have",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Yann carried the crates up from the quay himself.",
+   "quote": "Yann carried the crates up from the quay himself, as he always did.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Yann washed at the pump in the yard with his shirt off.",
+   "quote": "washed at the pump in the yard with his shirt off and his big shoulders steaming in the sun",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "A seal followed Yann and the children past the Teign rocks.",
+   "quote": "\"A seal had followed them out past the Teign rocks.\"",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Pierre dropped his sandwich overboard and a gull caught it before it hit the water.",
+   "quote": "\"Pierre had dropped his sandwich overboard and a gull had caught it before it hit the water.\"",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Loïc was given the shutters to guard and checks each green slat for tooth marks each morning.",
+   "quote": "\"He had been given the shutters to guard, and he guarded them, walking round the house in the mornings to check each green slat for tooth marks, reporting to his father if there were any.\"",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The mail boat arrived on the fourth Thursday of the month.",
+   "quote": "\"On the fourth Thursday of the month the mail boat came in\"",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The Marie‑Jeanne received a new engine two winters ago from a mainland yard.",
+   "quote": "\"The engine had been put in two winters ago, a good engine from a yard on the mainland\"",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Yann carried an envelope with a bank name from a town Odile had never seen.",
+   "quote": "\"She remembered a stiff paper, a stamp, the name of a bank in a town she had never seen.\"",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The lighthouse beam took eleven seconds to cross the ceiling each time.",
+   "quote": "\"She counted it. Eleven seconds, every time, as steady as a pulse\"",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The fish returned in the first week of October 1962.",
+   "quote": "The fish came back in the first week of October, though not to the Teign rocks.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Pierre brought the news up from the quay on a Tuesday.",
+   "quote": "Pierre brought the news up from the quay on a Tuesday, a long way out, he said, west and north where the water went from green to black.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Madame Kermadec has a husband who has not been out since August.",
+   "quote": "Madame Kermadec has a glass in her kitchen and a husband who has not been out since August.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The children’s school is behind the church.",
+   "quote": "The children went to school behind the church.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "At two o’clock a boat arrived that was Pierre’s, painted green, low and wounded.",
+   "quote": "At two o'clock a boat came in... The boat coming round the mole was low and wounded, her wheelhouse stove in, and it was not blue. It was Pierre's, painted green.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Pierre had a gash across his forehead and eyebrow.",
+   "quote": "He was grey, and a gash ran across his forehead and down into his eyebrow, washed pink by the rain.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The men went out again at three o’clock, and the wind threw two of them back.",
+   "quote": "The men went out again at three, in what boats would go, and the wind threw two of them back.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The lighthouse beam took eleven seconds to cross the ceiling.",
+   "quote": "When the beam came across the ceiling she counted it. Eleven. Eleven.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "They searched for three days for the missing boat.",
+   "quote": "They searched for three days.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "A boy found a blue hatch cover, a length of net, and a single boot at the north point.",
+   "quote": "On the second afternoon a boy found a blue hatch cover jammed in the rocks at the north point, and a length of net, and a single boot.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The Marie‑Jeanne went down on the Teign shoal, in sixty fathoms.",
+   "quote": "It was said she had gone down on the Teign shoal, in sixty fathoms, where nothing could be raised.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "The priest said a Mass with the pews full and the coffin missing.",
+   "quote": "The priest said a Mass in the church, with the pews full and the coffin missing.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "The first bank letter arrived in the second week of November on the mail boat",
+   "quote": "The first letter from the bank came in the second week of November, on the mail boat",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Yann carried a grey envelope with a cellophane window in July",
+   "quote": "On the shelf above the bench, under a coil of line, lay the envelope he had carried there in July. It was the same grey, the same window.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The cannery is at the harbour end of the island, a long low building with a tin roof, rust‑streaked and always damp",
+   "quote": "The cannery stood at the harbour end of the island, a long low building with a tin roof, rust‑streaked and always damp",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Odile starts work at the cannery on the first Monday of December",
+   "quote": "She went on the first Monday of December",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Forewoman Madame Rouzic is described as a wide, shrewd woman with forearms like a baker's",
+   "quote": "The forewoman, Madame Rouzic, a wide, shrewd woman with forearms like a baker's",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Odile’s scar on her left hand makes the two smallest fingers hardly bend on cold mornings",
+   "quote": "the scar drew until the skin shone and the two smallest fingers would hardly bend",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Pay is received on Saturdays in a small brown envelope",
+   "quote": "The pay came on Saturdays, in a small brown envelope",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Anne is eleven years old in the narrative",
+   "quote": "Anne, who was eleven, took the key and let herself in after school",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Loïc’s stutter worsens; the schoolmaster avoids calling on him and older boys tease him by asking his name",
+   "quote": "His stutter had set like a frost. At school the master … had taken to not calling on him … the older boys had a game of asking him his name",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Fañch Morvan is the lighthouse keeper, has kept the lighthouse for twenty years, and offers to repair the roof slates",
+   "quote": "He had kept the lighthouse on the point for twenty years… \"Your slates. The third row, on the sea side, there's a stone gone from the weights. I saw it from the tower. With your permission.\"",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Coal deliveries to the house occur every second week during the month after Fañch’s visit",
+   "quote": "That month the coal came every second week",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "The lighthouse tower has one hundred and twelve iron stairs.",
+   "quote": "There were a hundred and twelve, iron, winding up inside the white tower with a rope rail slick from other hands",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The lighthouse stairs have a rope rail that is slick from other hands.",
+   "quote": "with a rope rail slick from other hands",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The lighthouse keeper’s dog is named Biscuit and is four years old in autumn 1966.",
+   "quote": "The dog was four, and had grown into his ears and into a coat of black patches",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The lamp room is full of brass and glass and the light is described as \"like the inside of a shell\".",
+   "quote": "the room of the lamp, full of brass and glass and a light like the inside of a shell",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Fañch Morvan makes coffee on a little stove in the watch room.",
+   "quote": "Fañch made coffee on the little stove in the watch room and gave him a cup with more milk than coffee in it",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The lighthouse contains many books, some in leather gone green with damp, some with paper covers soft as cloth, placed between barometers and spare wicks.",
+   "quote": "There were more books than Loïc had known existed in one place. They stood in rows between the barometers and the spare wicks, some in leather gone green with damp, some in paper covers soft as cloth.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "At age eleven Loïc can read the names of boats on the quay.",
+   "quote": "at eleven he could manage the names of boats on the quay and not much else",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The lighthouse log records entries such as \"Wind NW, force 6. Lamp lit 1745. Fog signal at 2200.\"",
+   "quote": "\"*Wind NW, force 6. Lamp lit 1745. Fog signal at 2200.*\"",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "The lighthouse lens turns on a bath of mercury and the clockwork must be wound every few hours.",
+   "quote": "He learned that the lens turned on a bath of mercury, and that the clockwork must be wound every few hours",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "The lighthouse beam crosses the ceiling every eleven seconds.",
+   "quote": "the beam he had watched cross his ceiling every eleven seconds all his life",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Odile’s scarred hand is described as cool and smooth like the inside of a shell when she puts it on Loïc’s hand.",
+   "quote": "she put her good hand over his and her scarred one over that, and it was cool and smooth like the inside of a shell",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The only book that lived in the house is the missal.",
+   "quote": "he took down the one book that lived in the house, the missal, and read her a psalm",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Anne is nineteen years old.",
+   "quote": "She was nineteen.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Anne has received a letter from a school in Montreal offering her a place.",
+   "quote": "the letter from the school in Montreal, folded small. ... \"We are pleased to offer you a place.\"",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The ferry departs at ten o’clock.",
+   "quote": "\"The ferry is at ten. We have time.\"",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The parcel contains a small green book, a bit stained, inscribed \"For the one who watched the others. F.M.\"",
+   "quote": "She opened the parcel. A small green book, a bit stained. On the flyleaf, ... *For the one who watched the others. F.M.*",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Biscuit the dog is nine years old.",
+   "quote": "The dog was nine now, grey about the muzzle.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Loïc is sixteen years old.",
+   "quote": "Loïc came in from the yard with Biscuit at his boots. He was sixteen...",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Odile is wearing the grey dress she wore to Mass.",
+   "quote": "She wore the grey dress she wore to Mass.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The ferry is moored at the quay with its engine muttering, and the mainland appears as a low smudge.",
+   "quote": "At the quay the ferry stood against the stones with her engine muttering, and the mainland lay behind her as a low smudge.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Anne intends to write weekly to her mother after leaving.",
+   "quote": "\"Every week,\" Anne said. \"Maman. I will.\"",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "The boat Loïc buys is a fourteen‑foot clinker dinghy, tarred below the waterline and the colour of old driftwood above.",
+   "quote": "It was a clinker dinghy, fourteen feet, tarred below the waterline and the colour of old driftwood above.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "The previous owner, Hamon, died in January and his widow lives with a daughter in Lorient.",
+   "quote": "Its owner, Hamon, had died in January, and his widow had gone to live with a daughter in Lorient.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The sale notice had been on the loft door for a month.",
+   "quote": "The card had been there a month.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Loïc had saved four hundred and ten francs from two years of Saturdays and summers gutting and boxing for mackerel merchants and from days carrying for the mail boat.",
+   "quote": "He had four hundred and ten francs. He had them in a biscuit tin under the loose board in his room, and they had come from two years of Saturdays and summers gutting and boxing for the mackerel merchants, and from the days he was let to carry for the mail boat.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Pierre's boat is still green, patched at the wheelhouse, and Pierre has a thin white line on his forehead into the eyebrow.",
+   "quote": "Pierre's boat was green still, patched at the wheelhouse, and his forehead carried a thin white line into the eyebrow.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Loïc purchased the dinghy for three hundred and twenty francs.",
+   "quote": "M-mine. I b-bought her f-from Madame Hamon's s-sister-in-law. Three hundred and t-twenty francs. I p-paid it all.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The blue paint Loïc used on the boat is the same colour his father used for his first boat.",
+   "quote": "It was the blue he had known all his life, his father's blue, dark as the sea over a sandbank. His mother had once told him that Yann's father had chosen it for the first boat, and that Yann had never painted any boat another colour.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Odile tells Loïc she only asks that he wear the jersey and come back.",
+   "quote": "I only ask that you wear the jersey, and that you come back.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "The boat was launched on the last Sunday of May at the slip below the church on a flood tide with the sea slack and green.",
+   "quote": "They put her in the water on the last Sunday of May, at the slip below the church, on a flood tide with the sea slack and green.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "When the boat was launched, the name YANN was painted on the transom, letters not quite even.",
+   "quote": "...and across her transom in letters that were not quite even, and had not run out of boat, stood the name. YANN.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Odile writes to Anne on the first Thursday of each month.",
+   "quote": "On the first Thursday of each month Odile wrote to Montreal.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "The first of Anne's blue airmail letters arrived in the winter of 1971.",
+   "quote": "She had settled on the day in the winter of 1971, when the first of Anne's blue airmail letters came, so thin that she thought at first the envelope was empty.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "In January 1975 the wind had been north‑west for ten days and salt was coming out in the back bedroom.",
+   "quote": "In January of 1975 she wrote: *The wind has been in the north‑west for ten days and the salt is coming out in the back bedroom again, in a long white tongue under the window.*",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Loïc has laid new pots off the Teign side; Pierre says it is too far for a dinghy, and Loïc says the Yann is tougher than it looks.",
+   "quote": "*Loïc has laid new pots off the Teign side. Pierre says it is too far for a dinghy, and Loïc says the Yann is a good deal tougher than she looks.*",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Madame Kermadec's hip is better.",
+   "quote": "Madame Kermadec's hip is better.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Fañch has had a cold, will not admit it, and sent a jar of honey by the boy from the post.",
+   "quote": "Fañch has had a cold and will not admit to it. He sent me down a jar of honey by the boy from the post.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Biscuit the dog is thirteen years old.",
+   "quote": "He was thirteen.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "The lighthouse beam crosses the ceiling every eleven seconds.",
+   "quote": "On the third Sunday of February she woke before dawn, as she always did, to the lighthouse beam crossing the ceiling, eleven seconds, and the grey sea‑noise beneath it.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Biscuit died on a Sunday night, quietly under the table.",
+   "quote": "*My dear Anne, I have sad news, though you will not be surprised. Biscuit died in the night on Sunday, quietly, under the table.*",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Loïc's dinghy is moored on the bay, blue against the grey.",
+   "quote": "Out on the bay the dinghy rocked at her mooring, blue against the grey, with nobody in the bow.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Odile keeps a drawer with receipts of bank payments, accumulating over forty‑odd months and still not empty.",
+   "quote": "She might have said that the drawer was still shut, the long dresser drawer beneath the good tablecloth and the christening gown, and that she had put in it, only on Monday, another small receipt in its pale cellophane, which made forty‑odd months of them, no, more, she had stopped counting to spare",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The sum owed to the bank has grown smaller each year, while the bank's patience has grown longer, but the drawer remains not empty.",
+   "quote": "The sum had grown smaller each year, as the bank's patience had grown longer, but the drawer was still not empty.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Anne is twenty‑seven years old.",
+   "quote": "The little mirror over the washstand showed her a woman of twenty‑seven with her father's dark brows",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Loïc is twenty‑four years old.",
+   "quote": "She would have known him anywhere and yet she did not, for he was twenty‑four, brown as a rope",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Odile is forty‑nine years old.",
+   "quote": "She was forty‑nine and she looked, to a nurse's eye, thin in the wrong places",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "An envelope addressed to MONSIEUR YANN LE GUEN is found in the drawer.",
+   "quote": "the top envelope slid out sideways and lay there in the light from the window: long, grey, with a cellophane window, and in the window, in typed capitals, *MONSIEUR YANN LE GUEN*.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Bank letters concerning Yann's loan are present in the drawer.",
+   "quote": "the others were typed, courteous and cold, a bank's courtesy, from a town on the mainland she knew only as a word on the mail boat's board",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "A receipt dated the current June is present.",
+   "quote": "Last, on top, was a receipt dated that very June, and a letter beside it that said, in the same bland courtesy, what remained.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "The christening gown is stored in the drawer.",
+   "quote": "She lifted it with both hands, as one lifts a sleeping child, and laid it on the dresser. Beneath it was the white cloth with its drawn‑thread border.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "A white cloth with a drawn‑thread border lies under the christening gown in the drawer.",
+   "quote": "Beneath it was the white cloth with its drawn‑thread border.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "A long packet in a ribbon (once blue) containing letters and loan documents is hidden in the drawer.",
+   "quote": "under the cloth, when she raised that, a long packet in a ribbon that had once been blue.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The lighthouse contains one hundred and twelve iron stairs.",
+   "quote": "On the second Sunday she climbed the one hundred and twelve iron stairs to the watch room",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Fañch is now seventy years old.",
+   "quote": "He was seventy now, stooped to nearly a hook",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The house's beam crosses the room every eleven seconds.",
+   "quote": "the beam still crossed her room under the slates every eleven seconds",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "The scene takes place on the last night of August.",
+   "quote": "So on the last night of August, with the ferry at half past nine in the morning ...",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "The ferry is scheduled for half past nine in the morning.",
+   "quote": "with the ferry at half past nine in the morning",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Odile has a brown suitcase strapped on the bed under the slates.",
+   "quote": "the brown suitcase already strapped on the bed under the slates",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "Anne is wearing a navy cardigan from 1971 that she has kept eight years.",
+   "quote": "She had put on the navy cardigan, the one from 1971, gone thin at the cuffs. She had kept it eight years.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "The loan documents bear only Yann’s name; Odile signed nothing.",
+   "quote": "\"The loan was only his. His name. Only his name was on it, I read it. You signed nothing.\"",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Yann’s boat sank in sixty fathoms; there was no stone or coffin.",
+   "quote": "\"The boat was in sixty fathoms. The body was nowhere. There was no stone, Anne, you remember, there was no coffin.\"",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The lighthouse beam crosses the ceiling every eleven seconds.",
+   "quote": "The lighthouse crossed the ceiling and was gone. Eleven seconds.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Loïc is twenty‑four years old.",
+   "quote": "\"He's twenty-four.\"",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Loïc returns with a split cork float in his hand.",
+   "quote": "Loïc came in out of the wind with salt in his hair and a split cork float in his fist",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Loïc stammers at the baker’s.",
+   "quote": "\"He is a boy who stammers at the baker's and sings in an empty room.\"",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Odile will open Anne’s envelope tomorrow before the ferry.",
+   "quote": "\"I will open your envelope and think about it. That is as far as I can go tonight.\" ... \"Tomorrow, before the ferry.\"",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Odile and Anne agree to write monthly on the first Thursday about payments and the doctor’s notes.",
+   "quote": "\"Every month. The first Thursday. What is paid and what is left, and what the doctor says about your wrists.\"",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The scene takes place on the first Sunday of November 1988.",
+   "quote": "On the first Sunday of November 1988 Loïc went up to the point after Mass, as he had gone up every Sunday for twenty‑five years, and found the door of the tower on the latch.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "Loïc is thirty‑three years old in November 1988.",
+   "quote": "He stood in the doorway, thirty‑three years old, narrow in the shoulders still and long in the wrists, and listened to the clockwork in the lantern room overhead going on with its small iron ticking...",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "Fañch Morvan dies on Sunday 6 November 1988 in his chair.",
+   "quote": "In the log, under the old man's last line, he wrote slowly and clearly, in the careful letters of a boy who had learned them late: *Keeper F. Morvan died Sunday, 6th November, in his chair..*",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Odile appears in a grey Mass dress with her left hand bare (scarred).",
+   "quote": "She was in her grey Mass dress, with the left hand bare, as she wore it when she wished to be seen all the way through.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Odile plans to send the Kermadec boy up at midnight with a flask.",
+   "quote": "\"I will send the Kermadec boy up at midnight with a flask. Wind it when it wants. Eat something.\"",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Loïc keeps the lighthouse lamp lit through the night, winding it every three hours.",
+   "quote": "He stayed in the lantern room with a blanket and the log, and every three hours he wound the clockwork, and between the windings he watched the beam go out into the thick white dark and come back.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Log entry records: Light lit at four; wounds at seven, ten, one, four; fog lifted at six; light put out at 7.12.",
+   "quote": "*Light lit at four. Wound at seven, ten, one, four. Fog lifted at six. Light put out at 7.12.*",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Loïc sings a song his father was supposed to have sung, though he never knew the words.",
+   "quote": "At two he sang, low, without knowing he had begun, a song his father was supposed to have sung, whose words he had never been sure of, and he sang them straight through.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Odile carries a covered pan and a loaf of bread under her arm.",
+   "quote": "She had a covered pan, and a loaf in a cloth under her arm.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The lighthouse lamp uses a mercury bath and requires winding every few hours.",
+   "quote": "He knew that the mercury bath it floated in must not be jarred and that the clockwork wanted winding every few hours, never left till the weights had run low.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The lighthouse contains one hundred and twelve iron steps.",
+   "quote": "He started up with his hand on the rope rail, the 112 iron steps that had once been a wall of a hundred and twelve mountains.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Odile's birthday is in March.",
+   "quote": "It was March, and wet.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "The house is made of granite, lime, and a hundred and ten winters; the salt only comes out of it.",
+   "quote": "\"It is made of granite, and lime, and a hundred and ten winters.. The salt only comes out of it.\"",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "A shell track runs from the gate down to the rocks.",
+   "quote": "The shell track ran down from the gate to the rocks, shining",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "Margaux wears a red anorak and carries a small rucksack with both straps.",
+   "quote": "Here she was on foot in a red anorak, a tall girl for ten, with Yann's straight dark brows under the fringe. She carried a small rucksack with both straps.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Anne carries a brown suitcase with leather corners, lent by Madame Kermadec twenty‑three years earlier and never reclaimed.",
+   "quote": "Anne walked beside her with the brown suitcase, which had leather corners, and which Madame Kermadec, who was dead now, had lent her twenty-three years before and had never asked for back.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Loïc is thirty‑nine years old.",
+   "quote": "He was thirty‑nine.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Anne is forty‑two years old.",
+   "quote": "Anne stopped at the gate. She was forty-two.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "The ferry arrives at a quarter past.",
+   "quote": "The ferry showed at a quarter past.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Loïc's boat is named \"Y‑Yann\".",
+   "quote": "\"The Y‑Yann.\"",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "A board cut from the old pot‑shed planks, lettered \"LE GUEN\", is given as a present.",
+   "quote": "Loïc's present was a board for the wall, cut from the planks of the old pot‑shed and lettered in white: *LE GUEN*.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Anne receives a grey cardigan with a cable down the front as a present.",
+   "quote": "Anne's present was in tissue paper. It was a cardigan, grey, with a cable down the front.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Odile tastes the salt on the house plaster with her tongue.",
+   "quote": "She touched it to the plaster, and then, quickly, to her tongue, as she had done once, long ago... It tasted of the sea, and of cold, and of a very old patience.",
+   "ch": 12,
+   "id": "E136"
+  }
+ ],
+ "done": true
+}

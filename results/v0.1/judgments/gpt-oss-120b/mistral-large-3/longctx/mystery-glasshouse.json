@@ -1,0 +1,993 @@
+{
+ "brief": "mystery-glasshouse",
+ "model": "Mistral Large 3",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 1967,
+    "out": 2286,
+    "sec": 7.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "His left foot slid on the damp flagstone... He crashed into one of the metal shelving units, his left arm cracking against the edge with a sickening thud. ... “That looks broken.”",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3060,
+    "out": 3790,
+    "sec": 33.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“DI Nadia Okafor, Police Scotland. I’d like to speak with Isla Kerr.” … “You’re here about my father.” … “The solicitor said I inherit the house.” “And the glasshouse.”",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2928,
+    "out": 2816,
+    "sec": 31.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5315,
+    "out": 4549,
+    "sec": 21.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "You’re left‑handed. The blow came from the victim’s left side.",
+     "why": "Nadia identifies Tomasz as the killer before chapter 10, violating the rule that she must not know or state the killer’s identity until then.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Nadia knocked on the open door. Tomasz turned, his face tightening when he saw them. “Detectives.”",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5079,
+    "out": 4203,
+    "sec": 18.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "“There’s something you should know. About the grant.” … “The *Dactylorhiza* project … Alasdair didn’t just falsify the hybridisation data. He invented it. … He faked the entire study to secure a second tranche of funding.”",
+     "why": "Police learn of falsified grant data in chapter 6, contradicting F10 which says they do not know about it before chapter 8.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E25",
+     "quote": "“The main screen lit up: grainy black‑and‑white footage of Edinburgh Waverley, Platform 12, the previous night. … The 8:15 to Glasgow was already in place, doors open.”",
+     "why": "Chapter 6 shows an 8:15 pm train on the night of the murder, contradicting E25 which states Isla took an 8:15 am train that night.",
+     "in_text": false,
+     "kind": "self",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Isla Kerr … doesn’t leave Lena’s company until she enters the taxi rank at 10:05.”",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5338,
+    "out": 5451,
+    "sec": 55.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"From the left,\" Priya said. \"Attacker stood to the victim’s left, swung downward.\" ... \"Rigor, livor, and body temperature all point to death occurring between 9:00 and 11:00 p.m. on Monday evening.\"",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4635,
+    "out": 4619,
+    "sec": 21.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She turned the page. Another note, dated October 24th: *Met with T. Wilk. Samples #14-19 show no hybridisation above 2.1%. Below threshold for publication. Need revised dataset by EOD Friday.* Beneath it, in a different ink, a single word: *Altered.* … “He caught Tomasz falsifying the data. And then he let him get away with it.”",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6264,
+    "out": 4799,
+    "sec": 57.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "So McAllister orchestrates it. Uses Pettersson—left‑handed, grieving ex‑student—to hit Kerr.",
+     "why": "Fact states the killer is Tomasz Wilk, left‑handed; chapter claims the killer is Pettersson.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E58",
+     "quote": "‘Are you left‑handed?’ … ‘Yes.’ … “Left‑handedness is part of my charm.”",
+     "why": "Earlier fact says Elias Pettersson is not left‑handed; chapter has him confirming he is left‑handed.",
+     "in_text": false,
+     "kind": "self",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "At its centre hung the key… The red cord… was in the front pocket of Tomasz Wilk’s bicycle pannier bag.",
+    "verified": false
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6971,
+    "out": 4196,
+    "sec": 18.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E58",
+     "quote": "Elias Pettersson. Left-handed.",
+     "why": "Earlier fact E58 states Elias Pettersson is not left‑handed.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "And are you confessing to the killing of Alasdair Kerr?... Yes.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5754,
+    "out": 4997,
+    "sec": 23.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E59",
+     "quote": "Pettersson’s in Sweden. Extradition request’s been lodged, but it’ll take weeks.",
+     "why": "Conflicts with fact that Elias Pettersson is staying at the Hilton Edinburgh Carlton, room 604.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Plea entered. Tomas guilty of involuntary. CPS recommending suspended with service. … “What about Kerr’s next of kin?” “Isla Kerr,” Nadia said. “She inherits the house and the glasshouse collection.” … his cast resting on the chair",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6632,
+    "out": 5212,
+    "sec": 50.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "His cast was gone; in its place was a black brace, strapped tightly around his forearm.",
+     "why": "F04 states his left forearm remains in a cast after chapter 2.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "It was closed. Officially, technically, bureaucratically closed.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6027,
+    "out": 4616,
+    "sec": 20.2,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Agnes Doig is the housekeeper and has worked for Professor Kerr for fifteen years, arriving each weekday at half‑past seven.",
+   "quote": "Agnes Doig ... had worked for the professor for fifteen years, arriving each weekday at half-past seven to prepare his breakfast and tidy his study",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The glasshouse door was slightly ajar when Agnes entered.",
+   "quote": "The glasshouse door was slightly ajar, which was odd—Professor Kerr was meticulous about locking it.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Professor Alasdair Kerr was found sprawled on the flagstone floor of the glasshouse, wearing a rumpled tweed jacket and dishevelled grey hair.",
+   "quote": "Professor Kerr was sprawled on the flagstone floor, one arm outstretched, the other bent beneath him. His tweed jacket was rumpled, his grey hair dishevelled.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "A dark stain of blood was spread across the stone beneath Kerr’s head.",
+   "quote": "A dark stain spread across the stone beneath his head, glossy in the dim light.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Detective Inspector Nadia Okafor drives a dark green Volvo estate.",
+   "quote": "her dark green Volvo estate pulling up behind the two patrol cars",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Nadia Okafor is a Detective Inspector (DI).",
+   "quote": "Detective Inspector Nadia Okafor arrived at the address",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "A heavy brass watering can was observed in the glasshouse and is suspected as the murder weapon.",
+   "quote": "There’s a watering can over there—might be the weapon… A heavy brass watering can sat on a shelf, its spout darkened with what looked like blood.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The victim’s pocket watch was found on the floor and had stopped with the hands frozen at 9:40.",
+   "quote": "It was lying on the floor beside him… The watch had stopped. The hands were frozen at 9:40.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The SOCO estimated the time of death to be between nine and eleven p.m. on the previous night.",
+   "quote": "Time of death’s between nine and eleven last night",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Agnes Doig called 999 after discovering the body.",
+   "quote": "She turned and ran back to the house, her hands shaking as she dialled 999.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Two patrol cars were already at the scene when DI Nadia arrived.",
+   "quote": "her dark green Volvo estate pulling up behind the two patrol cars parked haphazardly at the curb",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The glasshouse is attached to a Victorian terrace house with a front garden and a side garden leading to the glasshouse.",
+   "quote": "The house was set back from the street, its front garden tidy… Nadia followed the path around the side of the house… At the far end stood the glasshouse",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Detective Sergeant Euan Baird arrives at the glasshouse scene.",
+   "quote": "The glasshouse was filled with the low murmur of activity by the time Detective Sergeant Euan Baird arrived.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The glasshouse flagstones are damp and the floor is slippery.",
+   "quote": "The flagstones beneath their feet were damp, the air humid enough that Nadia could feel a thin sheen of sweat forming on the back of her neck.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Euan Baird breaks his left wrist (distal radius) after slipping on the wet flagstone.",
+   "quote": "His left foot slid on the damp flagstone… his left arm cracking against the edge with a sickening thud… “That looks broken.”",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "A doctor diagnoses a distal radius fracture and prescribes a cast for six to eight weeks.",
+   "quote": "You’ve cracked the distal radius. We’ll need to get you into a cast… “Six to eight weeks, depending on how it heals.”",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Scene‑of‑crime officers are present and receiving instructions from Nadia.",
+   "quote": "Nadia had just finished giving instructions to the scene-of-crime officers when she heard his voice.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "A brass watering can is present and is a possible murder weapon.",
+   "quote": "We’ve got a body, a stopped pocket watch at 9:40, and a brass watering can that might be our murder weapon.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "The victim’s pocket watch was found stopped at 9:40.",
+   "quote": "We’ve got a body, a stopped pocket watch at 9:40…",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The body was found at 7:15 a.m. by housekeeper Mrs Agnes Doig.",
+   "quote": "He was found by his housekeeper, Mrs Agnes Doig, at 7:15 this morning.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Isla Kerr lives in a second‑floor flat above an art gallery.",
+   "quote": "Isla Kerr lived in a second‑floor flat above an art gallery, its large windows overlooking the cobbled street.",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "Isla Kerr is in her early thirties, with dark blonde hair pulled into a loose knot.",
+   "quote": "She was in her early thirties, with a sharp jawline and dark blonde hair pulled into a loose knot at the nape of her neck.",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Isla’s mother left when Isla was twelve.",
+   "quote": "My mother left when I was twelve.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "Isla last saw her father two or three years ago and they were not close.",
+   "quote": "Two years. Maybe three. We weren’t close.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Isla took the 8:15 am train from Waverley to Glasgow on the night of the murder and stayed with friend Lena Carter.",
+   "quote": "On the 8:15 train to Glasgow. I was visiting a friend… Lena Carter. She’s a curator at the Kelvingrove.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Isla returned to Edinburgh the next morning on the first train, arriving around quarter past nine.",
+   "quote": "What time did you arrive in Glasgow? “About quarter past nine. The train was on time.”",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The solicitor told Isla she inherits both the house and the glasshouse.",
+   "quote": "The solicitor said I inherit the house.” … “And the glasshouse.”",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Isla intends to sell the house, the glasshouse and the plants.",
+   "quote": "I’ll sell the lot. The house, the plants, everything.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The victim’s head was struck with a blunt object.",
+   "quote": "His head was struck with a blunt object.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Nadia plans to search for the missing glasshouse key that was on Kerr’s neck.",
+   "quote": "Tomorrow, she would search for the key that was missing from his neck.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Nadia will run a background check on research assistant Tomasz Wilk.",
+   "quote": "She’d have the team run a background check… Tomasz Wilk.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The rain had started again, fine and misty, as Nadia left Isla’s flat.",
+   "quote": "Outside, the rain had started again, fine and misty.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "No CCTV footage shows Isla on any later northbound services after the 9:15 train, suggesting she did not return to Edinburgh that night.",
+   "quote": "No sign of Isla. The 9:15 was the same—just a handful of passengers, none matching her description.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "The last direct Glasgow‑Edinburgh service on the night departs at 11:30 and arrives at 12:40.",
+   "quote": "Last direct service from Glasgow to Edinburgh leaves at 11:30. Gets in at 12:40.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Tomasz Wilk is a research assistant in the university’s biology department.",
+   "quote": "We’re looking for Tomasz Wilk… He’s a research assistant in the biology department.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Tomasz Wilk appears to be in his mid‑twenties, narrow‑faced, dark‑haired, wears thick‑rimmed glasses and a soil‑stained lab coat.",
+   "quote": "He was younger than Nadia had expected—mid‑twenties, with a narrow face and dark hair that fell into his eyes. His lab coat was stained with soil, his hands rough and calloused.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "When approached, Tomasz was kneeling on the floor of a glasshouse holding a small trowel, working on a potted plant.",
+   "quote": "He was kneeling on the floor, his back to them, a small trowel in his hand.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Tomasz says he was in the lab around 4 p.m. on the day before the murder, left at 5 p.m., and went home with a headache, taking paracetamol before bed.",
+   "quote": "Yesterday afternoon. Around four. He was in the lab, going over grant reports… I left at five—he was still there.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Tomasz’s flat‑mate was in the living room when Tomasz arrived home, but left around 6 p.m., so cannot confirm Tomasz’s alibi after that time.",
+   "quote": "My flatmate—he was in the living room when I got home. But he went out around six, before I went to bed.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The university glasshouses consist of a series of low, domed structures behind a chain‑link fence, illuminated by a single security light.",
+   "quote": "The glasshouses were a series of low, domed structures set behind a chain‑link fence. A single security light illuminated the path, casting long shadows over the gravel.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The School of Biological Sciences is housed in a squat, modern building on King’s Buildings campus, its concrete façade softened by sodium‑light glow.",
+   "quote": "The University of Edinburgh’s School of Biological Sciences was housed in a squat, modern building on King’s Buildings campus, its concrete façade softened by the glow of sodium lights.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "A student (female) works at the university reception and informs the investigators that Tomasz is not present after hours and may be in the glasshouses.",
+   "quote": "A student manned the reception desk, her head bent over a thick textbook. She looked up as they approached, her expression shifting from boredom to mild alarm when Nadia held up her warrant card.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The key to Kerr’s glasshouse, which was worn on a red cord around his neck, is missing and Tomasz is unaware of its whereabouts.",
+   "quote": "Do you know where the professor kept the key to his glasshouse?... I didn’t even know it was missing.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Professor Fiona McAllister is the head of the Biology department and has silver‑streaked hair in a precise bob.",
+   "quote": "Professor Fiona McAllister herself was a compact woman with silver‑streaked hair cut in a precise bob.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Alasdair Kerr was under pressure to secure his next grant; the deadline was last week.",
+   "quote": "Alasdair was under pressure to secure his next grant. The deadline was last week.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Dr Jacob Lowe is a senior lecturer in plant genetics who worked with Professor Kerr.",
+   "quote": "Dr Jacob Lowe… senior lecturer in plant genetics. I worked with Professor Kerr.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Lowe last saw Kerr yesterday afternoon at around 3:30 p.m. in the lab reviewing Tomasz’s data.",
+   "quote": "“Yesterday afternoon. Around 3:30. He was in the lab, reviewing some of Tomasz’s data.”",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The orchid‑conservation grant was based on a hypothesis of high genetic diversity in isolated populations.",
+   "quote": "The grant for the orchid conservation project… was based on a hypothesis of high genetic diversity in isolated populations.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Dr Sarah Chen quarreled with Kerr last month over a failed co‑authorship.",
+   "quote": "Dr Sarah Chen quarrelled with him last month over a failed co‑authorship.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Tomasz gave a spare key to his flat‑mate months ago for emergencies.",
+   "quote": "He showed us your spare key… you’d given it to him months ago, in case of emergencies.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Tomasz was working in the specimen‑prep lab, room 112 on the first floor.",
+   "quote": "He was in the specimen prep lab. Room 112, first floor.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Tomasz claims he was at the Elephant House café on George Street on the night of the murder.",
+   "quote": "The Elephant House. On George Street.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The fume hood in the lab whirred softly, its fan humming in the background.",
+   "quote": "The fume hood whirred softly, its fan humming in the background.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Isla stayed with Lena until 10:05, then took a ride‑share to Kelvingrove at 10:07.",
+   "quote": "“Ms Kerr doesn’t leave Lena’s company until she enters the taxi rank at 10:05. Lena’s Ride‑Share app logs a pick‑up at 10:07, destination Kelvingrove.”",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "Police will post an officer at the garden gate for the next 48 hours to secure the glasshouse.",
+   "quote": "“My team will post an officer at the garden gate for the next 48 hours, just to ensure nothing is disturbed.”",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The missing glasshouse key is brass, two‑and‑a‑half inches long, split hoop, heavy enough to be used as a weapon.",
+   "quote": "“It’s brass, two‑and‑a‑half inches, split hoop. Heavy enough to leave a mark if it was used as a weapon.”",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Professor Kerr sent two texts on the evening of the murder: to McAllister at 8:35 am/pm confirming a meeting, and to Tomasz at 9:05 am/pm asking him to water the Bulbophyllum.",
+   "quote": "“He sent two texts that evening: one to McAllister at 8:35 confirming a meeting the next morning, one to Tomasz at 9:05 asking him to water the *Bulbophyllum*.”",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Elias Pettersson is not left‑handed.",
+   "quote": "“He’s not left‑handed.”",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Elias is staying at the Hilton Edinburgh Carlton, room 604.",
+   "quote": "“The Hilton Edinburgh Carlton… room 604.”",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Elias has a half‑empty bottle of Johnnie Walker and a single tumbler in his hotel room.",
+   "quote": "“A half‑empty bottle of Johnnie Walker stood on the nightstand, a single tumbler beside it.”",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Tomasz was terrified that someone would discover the falsified grant data.",
+   "quote": "“He was terrified someone would find out.”",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The victim’s scalp was shaved on the left side, exposing a jagged wound sutured closed.",
+   "quote": "The scalp had been shaved on the left side, exposing a jagged wound sutured closed.",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "The wound showed a crescent‑shaped pressure mark, possibly from a key or ring.",
+   "quote": "The bruising around the impact site isn’t smooth. It’s got a sort of… crescent-shaped pressure mark, here.",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "The victim’s last meal was semi‑digested cottage pie and peas, eaten roughly between 7:30 am and 8:15 am.",
+   "quote": "The stomach contents were semi-digested cottage pie and peas, consistent with a meal consumed roughly an hour to ninety minutes before death.",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "The pocket watch casing was dented on the left side and the glass face fractured, knocked from his pocket at the time of the attack.",
+   "quote": "The casing is dented on the left side, and the glass face was fractured. Given its position—on the floor next to the body—it’s clear it was either knocked from his pocket at the time of the attack or was already in his hand.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "There were no defensive wounds: no bruising on forearms, no broken nails, no minor cuts.",
+   "quote": "Nothing. No bruising on the forearms, no broken nails, no minor cuts.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "No ligature marks were found and the clothing showed no signs of struggle.",
+   "quote": "No ligature marks, and the clothing shows no signs of struggle.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "The glasshouse key, normally on a red cord around Kerr’s neck, was missing from the body.",
+   "quote": "The glasshouse key, missing from Kerr’s neck since the night of the murder.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Elias Pettersson landed in Edinburgh at nine, took a taxi, and has no alibi after the station.",
+   "quote": "Elias Pettersson’s not out of it yet. He landed at nine, rushed to Edinburgh, took a taxi. No alibi after the station.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The investigators still do not have the missing glasshouse key.",
+   "quote": "\"We don’t have the key.\"",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Professor Kerr’s notebook contains a page dated October 21 noting a data discrepancy in samples #14‑19 and a directive to retest immediately.",
+   "quote": "And at the bottom, a single sentence underlined in red: *Data discrepancy in samples #14-19. Retest immediately.*",
+   "ch": 8,
+   "id": "E71"
+  },
+  {
+   "fact": "A later entry dated October 24 records a meeting with T. Wilk and the word “Altered” written in Tomasz’s handwriting.",
+   "quote": "Beneath it, in a different ink, a single word: *Altered.*",
+   "ch": 8,
+   "id": "E72"
+  },
+  {
+   "fact": "The notebook shows that the grant submission on October 28 was completed with the altered dataset and confirmed by “T.”",
+   "quote": "October 28th: *Trust submission complete. Data revised per attached schedule. T. confirmed receipt; no further action required.*",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "Tomasz Wilk is left‑handed.",
+   "quote": "“You’re left‑handed, Mr Wilk.”",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "Tomasz’s duty solicitor is described as a young woman wearing a navy blazer.",
+   "quote": "The duty solicitor—a young woman with a navy blazer and a face trained to reveal nothing—sat beside him.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "Tomasz was arrested at noon and taken to Interview Room 2 for questioning.",
+   "quote": "Arrest at noon. Taken to Interview Room 2.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "The trust’s audit team flagged Kerr’s grant the week before the murder and will review the raw data next month.",
+   "quote": "Email from Professor McAllister. Trust audit team flagged Kerr’s grant last week—routine compliance check. They’re reviewing raw data next month.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "The altered dataset in the notebook matches the trust’s official submission word for word.",
+   "quote": "Match. Word for word, number for number. The altered dataset.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "Isla Kerr was confirmed by CCTV to be in Glasgow at 9:15 am on the night of the murder.",
+   "quote": "“Isla was in Glasgow at 9:15, confirmed by multiple cameras.”",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Officer PC Woods logged the seizure of Tomasz’s bike at 12:37 and signed it into evidence at 12:50.",
+   "quote": "Bagged and tagged at 12:37 that afternoon. Signed into evidence by PC Woods at 12:50.",
+   "ch": 9,
+   "id": "E80"
+  },
+  {
+   "fact": "Property Sergeant Halpin performed an audit check of the evidence bay at 15:22 the previous day.",
+   "quote": "Combination log: only one entry since original storage. Yesterday, 15:22. Property Sergeant Halpin. Audit check—routine, not related to this case.",
+   "ch": 9,
+   "id": "E81"
+  },
+  {
+   "fact": "PC Woods has fifteen years of service.",
+   "quote": "Woods has fifteen years’ service.",
+   "ch": 9,
+   "id": "E82"
+  },
+  {
+   "fact": "Lily Cheng was fetching a rifle from bay seven for a firearms‑team audit.",
+   "quote": "You were in the evidence bay yesterday… You fetched a rifle from bay seven.",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "Professor Fiona McAllister entered evidence bay four at around 15:00, used the master code, opened Tomasz’s bag, and placed the key inside.",
+   "quote": "She came down, used the master code, went into bay four… She opened Tomasz’s bag—just the front pocket… then she noticed me watching.",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "Professor McAllister attended a conference on Monday, checking into the Marriott at 8:30 a.m. and leaving at midnight.",
+   "quote": "She was at a conference all day Monday—checked into the Marriott at 8:30 a.m., didn’t leave till midnight.",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "Professor McAllister is right‑handed.",
+   "quote": "McAllister’s right‑handed.",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The evidence bay door combination is known only to the property sergeant and higher ranks.",
+   "quote": "Door’s combination‑locked; master code only known to the property sergeant and above.",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "The red cord (glasshouse key) is sealed in an evidence bag.",
+   "quote": "The red cord, now sealed in an evidence bag, lay coiled beside it like a question that refused to be ignored.",
+   "ch": 10,
+   "id": "E88"
+  },
+  {
+   "fact": "The brass watering can was dusted for prints and found clean.",
+   "quote": "The brass watering can now dusted for prints and found clean.",
+   "ch": 10,
+   "id": "E89"
+  },
+  {
+   "fact": "Lily Cheng is a work‑experience intern.",
+   "quote": "Lily Cheng, our work‑experience intern.",
+   "ch": 10,
+   "id": "E90"
+  },
+  {
+   "fact": "Lily Cheng saw Professor McAllister enter the evidence bay at 15:22, use the master code, open Tomasz’s bag and place the key in the front pocket.",
+   "quote": "She saw Professor McAllister enter the evidence bay at 15:22, use the master code, open your bag, and place the key in the front pocket.",
+   "ch": 10,
+   "id": "E91"
+  },
+  {
+   "fact": "The key on the red cord was planted in Tomasz’s bicycle bag after seizure.",
+   "quote": "The key on the red cord was planted in your bicycle bag.",
+   "ch": 10,
+   "id": "E92"
+  },
+  {
+   "fact": "The property sergeant’s logs show the bag was accessed only twice after seizure: by Officer Woods and by Lily Cheng.",
+   "quote": "The property sergeant’s logs confirm access only twice after seizure: once by Officer Woods, once yesterday afternoon.",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "Elias Pettersson is left‑handed.",
+   "quote": "Elias Pettersson. Left-handed.",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "The red cord has brass particles in its fibres, matching brass found in the wound margin.",
+   "quote": "Then why does the cord have brass particles in the fibres?",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "A trust audit will retest the Dactylorhiza samples, exposing the falsified data.",
+   "quote": "They’ll retest the *Dactylorhiza* samples. They’ll find the falsified data.",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Tomasz Wilk confessed that Kerr threatened him with the watering can and the can fell on Kerr’s head.",
+   "quote": "We’ve got a confession from Tomasz Wilk. He says Kerr threatened him with the watering can, they struggled, Kerr fell, the can came down on his head.",
+   "ch": 11,
+   "id": "E97"
+  },
+  {
+   "fact": "The missing glasshouse key was hidden in Tomasz’s bicycle bag after the murder.",
+   "quote": "key yanked off the body, hidden in a bicycle bag.",
+   "ch": 11,
+   "id": "E98"
+  },
+  {
+   "fact": "Professor McAllister and Elias Pettersson manipulated evidence after Tomasz’s arrest.",
+   "quote": "And then McAllister and Pettersson—who have airtight alibis but suspicious motives—manipulate the evidence post‑arrest.",
+   "ch": 11,
+   "id": "E99"
+  },
+  {
+   "fact": "Elias Pettersson is currently in Sweden and an extradition request has been lodged.",
+   "quote": "Pettersson’s in Sweden. Extradition request’s been lodged, but it’ll take weeks.",
+   "ch": 11,
+   "id": "E100"
+  },
+  {
+   "fact": "Tomasz’s bail request was refused; a psychiatric report flags a high risk of flight.",
+   "quote": "Bail request was refused—psychiatric report flags high risk of flight.",
+   "ch": 11,
+   "id": "E101"
+  },
+  {
+   "fact": "Isla Kerr will meet at the police station at 3 p.m. to discuss the glasshouse curation plan.",
+   "quote": "Isla’s texted. She’s confirmed for 3 p.m. at the station. Wants to discuss the glasshouse ‘curation plan’.",
+   "ch": 11,
+   "id": "E102"
+  },
+  {
+   "fact": "Isla plans to liquidate the house and glasshouse collection, selling the assets.",
+   "quote": "She told me she plans to sell the house and the collection.",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "A university curator, Dr Mara Evans, is inspecting the orchids and intends to relocate them to the Royal Botanic Garden.",
+   "quote": "University sent over a curator yesterday to check the orchids… She’s hoping to relocate them to the Royal Botanic Garden.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "The glasshouse remains sealed pending investigation.",
+   "quote": "And the glasshouse? “Still sealed.",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "A six‑month stay of the trust audit has been requested pending the criminal proceedings.",
+   "quote": "They’ve contacted the trust—asking for a six‑month stay pending the outcome of criminal proceedings.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The CPS is recommending a suspended sentence with community service for Tomasz’s involuntary manslaughter conviction.",
+   "quote": "CPS recommending suspended with service.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "Nadia lives in a flat.",
+   "quote": "The flat was quiet except for the slow drip of the coffee maker...",
+   "ch": 12,
+   "id": "E108"
+  },
+  {
+   "fact": "The house has been sold; the first offer was accepted.",
+   "quote": "She’d texted Nadia yesterday: *House sold. First offer accepted. Trust gets the money.*",
+   "ch": 12,
+   "id": "E109"
+  },
+  {
+   "fact": "The orchids were transferred to the Royal Botanic Garden under a conservation trust agreement.",
+   "quote": "The orchids were gone—transferred to the Royal Botanic Garden under a conservation trust agreement.",
+   "ch": 12,
+   "id": "E110"
+  },
+  {
+   "fact": "Tomasz Wilk’s sentencing recommendation is a suspended sentence with two hundred hours of community service.",
+   "quote": "the recommendation leaned toward a suspended sentence with two hundred hours of community service.",
+   "ch": 12,
+   "id": "E111"
+  },
+  {
+   "fact": "Professor McAllister is again being questioned about the falsified grant data.",
+   "quote": "McAllister had been pulled in for questioning again—this time regarding the falsified grant data...",
+   "ch": 12,
+   "id": "E112"
+  },
+  {
+   "fact": "Elias Pettersson remains in Sweden, fighting extradition and his solicitor is filing for asylum.",
+   "quote": "Pettersson himself was still in Sweden, fighting extradition on the grounds that his involvement had been purely academic.",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "Euan Baird now has a black brace on his left forearm and no cast.",
+   "quote": "His cast was gone; in its place was a black brace, strapped tightly around his forearm.",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "The red cord (glasshouse key) is sealed in an evidence bag with brass particles glinting.",
+   "quote": "She flipped through them absentmindedly, tracing the red cord with her fingertip where it coiled in the evidence bag. Brass particles still glinted under the sealed plastic.",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "Nadia is keeping Kerr’s notebook as evidence but the university has released it as his personal property.",
+   "quote": "\"Evidence technically,\" she said. \"But the fiscal’s office told me it’s released. University waived return—said it was Kerr’s personal property...\"",
+   "ch": 12,
+   "id": "E116"
+  }
+ ],
+ "done": true
+}

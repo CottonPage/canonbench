@@ -1,0 +1,1069 @@
+{
+ "brief": "company-pumps",
+ "model": "GLM 4.7",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Friday, April 12, ... inside the drafty wooden structure on Lafayette Road... Walter Kowalczyk ... at forty-two years old... Gene Pruitt, his brother-in-law and partner in this fledgling venture.",
+    "verified": false
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3572,
+    "out": 1949,
+    "sec": 17.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He picked up a pen. \"Alright. Five. If they don't move in a month, I'm calling you to come pick them up, and you’re buying me lunch for wasting my time.\" ... \"He bought the five,\" ... \"He wants forty,\" ... \"He wants a full pallet to fill out his display.\"",
+     "why": "Fact F04 says Hollis Hardware's first order was 40 pumps, but the chapter describes the first order as five pumps.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4310,
+    "out": 2949,
+    "sec": 24.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"Twenty-two employees, Walt,\" Gene said, leaning against a steel pillar. \"That’s the roster. We’re moving twenty-two people.\"\n\"They found it on Route 18.\"\n\"The move was scheduled for early spring. ... They moved on a Friday, utilizing a rented fleet of trucks and the collective muscle of the entire staff.\"",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4051,
+    "out": 3890,
+    "sec": 13.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The agreement was signed in early 1987.. The check was written, the stock certificates transferred, and just like that, Brightwater Pumps became wholly owned by Walter Kowalczyk.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3999,
+    "out": 3528,
+    "sec": 30.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F15",
+     "quote": "\"The pumps. We've built these beautiful, rugged machines, but they look just like the competition. Cast iron, black, gray. They disappear on the shelf. We need to make them sing.\"",
+     "why": "Fact states every pump has been painted Brightwater blue since 1974.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E38",
+     "quote": "\"The official rollout of the Blue Line took place in August 1993, at the regional distributors’ meeting in Columbus.\"",
+     "why": "Earlier fact says the company already had a product line called the Blue Line.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The official rollout of the Blue Line took place in August 1993, at the regional distributors’ meeting in Columbus.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4183,
+    "out": 3628,
+    "sec": 32.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Brightwater had shipped 6,200 BW-7 pumps since the launch. ... We will replace your unit free of charge.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4444,
+    "out": 3941,
+    "sec": 15.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F02",
+     "quote": "At seventy‑one years old, Walter had just navigated the company through the BW‑7 recall and the subsequent recovery.",
+     "why": "Walter was born in 1932, so he would be 70 (or 69) in 2002, not 71.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"I’m retiring,\" Walter said. … \"You’re this company, Ruth… You’re already thinking like the CEO.\"",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5392,
+    "out": 4497,
+    "sec": 26.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "By February, the books showed a staggering 31 percent drop in revenue compared to the previous year... We are not laying anyone off... Effective immediately, everyone takes a ten percent pay cut, Everyone. Me. David. Leisl. Tommy on the loading dock. The janitorial staff. Everyone from the CEO to the newest hire.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5781,
+    "out": 3199,
+    "sec": 30.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E65",
+     "quote": "At seventy‑nine, the founder of Brightwater Pumps had officially been retired for eight years, though \"retired\" was a generous term for a man who still kept a workshop in the garage of his condo and subscribed to every trade journal in the fluid dynamics industry.",
+     "why": "If Walter is 79 in 2011, he would have been 70 in 2002, contradicting E65 which says he was 71 in 2002.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk died two hours later, just as the sun was beginning to set over the Medina skyline.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5245,
+    "out": 4284,
+    "sec": 16.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In the fall of 2014, Brightwater Pumps announced the opening of its second manufacturing plant in Monterrey... \"One hundred and forty million dollars,\" David said... \"We are not for sale.\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5880,
+    "out": 3008,
+    "sec": 36.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Effective immediately, thirty percent of this company is being transferred to an ESOP trust. You, the employees, are now the owners of thirty percent of Brightwater Pumps.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6164,
+    "out": 2621,
+    "sec": 23.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"We are four hundred and eighteen owners. We are two plants. We are a company that ships Brightwater blue pumps to every corner of this continent.\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6051,
+    "out": 5216,
+    "sec": 21.4,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Walter Kowalczyk was 42 years old at the founding.",
+   "quote": "At forty-two years old, with a head full of gray hair…",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Walter Kowalczyk was born in 1932.",
+   "quote": "Born in 1932, he had come of age in a post‑war America…",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Gene Pruitt is Walter Kowalczyk’s brother‑in‑law.",
+   "quote": "Beside him stood Gene Pruitt, his brother‑in‑law and partner in this fledgling venture.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The first product was the BW‑1 sump pump.",
+   "quote": "He called it the BW‑1. It wasn't flashy. It was housed in heavy cast iron, painted in a specific shade of blue…",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "All Brightwater pumps are painted Brightwater blue.",
+   "quote": "painted in that distinctive blue… the paint smooth.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The first batch assembled consisted of twelve units.",
+   "quote": "By the time the sun went down, they had assembled the first dozen units.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Walter’s wife is named Eleanor.",
+   "quote": "Walter’s wife, Eleanor, was the unsung pillar of these early weeks.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Ruth, a child of the founders, was thirteen years old at the time.",
+   "quote": "\"Ruth is smart as a whip. She’s what, twelve now?\" … \"Thirteen. And she notices things.\"",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The barn had previously housed cows and horses.",
+   "quote": "the Kowalczyk family barn, a structure that had housed cows and horses for decades…",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The first dozen (12) pumps were assembled on Saturday, April 13.",
+   "quote": "The euphoria of the first dozen pumps lasted exactly as long as it took for the sun to rise on Saturday, April 13.",
+   "ch": 2,
+   "id": "E10"
+  },
+  {
+   "fact": "Gene Pruitt loaded three BW-1 pumps into the trunk of his personal sedan for the first sales trip.",
+   "quote": "Gene loaded three BW-1s into the trunk of his personal sedan, padded them with blankets to prevent scratching, and drove out of Medina.",
+   "ch": 2,
+   "id": "E11"
+  },
+  {
+   "fact": "On his first sales day Gene visited five hardware stores, four of which rejected him.",
+   "quote": "Gene visited five stores on his first day. At four of them, he didn't make it past the counter.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Hollis Hardware is located on East Market Street in Akron and is owned by John Hollis.",
+   "quote": "He pulled up to a brick storefront on East Market Street in Akron... The owner was a man named John Hollis.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Hollis Hardware's initial order was five BW-1 pumps.",
+   "quote": "\"Alright. Five. If they don't move in a month, I'm calling you to come pick them up...\"",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Hollis later requested a full pallet of forty pumps.",
+   "quote": "\"He wants forty,\" Gene shouted... \"He wants a full pallet to fill out his display.\"",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "By summer 1974 Brightwater had secured orders from three other independent stores in Summit and Medina counties.",
+   "quote": "By the summer of 1974, Gene had secured orders from three other independent stores in Summit and Medina counties.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Ruth, the founders' child, was thirteen years old in 1974.",
+   "quote": "Ruth would sometimes come out to the barn. She was thirteen now...",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Walter and his wife Eleanor worked in shifts in the barn.",
+   "quote": "Walter and Eleanor worked in shifts.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Walter financed the purchase of forty motor assemblies with a second mortgage.",
+   "quote": "\"Then we buy more motors,\" Gene said simply. \"We take the second mortgage, Walt. We buy enough castings for a hundred.\"",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The forty pumps were delivered using Walter's station wagon with the rear seats folded down.",
+   "quote": "It wasn’t a fleet of semis; it was Walter’s station wagon with the rear seats folded down, laden with one pallet stacked high with blue pumps.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Walter Kowalczyk was forty‑nine years old in 1981.",
+   "quote": "Walter Kowalczyk, now forty‑nine and graying at the temples, walked through the floor with a clipboard in hand",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "Brightwater moved to a factory on Route 18 in Medina in early spring 1981.",
+   "quote": "The move was scheduled for early spring. ... They moved on a Friday, utilizing a rented fleet of trucks and the collective muscle of the entire staff.",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "The new factory employed exactly twenty‑two employees at the time of the move.",
+   "quote": "\"Twenty-two employees, Walt,\" Gene said, leaning against a steel pillar. \"That’s the roster. We’re moving twenty-two people.\"",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The original workbench where the first dozen BW‑1 pumps were assembled was moved to the new plant.",
+   "quote": "He carefully loaded the original workbench—the scarred wooden table where he and Gene had assembled the first dozen BW‑1s—into the back of his pickup.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Ruth was twenty years old in 1981, attending college and interning in the front office.",
+   "quote": "Ruth ... was twenty years old and away at college, studying business. She wasn't sitting on the sidelines anymore, but Walter kept the stool as a reminder of where they started.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Eleanor still managed the books in 1981.",
+   "quote": "the heating bill in the winter was astronomical, enough to make Eleanor, who still managed the books, visibly wince when she opened the envelope.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "From 1981 onward every pump left the loading dock painted Brightwater blue.",
+   "quote": "From 1981 onward, every single pump that left the loading dock—whether it was the flagship BW‑1 or the newer, higher‑capacity models—wore that same Brightwater blue.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The standard work shift was 7:00 AM to 3:30 PM.",
+   "quote": "The 7:00 to 3:30 shift became the pulse of Medina.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Walter walked the factory floor every morning at 7:00 AM sharp.",
+   "quote": "He walked the floor every morning at 7:00 AM sharp.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The roof leaked the first spring after moving, requiring an emergency repair.",
+   "quote": "The roof leaked the first spring, requiring an expensive emergency repair during a torrential rainstorm that threatened to flood their own inventory.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The winter heating bill was astronomical, causing Eleanor to wince when she opened the envelope.",
+   "quote": "the heating bill in the winter was astronomical, enough to make Eleanor, who still managed the books, visibly wince when she opened the envelope.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Gene Pruitt held the title Vice President of Sales and Logistics.",
+   "quote": "The role of \"Vice President of Sales and Logistics\" in a multi-million-dollar factory with a dozen distributors was vastly different from knocking on doors in a station wagon.",
+   "ch": 4,
+   "id": "E32"
+  },
+  {
+   "fact": "Gene’s sedan was parked in the spot reserved for the Vice President, which would remain empty for some time.",
+   "quote": "Gene’s sedan was parked in the spot reserved for the Vice President—a spot that would remain empty for some time.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Ruth was twenty‑six, married, and was now working more officially handling marketing and operations.",
+   "quote": "Ruth, now twenty-six and married, had started working more officially in the business, handling marketing and increasingly, aspects of operations.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "The staff meeting announcing Gene’s departure was held in the breakroom and was attended by over twenty employees.",
+   "quote": "He called a mandatory meeting in the breakroom, the same place he had told them about the move from the barn.. The room was packed. There were now over twenty employees, filling the tables and leaning against the vending machines.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Gene’s last official day was a bright, crisp spring Friday.",
+   "quote": "Gene’s last official day at the factory was a Friday. It was a bright, crisp spring day, the kind that warned of the coming summer heat.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Walter financed the buyout using retained earnings and a significant personal loan.",
+   "quote": "Walter used the company’s retained earnings and took out a significant personal loan to cover the buyout.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The company had a product line called the Blue Line.",
+   "quote": "Despite the roaring success of the Blue Line and the expansion of their workforce, the quiet, personal partnership that had_started it all was beginning to fray.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Gene and Walter planned to see each other at the Fourth of July picnic.",
+   "quote": "\"I’ll see you at the Fourth of July picnic, right?\" Walter asked, leaning against the hood of his own truck.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Gene reminded Walter to keep the pumps blue.",
+   "quote": "\"Keep 'em blue, Walt.\"",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Gene said he had packed his own boxes when they started and would pack his own box to leave.",
+   "quote": "\"I packed my own boxes when we started, Walt. I can pack my own box to leave.\"",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "The spot reserved for the Vice President would remain empty for some time after Gene’s departure.",
+   "quote": "Gene’s sedan was parked in the spot reserved for the Vice President—a spot that would remain empty for some time.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The Blue Line product line was launched in August 1993.",
+   "quote": "The official rollout of the Blue Line took place in August 1993, at the regional distributors’ meeting in Columbus.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "The Blue Line consists of five distinct models ranging from a quarter‑horsepower utility pump to a half‑horsepower sewage ejector.",
+   "quote": "By the spring of 1993, they had a working prototype of five distinct models ranging from a quarter‑horsepower utility pump to a heavy‑duty half‑horsepower sewage ejector.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Walter Kowalczyk is in his early sixties (about 61) in 1993.",
+   "quote": "Walter, now in his early sixties, remained the company's compass.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Ruth bought Walter a gray pinstripe suit for his sixtieth birthday.",
+   "quote": "He wore his best suit, a gray pinstripe that Ruth had bought him for his sixtieth birthday.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "The new Blue Line pumps are painted a high‑gloss, revitalized version of the proprietary Brightwater blue.",
+   "quote": "The new product line would be clothed in a revitalized, high‑gloss version of the proprietary Brightwater blue.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Blue Line pumps feature a patented quick‑release cord locking system that allows a power cord swap in under ten seconds.",
+   "quote": "He demonstrated the new quick‑release cord locking system that they had patented, which allowed a contractor to swap a power cord without tools in under ten seconds.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Blue Line pumps have reinforced cast iron housings and thermal overload protection that won’t trip unless absolutely necessary.",
+   "quote": "He showed them the reinforced cast iron housings and the thermal overload protection that wouldn't trip unless absolutely necessary.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The launch event was held at a regional distributors’ meeting in Columbus with about fifty independent distributors and contractors.",
+   "quote": "The official rollout of the Blue Line took place in August 1993, at the regional distributors’ meeting in Columbus. ... stood before a room of fifty independent distributors and contractors.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Tommy Brzezinski has been running the shipping department since the Route 18 days.",
+   "quote": "Tommy Brzezinski, who had been running the shipping department since the Route 18 days, was skeptical at first about the aesthetic focus.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Blue Line pumps are uniformly bright blue, making them instantly recognizable from fifty feet away.",
+   "quote": "I want every pump that leaves this dock to be instantly recognizable as a Brightwater from fifty feet away.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Brightwater introduced the BW-7 heavy‑duty sump pump in early 1997 as the flagship of the Blue Line.",
+   "quote": "In early 1997, Brightwater introduced the BW-7, a heavy-duty sump pump designed to be the flagship of the Blue Line.",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "The BW-7 featured a cast‑iron body, a ½ horsepower motor, and a new sealing system.",
+   "quote": "It featured a cast-iron body, a powerful ½ horsepower motor, and a revolutionary new sealing system intended to extend the life of the pump’s bearings.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "The seal for the BW-7 was sourced from a new vendor in the Midwest.",
+   "quote": "The seal was sourced from a new vendor in the Midwest, one that promised higher heat resistance and lower friction than the components used in previous models.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "By summer 1997 the BW-7 was the top‑selling unit in Brightwater’s catalog.",
+   "quote": "By the summer of 1997, it was the top-selling unit in the Brightwater catalog.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "A hardware store in Cleveland returned three BW‑7 units in November 1997 citing motor failure.",
+   "quote": "A hardware store in Cleveland returned three units citing \"motor failure.\"",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "By February 1998 the failure rate of the BW‑7 was rising due to seal cracking from thermal expansion.",
+   "quote": "By February 1998, the failure rate of the BW-7 was ticking upward to a level that Walter could not ignore.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Brightwater had shipped 6,200 BW‑7 pumps before the recall.",
+   "quote": "Brightwater had shipped 6,200 BW-7 pumps since the launch.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The recall of the BW‑7 pumps took six months to complete.",
+   "quote": "The recall process took six months.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The recall notice was sent in early April 1998 as a letter signed by Walter.",
+   "quote": "The communication went out in early April 1998. It was a straightforward letter signed by Walter.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "No layoffs occurred during the 1998 recall; Walter personally covered the cost.",
+   "quote": "There were no layoffs. Walter absorbed the cost personally, dipping into company retained earnings and restructuring the debt to cover the shortfall.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "By fall 1998 the last of the 6,200 defective BW‑7 units had been recovered.",
+   "quote": "By the fall of 1998, the last of the 6,200 defective units had been recovered.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Ruth reported that 6,188 units were actually recovered, with 12 lost in warehouse fires and one distributor’s units credited.",
+   "quote": "\"Six thousand, one hundred and eighty‑eight,\" Ruth recited from memory. \"We tracked down twelve that were lost in warehouse fires, and one distributor claimed they threw them out, but we bought him the credit anyway.\"",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Walter was 71 years old in 2002.",
+   "quote": "At seventy‑one years old, Walter had just navigated the company through the BW‑7 recall and the subsequent recovery.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale was 42 years old in 2003.",
+   "quote": "Ruth Kowalczyk‑Hale was forty‑two years old in 2003.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "Walter retired in 2003.",
+   "quote": "\"I’m retiring,\" Walter said.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "After retirement Walter worked three days a week for the first year as a Senior Consultant in an office called “The Library”.",
+   "quote": "Walter didn't disappear entirely. He came into the office three days a week for the first year as a Senior Consultant. He occupied the small office adjacent to the CEO’s suite—the one unofficially known as \"The Library\"...",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Ruth commissioned a full audit of the IT infrastructure and installed an integrated ERP system.",
+   "quote": "She commissioned a full audit of the IT infrastructure, replacing the patchwork of servers and software that had accumulated over the nineties with an integrated ERP system.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Ruth created a mentorship program that gave incentives to senior machinists like Tommy Brzezinski to train younger hires.",
+   "quote": "She formalized a mentorship program where the senior shop‑floor machinists—men like Tommy Brzezinski—were given incentives to teach their skills to the younger hires...",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Ruth considered moving production to Shanghai to save $5 per unit but rejected it, keeping premium pricing.",
+   "quote": "\"We can make a pump cheaper in Shanghai,\" Ruth told them, ... \"We don’t sell on price; we sell on reliability. We are Brightwater. We don't sell disposable pumps.\"",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Brightwater posted a modest profit increase by the end of 2003.",
+   "quote": "By the end of 2003, Brightwater Pumps had posted a modest profit increase.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Walter’s wife Eleanor was present at the 2003 company Christmas party.",
+   "quote": "Her father sat in the front row, next to her mother Eleanor.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The original sketch of the BW‑1 hung on the wall of the CEO’s office.",
+   "quote": "On the wall hung the original sketch of the BW‑1.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The company had exactly 22 employees in 2003, all gathered in the main production bay for the announcement.",
+   "quote": "Walter gathered all 22 employees in the main production bay.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Leisl is the sales manager who has been with the company since the early nineties.",
+   "quote": "Leisl, the sales manager who had been with the company since the early nineties, walked into Ruth’s office in early November with a stack of reports that didn't need an ERP system to interpret.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "The CFO is named David and came from a larger corporate background.",
+   "quote": "Her CFO, a man named David who had come from a larger corporate background, had prepared the slides.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "The testing station on the factory floor is called \"The Aquarium\".",
+   "quote": "She stopped by the testing station, known as \"The Aquarium.\"",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "A young technician named Greg was testing a BW‑7 submersible unit.",
+   "quote": "A young technician named Greg was testing a BW‑7 submersible unit. He lowered the pump into the tank, watching the GPM flow rate on the digital display.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "The 2009 Christmas party was a potluck in the break room.",
+   "quote": "The Christmas party that year, usually a catered affair at a banquet hall, was scaled back to a potluck in the break room.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Walter lives in a condo in retirement and is 77 years old in 2009.",
+   "quote": "Walter was seventy‑seven years old now, living quietly in his condo, still keeping an ear to the ground regarding the industry.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Ruth wore a blue blazer when announcing the pay cut.",
+   "quote": "She was wearing the same blue blazer she had worn when she took over the CEO role, but she looked older now.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Tommy Brzezinski reorganized the shipping inventory to avoid an extra forklift rental.",
+   "quote": "Tommy Brzezinski reorganized the shipping inventory so they didn't have to pay for an extra forklift rental.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Employees saved money by turning off lights, reducing scrap waste, and suggesting small process improvements.",
+   "quote": "They stopped wasting scrap metal. They turned off lights when they left a room. They suggested small process improvements to save a few cents here and there.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "The period of 2008‑2009 is referred to as the \"Pay‑Cut Year\".",
+   "quote": "The \"Pay‑Cut Year\" was not easy.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Walter Kowalczyk died in 2011 at age 79.",
+   "quote": "Walter Kowalczyk died two hours later, just as the sun was beginning to set over the Medina skyline.",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "Walter's funeral was held three days later at St. Francis Xavier Church on Main Street.",
+   "quote": "The funeral was held three days later at St. Francis Xavier Church on Main Street.",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "Walter kept a workshop in the garage of his condo.",
+   "quote": "the founder of Brightwater Pumps had officially been retired for eight years, though \"retired\" was a generous term for a man who still kept a workshop in the garage of his condo and subscribed to every trade journal in the fluid dynamics industry.",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Walter had a cat that Eleanor was told not to worry about feeding.",
+   "quote": "told Eleanor not to worry about feeding the cat.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "Ruth was reviewing a report on new efficiency metrics for the CNC line when she received the call about Walter.",
+   "quote": "She dropped the file she was holding—a report on the new efficiency metrics for the CNC line—and drove to the hospital.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "The company made quota on the BM‑50s the day before Walter’s death.",
+   "quote": "\"We made quota on the BM‑50s yesterday,\"",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Tommy Brzezinski suggested putting a plaque up by the front door in Walter’s honor.",
+   "quote": "\"I was thinking... maybe we should put a plaque up. Something for Walter. By the front door.\"",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The blueprint of the BW‑1 still hangs framed in the lobby of the Route 18 factory.",
+   "quote": "the blueprint he had drawn of the BW‑1 still hung in the lobby of the Route 18 factory, framed in simple oak.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The original barn was sold to a developer years ago.",
+   "quote": "The barn was long gone, sold to a developer years ago, but the blueprint...",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "The post‑funeral reception was held in the church hall with coffee and sandwiches.",
+   "quote": "She was standing by a table laden with coffee and sandwiches when Tommy Brzezinski approached.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "A secretary from the eighties remembered Walter bringing donuts on Fridays.",
+   "quote": "There was the secretary from the eighties who remembered how Walter always brought in donuts on Fridays.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "A distributor from Cleveland recalled Walter driving through a blizzard to deliver a replacement part personally.",
+   "quote": "There was the distributor from Cleveland who recalled how Walter had once driven through a blizzard to deliver a replacement part personally so a customer wouldn't flood.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale is in her eleventh year as CEO in 2014.",
+   "quote": "Ruth Kowalczyk‑Hale, now in her eleventh year as CEO, found herself facing a logistical puzzle...",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "The Monterrey plant opened in fall 2014 as a wholly‑owned subsidiary, not a maquiladora.",
+   "quote": "In the fall of 2014, Brightwater Pumps announced the opening of its second manufacturing plant in Monterrey. It was not a maquiladora operation outsourcing cheap labor; it was a wholly‑owned subsidiary.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "Ruth visits the Monterrey plant about once a month, walking the floor with a clipboard.",
+   "quote": "Ruth visited frequently, sometimes once a month, walking the floor with the same clipboard Walter used to carry.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Both plants operate in sync via a “hydraulic loop” circulating product across the continent.",
+   "quote": "By 2015, the strategy was working. The two plants operated in sync, a hydraulic loop circulating product across the continent.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Corvane Capital’s offer in early 2016 was $140 million for 100 % equity, assuming existing liabilities.",
+   "quote": "\"One hundred and forty million dollars,\" David said... \"They would assume existing liabilities, but they want 100% equity.\"",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "The board voted to reject the Corvane offer; the vote was not unanimous but decisive.",
+   "quote": "The vote was not unanimous, but it was decisive. Brightwater Pumps would remain independent.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Tommy Brzezinski said he didn’t want to train his replacement in Mexico.",
+   "quote": "\"Good. I didn't want to have to train my replacement in Mexico. No offense to the Monterrey crew.\"",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The original barn on Lafayette Road has been demolished (\"long gone\").",
+   "quote": "The barn on Lafayette Road was long gone, and Walter was gone, but the spirit of the place...",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Walter Kowalczyk’s grave is at a cemetery that Ruth visits.",
+   "quote": "Ruth drove out to the cemetery one afternoon, sitting on the bench near Walter’s grave.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Ruth recalls the 1998 BW‑7 recall as a costly but trust‑building event.",
+   "quote": "She thought about the rainy Tuesday in 1998 when he recalled the BW‑7s because the seal was wrong, costing a fortune but buying trust.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Ruth mentions that the company survived the 2009 recession by taking a pay cut.",
+   "quote": "She thought about 2009, when she and the team took a pay cut so that no one would lose their job.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Ruth states that the company’s brand is tied to the “blue line” as a promise of quality, not just a marketing asset.",
+   "quote": "Corvane’s plan was clear: they intended to consolidate operations to \"maximize synergies\". ... they cared about the \"blue line\" as a marketing asset, not as a promise of quality.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "In 2019 Brightwater had four hundred and eighteen employees.",
+   "quote": "We have four hundred and eighteen employees.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "In 2019 Brightwater operated two plants (Medina and Monterrey).",
+   "quote": "We have two plants.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "In 2019 the equity was held by a small group of shareholders, the original investors, and the family trust.",
+   "quote": "The equity is held by a small group of shareholders, the original investors, and the family trust.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale was the majority shareholder in 2019.",
+   "quote": "Ruth remains the CEO and the majority shareholder.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "Brightwater created an Employee Stock Ownership Plan (ESOP) in 2019, transferring thirty percent of the company into a trust.",
+   "quote": "I am proposing an Employee Stock Ownership Plan... We will transfer thirty percent of the company into a trust.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "The ESOP trust will allocate shares to employees each year based on payroll.",
+   "quote": "Every year, the trust will be allocated shares based on payroll.",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "Employees will cash out their ESOP shares upon retirement as a retirement benefit.",
+   "quote": "When employees retire, they cash out their shares. It’s a retirement benefit...",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "The ESOP was intended to protect Brightwater from a hostile takeover by Corvane Capital.",
+   "quote": "With thirty percent of the company held in a trust for the employees, it became nearly impossible for a private equity firm like Corvane Capital to mount a hostile takeover.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "The ESOP announcement was made later in 2019 at a company‑wide meeting broadcast to the Monterrey plant.",
+   "quote": "The announcement was made later in 2019.. Ruth gathered the entire staff in the cafeteria at the Medina plant. For the Monterrey employees, the meeting was broadcast live on large screens set up in the cafeteria there.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Ruth wore a bright blue blouse during the ESOP announcement.",
+   "quote": "She wore a bright blue blouse, a nod to the company color.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Brightwater remains a corporation, not a co‑op, after the ESOP implementation.",
+   "quote": "\"No,\" David answered. \"It’s still a corporation. Ruth remains the CEO and the majority shareholder.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "The ESOP will be managed by an external trust and will involve complex legal coordination for employees in two countries.",
+   "quote": "They talked about the legal complexities of managing employees in two different countries under one trust.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The 50th anniversary took place on Friday, April 12, 2024.",
+   "quote": "Friday, April 12, 2024, was not just another day on the manufacturing calendar. It was the golden anniversary.",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale is sixty‑three years old in 2024.",
+   "quote": "She was sixty‑three now.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "The CFO of Brightwater in 2024 is named David.",
+   "quote": "\"David\" asked from the doorway. The CFO had been with her for the tumult and the triumph.",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "The original sketch of the BW‑1 is framed in aging oak on Ruth’s office wall.",
+   "quote": "The first was the original sketch of the BW‑1, framed in aging oak, its edges yellowed but the ink sharp.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "A 1981 black‑and‑white photograph shows Walter and Gene during the move to Route 18.",
+   "quote": "The second was a black‑and‑white photograph taken in 1981, showing a younger Walter and Gene Pruitt standing amidst the chaos of the move to Route 18, laughing with their sleeves rolled up, dirtying their hands on the factory floor.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "Live video feeds from the Monterrey plant were displayed during the celebration.",
+   "quote": "Large screens had been erected on the walls, displaying live feeds from the sister plant in Monterrey, Mexico.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "The company counts 418 owners (employees) in 2024.",
+   "quote": "We are four hundred and eighteen owners.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Brightwater operates two plants in 2024: Medina and Monterrey.",
+   "quote": "We are two plants.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Employee ownership stake is thirty percent in 2024.",
+   "quote": "The thirty percent ownership stake wasn't just a number on a spreadsheet; it was a shared identity.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Greg is a technician from the \"Aquarium\" testing lab.",
+   "quote": "\"Greg, come on up here.\" ... Greg, the technician from the 'Aquarium' testing lab...",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Leisl is the sales manager present at the anniversary event.",
+   "quote": "She found Leisl, the sales manager, showing her family the 'Wall of History' that been been set up in the hallway..",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Tommy Brzezinski is Director of Logistics in 2024 and receives a commemorative Rolex from Ruth.",
+   "quote": "Tommy Brzezinski, now the Director of Logistics and a man who carried the history of the company in his calluses, was overseeing the final loading of a shipment... \"Happy anniversary, Tommy.\" Inside was a commemorative Rolex...",
+   "ch": 12,
+   "id": "E133"
+  }
+ ],
+ "done": true
+}

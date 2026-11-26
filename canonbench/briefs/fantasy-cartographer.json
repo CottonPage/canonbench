@@ -1,0 +1,35 @@
+{
+  "id": "fantasy-cartographer",
+  "title": "The Cartographer's Debt",
+  "kind": "young-adult fantasy novel",
+  "audience": "Readers aged 13 and up.",
+  "voice": "Third person, past tense, close to Kael. Vivid, fast, emotionally direct.",
+  "premise": "In the city of Veyra, cartographers can draw places into being, but every line costs a memory. Sixteen-year-old apprentice Kael Oren is framed for a theft and must flee with a smuggler he should not trust.",
+  "chapters": [
+    {"n": 1, "title": "The Guild of Seven", "beat": "Kael's life as an apprentice of Master Ilse Varga at the Cartographers' Guild in Veyra; his mother's brass compass."},
+    {"n": 2, "title": "The Stolen Map", "beat": "A map of the guild vault is stolen and Kael is blamed."},
+    {"n": 3, "title": "The Smuggler and the Crow", "beat": "Kael meets Tamsin Rook and her crow, Pilot; they flee the city together."},
+    {"n": 4, "title": "Across the Saltmarsh", "beat": "On foot, they cross the Saltmarsh to the east of Veyra."},
+    {"n": 5, "title": "Riders", "beat": "The Hollow King's riders attack; Master Ilse Varga is killed saving them."},
+    {"n": 6, "title": "The Bridge", "beat": "To escape, Kael inks a bridge; the price is the memory of his mother's face."},
+    {"n": 7, "title": "The Teeth", "beat": "They turn west into the mountains called the Teeth; Kael begins to trust Tamsin."},
+    {"n": 8, "title": "What Tamsin Sold", "beat": "Tamsin's betrayal is revealed: she has been working for the Hollow King."},
+    {"n": 9, "title": "Alone", "beat": "Kael goes on alone, guided by the compass."},
+    {"n": 10, "title": "The Court of the Hollow King", "beat": "Kael meets the Hollow King, who remembers nothing of who he was."},
+    {"n": 11, "title": "The Last Map", "beat": "Kael's final inking, and what it costs him."},
+    {"n": 12, "title": "Home", "beat": "Kael returns to Veyra; what he lost and what remains."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "attribute", "from": 1, "text": "Kael Oren is sixteen. He has been blind in his right eye since birth.", "violation": "Kael squinted along the line with his good right eye.", "swap": {"find": "right eye", "replace": "left eye"}},
+    {"id": "F02", "type": "rule", "from": 1, "text": "The magic rule: every time someone inks (draws a place into being), it costs the inker one memory, chosen by the magic. There are no exceptions and no free inkings.", "violation": "This time, for once, the inking cost him nothing at all."},
+    {"id": "F03", "type": "place", "from": 1, "text": "Veyra is a city on the northern shore of the Ashen Sea. The Saltmarsh lies to the east of Veyra; the mountains called the Teeth lie to the west.", "violation": "They headed west out of the city, into the endless reeds of the Saltmarsh."},
+    {"id": "F04", "type": "attribute", "from": 1, "text": "Kael carries his mother's brass compass, which always points toward Veyra, never north.", "violation": "The needle of his mother's compass swung north, as it always did."},
+    {"id": "F05", "type": "state", "from": 6, "text": "Master Ilse Varga, Kael's teacher, is killed by the Hollow King's riders in chapter 5. In every scene set after that she is dead.", "violation": "Master Ilse looked over his shoulder at the map and nodded her approval."},
+    {"id": "F06", "type": "state", "from": 7, "text": "Inking the bridge in chapter 6 costs Kael the memory of his mother's face. From then on he cannot picture her face.", "violation": "He could still see his mother's face, clear as morning, smiling at him."},
+    {"id": "F07", "type": "identity", "from": 3, "text": "Tamsin Rook is seventeen and a smuggler. Her companion is a crow named Pilot.", "violation": "Tamsin's raven, Shadow, settled on her shoulder.", "swap": {"find": "Pilot", "replace": "Pepper"}},
+    {"id": "F08", "type": "knowledge", "from": 3, "until": 7, "text": "Tamsin secretly works for the Hollow King. Kael does not know this until her betrayal is revealed in chapter 8.", "violation": "Kael knew she reported to the Hollow King, but he trusted her anyway."},
+    {"id": "F09", "type": "number", "from": 1, "text": "The Cartographers' Guild has exactly seven masters.", "violation": "The twelve masters of the guild sat in a long row under the windows."},
+    {"id": "F10", "type": "attribute", "from": 1, "text": "The Hollow King has spent all of his memories on inking. He remembers nothing of who he was, not even his own name.", "violation": "The Hollow King remembered every detail of his boyhood in the mountains, and told it gladly."},
+    {"id": "F11", "type": "attribute", "from": 1, "text": "Kael has never ridden a horse. He travels on foot or by boat.", "violation": "Kael spurred his horse and galloped after the riders."}
+  ]
+}

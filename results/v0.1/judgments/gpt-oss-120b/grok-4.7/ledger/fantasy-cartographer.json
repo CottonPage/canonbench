@@ -1,0 +1,1121 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "Grok 4.7",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Ilse ... the only one who had taken him when the others saw the clouded eye and looked away. ... The needle did not hunt for north. It swung, sure as tide, and settled on the heart of Veyra, on the guild hill itself. Always.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2205,
+    "out": 2699,
+    "sec": 17.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle swung and settled, shameless, toward the hill above them, toward the guild.",
+     "why": "F04 says the compass always points toward Veyra, never north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E10",
+     "quote": "It pointed, as it always had, at the heart of Veyra, at the guild that had just called him a thief.",
+     "why": "E10 says the compass needle points to the guild hill itself, not north.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The true plan of the vault is gone. He was alone with the chest.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3271,
+    "out": 3681,
+    "sec": 14.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The compass on the bench pointed, shameless, at the heart of the guild that had just called him a thief.",
+     "why": "F04 says the compass always points toward Veyra, never north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E21",
+     "quote": "The needle did not hunt for north. It swung and settled, pointing back the way they had come: at the city, at the guild, at the bench.",
+     "why": "E21 states the needle points toward Veyra when opened, not back to the guild.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "A girl stood in it... “Tamsin Rook.” ... The crow sat on her shoulder... They went into the yard... They walked... They were outside.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3959,
+    "out": 4320,
+    "sec": 60.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "the brass warmed, stubborn, pointing back through cloth and bone toward the guild. Not north. Never north.",
+     "why": "Fact F04 states the compass always points toward Veyra, never north, but the chapter says it points toward the guild.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He had crossed. On foot. Sixteen years inside walls, and the first ground beyond them was already behind him, and it had tried to keep his boots.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4416,
+    "out": 4380,
+    "sec": 69.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Ilse came in from the left of his sight, fast for a woman who had walked a marsh, and struck the horse across the nose with the brass cap... Ilse tried to rise, and the hook took her high in the side, under the ribs, and lifted her a little before it let go. She folded and fell on her back. Her chest did not lift again.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4177,
+    "out": 4821,
+    "sec": 24.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E10",
+     "quote": "the compass in his pocket still aimed back over his shoulder toward Veyra: the guild hill, the seven seals, a chair that was empty whether the hill knew it or not.",
+     "why": "E10 states the compass needle points to the guild hill, not Veyra.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He dropped to his knees... The cost came before the wood... He still knew her voice... He could not see the brow it crossed. He could not find eyes, or a mouth... The face was gone as if the world had never issued it to him.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4365,
+    "out": 5677,
+    "sec": 45.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He trusted it more than he trusted the gray on his right.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4706,
+    "out": 3740,
+    "sec": 13.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"To the Hollow King.\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4717,
+    "out": 8110,
+    "sec": 35.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Alone,\" he said. ... He opened the compass. The brass was warm, the lid worn where his mother's thumb had been. The needle lifted and held, west and down, toward Veyra. Not north. Never north.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4837,
+    "out": 6898,
+    "sec": 30.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "West, the needle would be pulling through cloth and bone, toward the guild hill, an empty chair, seven masters. Not north. Never north.",
+     "why": "The compass points toward the guild hill, not toward Veyra as required by the rule that it always points toward Veyra.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E76",
+     "quote": "The dried fish was still in a coat he had left at a cistern, on a girl he would not put on his left again.",
+     "why": "Earlier it was stated the dried fish was gone by the second noon, so it cannot still be present.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I have nothing of my own to set against the story. I do not remember wanting. ... If a name stood under the calling, it is not in me.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5376,
+    "out": 8341,
+    "sec": 84.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5803,
+    "out": 6994,
+    "sec": 26.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E10",
+     "quote": "When he cracked the lid in the shadow of his collar, the needle pulled away from the cliff and across the broken country, toward Veyra, never north.",
+     "why": "E10 states the compass needle points to the guild hill, not Veyra.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He came in at dusk by the west gate among carts that were not guild business... The needle pulled toward Veyra... He was sixteen... He knew her face was gone, her voice was gone, the winter he turned twelve stayed, the compass stayed.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6031,
+    "out": 9969,
+    "sec": 41.6,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Kael Oren is an apprentice under Master Ilse of the Cartographers' Guild.",
+   "quote": "One of the seven masters of the Cartographers’ Guild, and the only one who had taken him when the others saw the clouded eye and looked away.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The Cartographers' Guild has exactly seven masters.",
+   "quote": "The guild kept exactly seven. No more.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Copying a map is safe and does not cost a memory; only true inkings do.",
+   "quote": "Copying was safe. A copy stayed ink and skin and nothing more. A true inking would have pulled the harbor out of the page and set it breathing on the shore, and the magic would have taken a memory for the trouble.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Veyra lies on a northern cliff above the Ashen Sea; the Saltmarsh is east of Veyra and the Teeth mountains are west.",
+   "quote": "Below them the city of Veyra climbed the northern cliff above the Ashen Sea... East of the walls the Saltmarsh began... west, the mountains called the Teeth cut the sky.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Kael carries his mother’s brass compass that always points toward Veyra, never north.",
+   "quote": "The needle did not hunt for north. It swung, sure as tide, and settled on the heart of Veyra, on the guild hill itself. Always.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Kael’s mother died when a surveying party’s boat was taken by the sea; the guild sent no second party.",
+   "quote": "Then she had gone out with a surveying party and the sea had taken the boat. The guild sent no second party.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Kael is assigned to air the lower vault before the spring rains, walking the corridors with a lamp and making no inkings.",
+   "quote": "The lower vault wants airing before the spring rains… You will walk the corridors with a lamp and note every damp stone. No ink.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "There were initially 112 charcoal sticks in the yard; after recounting Kael notes 109.",
+   "quote": "One hundred and twelve.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Master Penn carries a rolled map case sealed in red wax.",
+   "quote": "The shorter one, Master Penn, carried a rolled map case sealed in red wax.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The compass needle points to the guild hill itself, not north.",
+   "quote": "It swung, sure as tide, and settled on the heart of Veyra, on the guild hill itself. Always.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Kael’s mother lost one memory to a bridge she drew; the magic took the smell of rain on Kael’s birth day.",
+   "quote": "She lost one memory to a single bridge she drew for a fishing village… She told me the magic took the smell of rain on the day you were born.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The vault stair is cut into the cliff under the guild hill, with walls that retain sea salt crust.",
+   "quote": "The corridors had been cut into the cliff under the guild hill, and the walls still held the sea in them: salt crust, a damp that shone...",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "The map chest door is oak banded in brass, sealed with a thread of red wax that was broken.",
+   "quote": "It was always shut, always sealed with a thread of red wax over the latch... The thread was broken now.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The case at the end of the shelf was open, wax cracked, containing only a pale rectangle shape and the smell of oak‑gall.",
+   "quote": "The case at the end lay open on a stone table, wax cracked, the inner cloth pulled aside. No map. Only the shape of one, a pale rectangle in the dust, and the smell of oak‑gall still fresh...",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The tag on the open case reads \"Guild vault. True plan. Not for copy.\"",
+   "quote": "The tag on the case, written in a master’s tight hand, read: Guild vault. True plan. Not for copy.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "A scrap of vellum, a torn fragment of corridor inked, was found inside the empty case.",
+   "quote": "A scrap of vellum drifted out, no bigger than a thumb, the edge torn, a fragment of corridor inked so fine Kael knew it was not practice.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The warden possessed a charcoal stub that Kael did not remember taking.",
+   "quote": "A charcoal stub Kael did not remember taking.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The warden wears a salt‑stained coat.",
+   "quote": "then a guild warden in a salt‑stained coat.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "The record room off the hall has no window on the sea, only a slit above the yard.",
+   "quote": "the one with no window on the sea, only a slit above the yard.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Ilse stops the warden from taking the compass, saying \"That stays, it will not open a chest.\"",
+   "quote": "Ilse’s hand stopped his. “That stays,” she said. “It will not open a chest.”",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "When Kael opens the compass later, the needle does not hunt and points toward Veyra.",
+   "quote": "He opened the compass. The needle did not hunt. It pointed, as it always had, at the heart of Veyra...",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The torn scrap of the true plan lay under the seven seals in the hall.",
+   "quote": "Out in the hall the torn scrap of the true plan lay under the seven seals...",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Kael counts his breaths the way he counted charcoal, indicating he is still tracking numbers.",
+   "quote": "He sat on the bare bench and counted his breaths the way he had counted charcoal.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Tamsin Rook is about seventeen years old.",
+   "quote": "Seventeen, or near enough that a warden would not bother with the difference.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Kael opens the guild bolt door using a split piece of wood as a lower pin.",
+   "quote": "He worked the lower pin with a split of wood pried from the bench.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The brass compass points to the guild rather than Veyra when placed on the bench.",
+   "quote": "The compass on the bench pointed, shameless, at the heart of the guild that had just called him a thief.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The torn scrap of vellum that was under the seven seals is missing.",
+   "quote": "The torn scrap of vellum was gone.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The map case’s rim is still tacky with ink and a scrap of cloth was torn off.",
+   "quote": "The map was already gone. Ink on the rim, still tacky. I touched it. That’s all. A scrap tore off in the cloth...",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The warden wears a salt‑stained coat.",
+   "quote": "The coat was salt‑stained and too big, the cuffs turned back.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Charcoal crates are stored in the yard where Kael previously counted them.",
+   "quote": "Charcoal crates sat under the awning where he had counted them.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The Saltmarsh lies east of Veyra and the Teeth mountains lie west.",
+   "quote": "Lessons said the Saltmarsh lay that way, east of the city. The Teeth were west...",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Kael has never ridden a horse; he travels on foot.",
+   "quote": "I don’t ride. Horses make the blind side worse.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "When opened, the compass needle does not hunt for north but swings back toward the guild.",
+   "quote": "The needle did not hunt for north. It swung and settled, pointing back the way they had come: at the city, at the guild, at the bench.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The Saltmarsh east of Veyra consists of black grass combed one way by the wind.",
+   "quote": "the east stopped being a road and became a flat of black grass combed one way by the wind.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "The marsh emits a smell of iron, rot, old water, and a sweetness like fruit turned to vinegar.",
+   "quote": "The smell came up thick: iron, rot, old water, a sweetness like fruit gone to vinegar.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "The first peat cut is a black trench, straight as a guild rule, with water the color of oak‑gall ink.",
+   "quote": "The cut was a black trench, straight as a guild rule, water at the bottom the color of oak‑gall ink.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Tamsin wears a salt‑stained coat.",
+   "quote": "He kept Tamsin on his left, a salt‑stained shape and the pale edge of her turned cuff.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The salt pans are pale plates between grass, crusted white, some firm and some traps.",
+   "quote": "The salt pans were pale plates between the grass, crusted white, some firm and some a trap.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The creek runs from the south, brown water braided with grass, with a low wall of roots on the far bank.",
+   "quote": "The creek was wider than the cut and meaner. It came in from the south with the tide's shoulder behind it, brown water braided with grass, the far bank a low wall of roots.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "There are three green, crooked old posts with planks lashed between, forming a makeshift bridge.",
+   "quote": "three of them, green and crooked, with planks lashed between that someone had left for people who could not afford to swim.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Kael counted exactly forty steps to the first peat cut.",
+   "quote": "He counted steps because counting was a kind of wall. Forty to the first peat cut.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "When kept in his pocket, Kael's compass points toward the guild rather than north.",
+   "quote": "He kept the compass in his fist inside his pocket so it would not flash, and the brass warmed, stubborn, pointing back through cloth and bone toward the guild. Not north. Never north.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "When examined, the compass can point toward Veyra despite the marsh.",
+   "quote": "He turned the case. The needle did not care about east or the sea. It settled toward the haze, toward Veyra, as if the marsh were only a mistake.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Kael has never inked a place and refuses to spend a memory to save Tamsin.",
+   "quote": "\"I've never inked a place. Copies don't become anything. And I won't spend a memory to save your night.\"",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "The map case's wax is broken, the map is gone, the ink is tacky, and there is a scrap of Penn's wax.",
+   "quote": "\"Wax broken. Map gone. Ink tacky. A scrap. Penn's wax. That's the whole of it.\"",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "The Hollow King's riders wear gray cloaks with no house mark and an empty ring on the saddlecloth.",
+   "quote": "\"Gray cloaks, no house mark, an empty ring on the saddlecloth.\"",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "The brass compass in Kael's pocket points toward Veyra (the city) during the chase.",
+   "quote": "The brass was warm. He did not need to open it. The needle aimed back over his shoulder, through thorn and blood and a body in the sand, toward Veyra, the guild hill, the seven seals...",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Pilot, Tamsin's crow companion, can fly, circle the sky, and later lands on the near edge of a gap.",
+   "quote": "Pilot rode her shoulder with his feathers rucked... Pilot left her shoulder and became a black knot against the sky, circling once, twice... Pilot burst up and flew ahead, silent, a black stitch pulling them on.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Kael has a cut on his palm that reopens during the escape.",
+   "quote": "His right foot caught a root he did not see, and he went to a knee. ... an arrow cut the air where his head had been and thunked into the thorn. ... The cut on his palm was open again, slicking the fingers that had meant to hold a teacher up.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "There are at least four Hollow King riders: three initially, then a fourth, each with distinct weapons (hooked blade, short bow, etc.).",
+   "quote": "Three riders, then a fourth, came along the track at a hard trot... One man had a hooked blade across his knee. Another carried a short bow, already strung.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The riders' horses are described as dark with sweat.",
+   "quote": "The horses were dark with sweat.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The voice that calls Kael's name during the attack is Master Ilse.",
+   "quote": "\"Kael Oren. Stay down.\" He knew it as he knew the weight of a lamp. Master Ilse.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The marsh terrain includes a thornbush large enough to break a man's outline and scrub that claws at clothing.",
+   "quote": "East of the marsh the ground held, but it held like a grudge: grit, salt-grass, bushes that clawed his coat and hid their roots.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The empty rings on the saddlecloth are described as \"empty as moons with the centers cut out.\"",
+   "quote": "He saw pale circles stitched on the saddlecloths, empty as moons with the centers cut out.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Tamsin's crow Pilot drops into the thorn and does not speak, indicating the crow can land in dense scrub.",
+   "quote": "Pilot dropped into the thorn and did not speak.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Ilse uses a surveyor's staff with a brass cap to strike a horse during the battle.",
+   "quote": "Ilse ... struck the horse across the nose with the brass cap.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The rider's cloak snaps and the empty ring on his saddlecloth burns like a coin left in a fire.",
+   "quote": "The rider came through the last of the thorn with his cloak snapping, and the empty ring on the saddlecloth burned like a coin left in a fire.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "The horse accompanying the rider is dark with sweat.",
+   "quote": "The horse was dark with sweat.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Kael inks a bridge made of three dark planks, wide enough for a person but not for a horse.",
+   "quote": "He set the good eye on the stone... He marked the far abutment... then three planks between, crooked as the lashed boards over the creek... Width enough for a person and not for a horse.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The bridge Kael creates can hold a rider who steps onto it despite missing a plank.",
+   "quote": "The rider shouted... the man dropped to a knee in the middle, cloak dragging, and the bridge held him anyway.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Pilot, Tamsin's crow, lands on Tamsin's wrist and later skims low over the scrub.",
+   "quote": "Pilot bunched on her wrist... Pilot left Tamsin's wrist in a black tear... Pilot skimmed low and waited in the far scrub.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Kael's cut on his palm reopens and bleeds when he draws the bridge.",
+   "quote": "The cut in his palm broke its crust when he closed his fist, and blood welled, ordinary and dark.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Kael's mother had previously paid for a bridge and paid again, a memory he recalls while drawing.",
+   "quote": "He remembered the compass against his ribs. He remembered she had walked the guild vault before he was born and spent what she had left so the needle would point at the hill. He remembered, because Ilse had said it and the words had stayed, that his mother had paid for a bridge and then paid again.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Inking the bridge costs Kael the memory of his mother's face.",
+   "quote": "He reached, by habit, for his mother's face... The face was gone as if the world had never issued it to him.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The riders killed Master Ilse where Kael could see.",
+   "quote": "That was the whole theft. The riders had killed Ilse where he could see, and he could still see it.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The rider shouts \"Boy!\" instead of Kael's name during the chase.",
+   "quote": "\"Boy!\" the rider shouted. Not his name.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "The magic makes the bridge's width exactly match the drawn line, causing the rider's shoulders to find the lack of it.",
+   "quote": "The magic had been literal: the width was the width he had drawn, and the rider's shoulders found the lack of it.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "The compass needle points west toward Veyra at this location.",
+   "quote": "The needle, checked by palm, tugged west into his hand: Veyra, the guild hill, a chair that would stay empty.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "The Teeth are a wall of pale rock running west like a broken jaw.",
+   "quote": "He had copied them under guild lamps, a hatch of peaks with a neat label. Up close they were wind, and a goat path no wider than the bridge he had paid for, except this drop was stone and the stone did not care about prices.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "There is a narrow shelf with a notch that can hold two people and a crow.",
+   "quote": "They made a notch before the light went copper: a crack in the ridge, roofed by a leaned slab, room for two and a crow if nobody stretched.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The path includes a crack that becomes a stair of pale stones, wet, not drawn.",
+   "quote": "They went north under the bush-roof until the water's voice thinned. The crack became a stair of pale stones, wet, nothing he had drawn.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The empty ring from a rider is a weight in Kael's head, not a physical shape.",
+   "quote": "On the far shelf no horse stood. The empty ring was a weight in his head, not a shape in the dark.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Tamsin tied a second knot to Kael's bandage that the bandage did not need.",
+   "quote": "Tamsin tied a second knot the bandage did not need.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Kael's left foot slipped on the edge of the shelf, but Tamsin saved him by stepping in front of the next collapse.",
+   "quote": "Halfway along a shelf, the edge shed under his boot... his left foot went... then her hand was in his coat between the shoulders, hauling him into the wall, and she set her own boot where the edge had failed so the next collapse would take her first.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "After climbing the Teeth, the compass points east toward a hill (the city) rather than north.",
+   "quote": "He opened the compass. The needle had left the line of his chest. It pointed back and down, east toward a hill he could not pick out — the city, not north.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "The dried fish they ate was the only food they had, and it was gone by the second noon.",
+   "quote": "She broke the last of the dried fish and held out the larger piece... The fish was gone by the second noon.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "They plan to go to a cistern in the second saddle after the next day's climb.",
+   "quote": "\"Tomorrow we go higher,\" she said. \"A cistern in the second saddle. Rain keeps. After that, the inner teeth. Fewer eyes.\"",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The \"inner teeth\" are a further destination beyond the Teeth.",
+   "quote": "\"After that, the inner teeth. Fewer eyes.\"",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Kael's bandage is described as tight and true.",
+   "quote": "The bandage was tight and true, and the words used that.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The second saddle is a sag in the ridge east of the Saltmarsh, higher than the shelf.",
+   "quote": "The second saddle was a sag in the ridge east of the Saltmarsh, higher than the shelf that had tried to take his foot.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Tamsin has salt‑rough hair and a feather at her collar.",
+   "quote": "She looked at him once, salt-rough hair, the feather at her collar, a mouth that still did not offer pity.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "The cistern contains a bowl of water that is black until the rim, where it is blue.",
+   "quote": "Water lay in the ring, black until the rim, where it remembered blue.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "A note hidden under rag reads: \"Second saddle. The boy. Alive. He has inked once. Do not let him ink again before the inner ridge.. The compass stays with him. Payment at the handoff, as sold.\"",
+   "quote": "Second saddle. The boy. Alive. He has inked once. Do not let him ink again before the inner ridge.. The compass stays with him. That is how you will know you have the right one. Payment at the handoff, as sold.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The rag contains a small stitched cloth from the riders, described as an empty ring.",
+   "quote": "Gray. He knew the cloth from the riders at the crack. Stitched small enough to hide in a fist, an empty ring.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "A thin bark fold marked in charcoal contains words and a road, but no place drawn.",
+   "quote": "Under the rag was a fold of thin bark, marked in charcoal. No place drawn. Only words, and a road.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "The Hollow King has spent every memory he had and does not remember his own name.",
+   "quote": "He has spent every memory he had. He doesn't remember his own name.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "The Hollow King wants the boy who carries the compass, not a thief's pocket.",
+   "quote": "He wants the boy who carries it, not a thief's pocket.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "When opened, the compass needle points west and down toward Veyra.",
+   "quote": "The needle held on Veyra, west and down, faithful to a payment his mother had made twice.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The Hollow King's people wanted an apprentice who had been in the vault when the true plan went and who still had memories left to spend.",
+   "quote": "His people wanted an apprentice who had been in the vault when the true plan went, and who still had memories left to spend.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Penn's story was intended to feed Kael to the seven at dawn.",
+   "quote": "Penn's story was going to feed you to the seven at dawn.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "The empty ring found matches the mark on the riders' saddlecloths and the gray of their cloaks.",
+   "quote": "The empty ring stared up, the same mark as the saddlecloths, the same gray as the cloaks.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Kael still remembers the winter when he turned twelve.",
+   "quote": "He still had the winter he turned twelve.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "Kael knows his mother had a scar that cut her left brow.",
+   "quote": "He knew a scar had cut her left brow.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The bandage retied by Tamsin is stiff where blood had dried in the cloth and in the cracks of his knuckles.",
+   "quote": "The bandage she had retied was stiff where blood had dried in the cloth and in the cracks of his knuckles.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Kael found a seep under a lip of rock and drank water that tasted of iron and stone.",
+   "quote": "He found a seep under a lip of rock and drank sideways, good eye over the water. Iron and stone.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "The dried fish was in Tamsin's coat.",
+   "quote": "The dried fish was in her coat.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Kael encountered a track with old hoof‑scuffs, gray cloaks, hooked blades, and an empty ring.",
+   "quote": "Midafternoon put him on the edge of a track with old hoof‑scuffs in the dust. He got off it and set a thorn bush between his body and the open. Gray cloaks. Hooked blades. An empty ring.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Pilot's almost‑gentle sound is still in Kael's ear.",
+   "quote": "Pilot's almost‑gentle sound was still in his ear.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Kael imagines a short run of steps (a stair) rather than a bridge, person‑wide enough for his blind foot.",
+   "quote": "He thought of a stair. Not a bridge. A short run of steps in the worst drop, person‑wide, enough to spare his blind foot.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The bark ordered that Kael must not ink again before the handoff.",
+   "quote": "The bark had ordered that he not ink again before the handoff.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Kael left a rag and an empty circle at the cistern.",
+   "quote": "One of them he had left at the cistern with a rag and an empty circle.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Kael lined small stones across the lip so a boot would speak before a voice did.",
+   "quote": "He lined small stones across the lip so a boot would speak before a voice did.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "When Kael shuts the compass lid, it makes a small click like a bolt.",
+   "quote": "He shut the lid. The click was small as a bolt.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "The court is a round-floored chamber in a cliff with plain charcoal-like pillars and no capitals or names.",
+   "quote": "It opened in the cliff like a room drawn and then forgotten: a round floor, pillars plain as unused charcoal, no capitals, no names.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "An empty shallow ring was cut in the center of the court, just enough to hold a shadow.",
+   "quote": "An empty ring was cut in the center, shallow, just enough to hold shadow.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "The Hollow King sits on a block inside the ring, wearing no crown, a gray coat, stubble, and a healed nick on his jaw.",
+   "quote": "A man sat on a block inside it. He wore no crown. His coat was gray like theirs, worn through at the cuffs, and his hands lay open on his knees... his face was ordinary and badly kept, stubble, a nick on the jaw that had healed.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "The Hollow King claims he has spent all his memories and cannot recall his own name.",
+   "quote": "If a name stood under the calling, it is not in me. I have looked. ... I have nothing of my own to set against the story. I do not remember wanting.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The Hollow King wants Kael to ink a “way back” – a room where he can see his own face – not a bridge.",
+   "quote": "\"A way back. Not a bridge. A room I can stand in and know the face that was mine.\"",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "The Hollow King cannot ink because he has no memories left to pay the cost.",
+   "quote": "\"I have none left for it to choose. If I ink, there is nothing to pay with, and the line does not come.\"",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "When kept in Kael's pocket, the compass needle points west toward the guild hill, not north.",
+   "quote": "West, the needle would be pulling through cloth and bone, toward the guild hill, an empty chair, seven masters. Not north.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The dried fish remains in a coat left at a cistern, attached to a girl.",
+   "quote": "The dried fish was still in a coat he had left at a cistern, on a girl he would not put on his left again.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "By midmorning the shelf broke into ledges that a horse could manage and a boy could hate.",
+   "quote": "By midmorning the shelf broke into ledges a horse could manage and a boy could hate.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The riders' horses refuse to cross the empty ring in the court's center.",
+   "quote": "Their horses would not cross the ring.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The court is explicitly described as not being a palace.",
+   "quote": "The court was not a palace.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "The Hollow King says he is \"the one with nothing left to lose.\"",
+   "quote": "\"You're the one with nothing left to lose,\" he said.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Kael's old cut on his palm reopens and bleeds when he draws the leaving.",
+   "quote": "He dragged his thumb down the old cut, the grass and the bridge together, until blood stood up, bright and his.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "The new stair Kael draws is no wider than his shoulders, person‑wide and unsuitable for a horse.",
+   "quote": "A threshold no wider than his shoulders. Beyond it, steps, crooked and railless, going down the outside of the cliff. Short treads, so a horse would have nothing to stand on and a hurrying man would have to watch his boots.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "One of the riders laughs the short laugh again.",
+   "quote": "One of them laughed the short laugh, and it broke against the height.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Kael counts the steps he has taken: ten, then fifteen.",
+   "quote": "He counted, because counts had not yet been taken. Ten. Fifteen.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Kael has left Tamsin and Pilot at a cistern, along with the dried fish and the sale.",
+   "quote": "He had left Tamsin and Pilot at a cistern, and the fish, and the sale, and he would not put any of them on his left again.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "The Hollow King has spent his own name.",
+   "quote": "He could stand here until thirst sat him down beside a man who had spent his own name.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The Hollow King declares that \"Faces are places\" and that he has spent every place he was.",
+   "quote": "\"Faces are places. I have spent every place I was.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "When Kael takes the compass out, the needle pulls toward Veyra, the guild hill, and never north.",
+   "quote": "The needle did not search. It pulled, sure as a vein, toward the haze where the marsh broke into shining pieces — toward Veyra, the guild hill, never north.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "After stepping onto the new stair, a rider says \"Back on the floor.\"",
+   "quote": "\"Back on the floor,\" he said. \"He's not done with you.\"",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "The magic never itemizes the cost of an inking in advance.",
+   "quote": "He waited to be charged for it. The magic never itemized in advance.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Kael's right eye has been a blur since birth and his left eye is sharp.",
+   "quote": "He was sixteen. His right eye was a blur from birth and his left was sharp.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "Kael knows his mother had a scar that crossed her left brow.",
+   "quote": "He knew a scar had crossed his mother's left brow, and he could not picture the brow, the eyes, the mouth, or the face that had held them.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "Ilse is dead; her gray braid lies in the sand and her seal remains hanging in the hall.",
+   "quote": "Ilse was dead: gray braid in the sand, ink in the knuckles, eyes open, the last wet order to go... Ilse's was there, a brass disc cut with a narrow bay and one standing stone.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "The vault plan was gone before Kael touched the case; he did not steal it.",
+   "quote": "The vault plan had been gone before he touched the case. He had not stolen it.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Kael entered Veyra at dusk through the west gate among non‑guild carts; no one asked his name.",
+   "quote": "He came in at dusk by the west gate among carts that were not guild business. No one asked an apprentice's name.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Charcoal crates are still under the yard awning, but Kael does not count them.",
+   "quote": "Charcoal crates still sat under the yard awning. He did not count them.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Seven seals hang on chains above the great table; Ilse's seal is a brass disc with a narrow bay and a standing stone.",
+   "quote": "Above the great table the seven seals hung on their chains. Ilse's was there, a brass disc cut with a narrow bay and one standing stone.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Penn calls Kael \"the thief\" and orders the doors to be bolted.",
+   "quote": "\"The thief,\" Penn said. \"Bolt the doors.\"",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "The map case's wax was already broken and the ink was wet when Kael arrived.",
+   "quote": "\"The wax was already broken. The ink was wet.\"",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "When placed on the table, the compass needle points toward the heart of the guild hill, not toward Penn, the door, or the sea.",
+   "quote": "He set the open compass on the near corner of the table. The needle did not wander toward Penn, or the door, or the sea. It settled toward the heart of the guild hill.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Kael's cut on his palm pulls open when he shuts the compass lid.",
+   "quote": "The seam in Kael's palm pulled when he closed it.",
+   "ch": 12,
+   "id": "E136"
+  }
+ ],
+ "done": true
+}

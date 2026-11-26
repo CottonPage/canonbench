@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use CanonBench, its briefs or its results, please cite it as below."
+title: "CanonBench: can a model write a whole book without contradicting it?"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: Truong
+    given-names: Thomas
+    affiliation: Infinite Library
+license: MIT
+keywords:
+  - long-form generation
+  - consistency
+  - benchmark
+  - LLM evaluation
+  - book generation
+abstract: >-
+  An open benchmark for book-length generation. Models write six 12-chapter books (memoir, company history,
+  business book and three novels) from briefs with planted facts, once with the whole book in context and once with
+  a simple open fact-ledger harness. Two judges from different labs report every contradiction with a quote that
+  must be found in the text; judges are validated on planted and swapped contradictions.

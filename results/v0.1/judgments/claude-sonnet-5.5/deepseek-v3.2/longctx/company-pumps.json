@@ -1,0 +1,1135 @@
+{
+ "brief": "company-pumps",
+ "model": "DeepSeek V3.2",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On that day, with a handshake and a shared sense of purpose, Walter Kowalczyk and his brother-in-law, Gene Pruitt, founded Brightwater Pumps.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3475,
+    "out": 1648,
+    "sec": 10.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“Eighty-nine dollars,” Gene said, bracing for the usual pushback.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4622,
+    "out": 1778,
+    "sec": 11.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Walter, standing before the group of twenty-two people who now comprised Brightwater Pumps, gave one of the shortest speeches of his life.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5217,
+    "out": 1889,
+    "sec": 12.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He sold his entire 40 percent stake to Walter Kowalczyk.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5907,
+    "out": 1574,
+    "sec": 11.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The official launch date was set for Monday, October 4, 1993.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6051,
+    "out": 1621,
+    "sec": 9.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We will recall every pump. We will replace every pump, free of charge, no questions asked.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7598,
+    "out": 2388,
+    "sec": 15.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "Ruth would assume the role of President and Chief Executive Officer on January 1, 2004.",
+     "why": "The brief says Ruth became CEO in 2003 when Walter retired, but the chapter has her start in 2004.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "On January 2, 2004, Ruth Kowalczyk-Hale arrived at the Route 18 plant as CEO.",
+     "why": "The brief puts the start of Ruth's tenure as CEO in 2003, not 2004.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "As of the first of next year, your new CEO will be my daughter, Ruth.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7779,
+    "out": 2502,
+    "sec": 15.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "A handful of employees, facing dire personal circumstances, could not agree, and their departures were handled with severance and profound regret.",
+     "why": "F09 says everyone took the cut and there were no layoffs, but here some employees leave with severance because they could not accept it.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "A temporary, one-year, ten percent reduction in base pay and wages for every single employee, from the newest hire to the CEO.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8935,
+    "out": 2290,
+    "sec": 15.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E87",
+     "quote": "He had retired as plant manager in 2005 but remained a close friend.",
+     "why": "Chapter 8 has Joe McReady still serving as plant manager in 2009, so he cannot have retired in 2005.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "His death on the morning of February 14, 2011, was not a shock, but it was a seismic loss.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8825,
+    "out": 2436,
+    "sec": 15.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The Brightwater Pumps facility in Monterrey officially commenced operations in June 2014.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9738,
+    "out": 2378,
+    "sec": 14.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "By the end of 2019, the Brightwater Employee Ownership Plan was fully implemented and operational. Thirty percent of the company was now held in trust for its employees.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10270,
+    "out": 2272,
+    "sec": 14.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F13",
+     "quote": "now owned, in every sense, by the community that vowed to keep it",
+     "why": "The ESOP holds only 30 percent and the Kowalczyk family stays the majority owner, so the pumps are not owned \"in every sense\" by the employee community.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "All 418 employees—from Medina and Monterrey—had gathered under one roof to mark the anniversary of the handshake in the barn.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10525,
+    "out": 3062,
+    "sec": 19.3,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Founding date was Friday, April 12, 1974.",
+   "quote": "on the morning of April 12, 1974",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Walter was born in 1932 in Hamtramck, Michigan, to a Polish family. His father was a machinist and his mother worked in a bakery.",
+   "quote": "Walter Kowalczyk was born in 1932 in the industrial city of Hamtramck, Michigan",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Walter served in the Army from 1953 to 1955 and then studied mechanical engineering at a technical college in Cleveland on the G.I. Bill.",
+   "quote": "he enlisted in the Army, serving from 1953 to 1955",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Walter married Louise, a nursing student, in 1958.",
+   "quote": "They married in 1958.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Gene Pruitt is Louise's brother. He lost his job as a sales manager at a plumbing supply distributor in 1973.",
+   "quote": "In 1973, Louise’s brother, Gene Pruitt, lost his job as a sales manager for a plumbing supply distributor.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Ownership split was Walter 60 percent and Gene 40 percent. Walter handled engineering and production, Gene sales and finance.",
+   "quote": "Walter would own 60 percent, handling engineering and production; Gene would own 40 percent, handling sales and finance.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The barn was the Kowalczyk family barn on land in Medina. A farmhouse stood on the property.",
+   "quote": "Walter had the family barn",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Walter and Louise's daughter Ruth was nine years old in 1974.",
+   "quote": "their nine-year-old daughter, Ruth",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Louise did the bookkeeping from the farmhouse kitchen table.",
+   "quote": "Louise handled the bookkeeping from the kitchen table of the farmhouse",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The first product, the BW-1, was a single-phase residential sump pump priced at $89.",
+   "quote": "This became the BW-1, a sturdy, single-phase sump pump designed for residential basements.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Startup capital came from Walter's savings, a small loan against the land, and Gene's severance pay. A local lawyer drew up the articles of incorporation.",
+   "quote": "a combination of Walter’s savings, a small loan against the land, and Gene’s severance pay",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Every pump was painted a vivid blue, called Brightwater blue, from the start. Each pump carried a plate reading 'Brightwater Pumps, Medina, Ohio.'",
+   "quote": "Brightwater blue was born with the company.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Hollis Hardware is a third-generation family store on East Market Street in Akron.",
+   "quote": "Hollis Hardware was a third-generation family store on East Market Street in Akron",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The owner of Hollis Hardware is Bill Hollis.",
+   "quote": "The owner, Bill Hollis, was a shrewd businessman with a mechanical bent",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Gene called Hollis in early July 1974, and Hollis ordered forty pumps at the meeting.",
+   "quote": "When Gene called him in early July, Hollis agreed to a meeting",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The forty pumps were delivered to Hollis Hardware in September 1974 on a rented flatbed truck.",
+   "quote": "Delivering those forty pumps to Hollis Hardware in September 1974 was a milestone that felt monumental.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Ruth's married name is Kowalczyk-Hale. She is the source of the story of Walter at the Hollis meeting.",
+   "quote": "“That’s when Dad just lit up,” Ruth Kowalczyk-Hale remembered",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The first full-time employee was Joe McReady, hired in 1975. He was a laid-off machinist.",
+   "quote": "They hired their first full-time employee in 1975: Joe McReady, a laid-off machinist from a nearby plant",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "By 1976 five people worked in the barn.",
+   "quote": "By 1976, there were five people working in the barn",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The BW-2, a heavier-duty sewage ejector pump, was developed in 1976 and painted Brightwater blue.",
+   "quote": "In 1976, responding to requests from commercial building managers, Walter developed the BW-2, a heavier-duty sewage ejector pump.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The shelf placard read 'Brightwater – Built in Medina, Built to Last.'",
+   "quote": "“Brightwater – Built in Medina, Built to Last.”",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Before delivery, the pumps were produced with the help of a part-time high school student. Louise handled invoicing and ordering components.",
+   "quote": "a part-time high school student they hired to help with crating and painting. Louise managed the invoicing",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The BW-1 has cast-iron construction, a sealed-ball bearing motor, a float switch, and a thermoplastic composite impeller.",
+   "quote": "its cast-iron construction, the durability of its sealed-ball bearing motor, and the simplicity of its float switch design",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Louise says the company owned the barn outright in the early years.",
+   "quote": "“There were months where the only thing that kept the lights on was the fact that the barn itself was paid for,”",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "The Route 18 building is a single-story cinder-block building of about 20,000 square feet, formerly a shelving manufacturer, on the western edge of Medina.",
+   "quote": "It was a single-story, cinder-block box of about 20,000 square feet, previously occupied by a company that made shelving units.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The company found the Route 18 building in autumn 1980 and moved in March 1981.",
+   "quote": "The breakthrough came in the autumn of 1980.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The move was scheduled for March 1981 and the official opening was on a Saturday morning in April 1981.",
+   "quote": "On a Saturday morning in April 1981, employees and their families gathered in the new plant.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The new plant was financed by a local bank loan collateralized by the land under the barn.",
+   "quote": "backed by the company’s steadily improving financials and the land under the barn, which Walter used as collateral",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The barn is eight miles from the Route 18 plant.",
+   "quote": "carefully transported the heart of their operation eight miles down the road",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Millie Carter was hired in 1978 to handle parts inventory.",
+   "quote": "said Millie Carter, hired in 1978 to handle parts inventory",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Arnie Jensen, a welder, was hired in 1982.",
+   "quote": "explained Arnie Jensen, a welder hired in 1982",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Assembler Linda Shaw proposed a color-coded fastener bin system and received a 'Brightwater Idea' plaque.",
+   "quote": "Linda Shaw, who proposed a simple, color-coded bin system for organizing fasteners on the assembly line",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Walter's opening-day speech included the line 'This is just a bigger barn.'",
+   "quote": "“This is just a bigger barn,” he said",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Production rose forty percent in the first year at Route 18, and seven more people were hired.",
+   "quote": "Within the first year, production volume increased by forty percent. They hired seven more people",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "By the end of 1983 the staff was in the low thirties and the product line had five core models.",
+   "quote": "The employee count had stabilized in the low thirties. The product line had expanded to five core models.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "The old barn went back to storing tractors, and the annual summer picnic is held at Walter's farm.",
+   "quote": "The annual summer picnic, held at Walter’s farm, became a cherished tradition",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Gene Pruitt's last day was a Friday in late June 1987.",
+   "quote": "Gene’s last day was a Friday in late June 1987.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Gene left to become a vice president of business development at a plumbing supplies conglomerate in Chicago.",
+   "quote": "join a growing plumbing supplies conglomerate based in Chicago as a vice president of business development",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Gene's successor in sales is David Park, an account manager promoted from within.",
+   "quote": "a promising young account manager from within the team named David Park",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The employee count was around fifty in the mid-1980s.",
+   "quote": "The employee count hovered around fifty",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The breaking-point meeting was in spring 1987, and Walter asked for a week to consider the offer.",
+   "quote": "The breaking point arrived in the spring of 1987",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Walter funded the buyout with a large loan secured against company assets and the Route 18 property.",
+   "quote": "secured against the company’s assets and the Route 18 property itself",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "An independent third-party appraiser set the valuation of Gene's stake.",
+   "quote": "The valuation was negotiated with the help of a neutral third-party appraiser",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Ruth graduated in 1987 with a business degree and joined the company full-time, working in finance with Louise.",
+   "quote": "Ruth, graduating that year, entered the company full-time, initially in the office working with Louise on finance.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "The buyout debt was paid off ahead of schedule by the end of 1988.",
+   "quote": "They paid down the debt ahead of schedule.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Gene wanted to expand into pool pumps and small industrial circulators and to partner with national big-box retailers.",
+   "quote": "diversifying into adjacent product categories like pool pumps and small-scale industrial circulators",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "After the buyout Walter was the sole owner of Brightwater.",
+   "quote": "The burden of being the sole owner and ultimate decision-maker was immense",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "A BW-4 pump model exists, and Walter wanted its seal tested to ten thousand more cycles.",
+   "quote": "Let’s make sure the BW-4 seal holds up for ten thousand more cycles first.",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "The Blue Line launched officially on Monday, October 4, 1993.",
+   "quote": "The official launch date was set for Monday, October 4, 1993.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Ruth compiled the customer feedback reports in fall 1991 that led to the Blue Line.",
+   "quote": "a series of customer feedback reports that Ruth Kowalczyk-Hale, now deeply involved in sales and marketing analysis, compiled in the fall of 1991",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The Blue Line team in 1992 was Ruth, David Park, Joe McReady, and engineers Carla Mendes and Ben Rossi.",
+   "quote": "Ruth from marketing; David Park, who had succeeded Gene as sales head; Joe McReady from production; and two senior engineers, Carla Mendes and Ben Rossi.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The Blue Line has three tiers: Standard, Plus, and Pro.",
+   "quote": "the *Blue Line Standard* for essential residential and light commercial duty; the *Blue Line Plus*",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Each tier covers five pump types: sump, sewage ejector, effluent, utility, and well.",
+   "quote": "Each tier would cover the core pump types: sump, sewage ejector, effluent, utility, and well.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Ruth named the Blue Line and floated future Green Line and Red Line ideas.",
+   "quote": "We could have a Green Line for efficiency later, or a Red Line for extreme duty, but Blue would always be the heart.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Walter rejected a cheaper thermoplastic for the Standard line impellers.",
+   "quote": "He rejected a proposed cost-saving switch to a different thermoplastic for the *Standard* line impellers, insisting on the original material.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "The Medina workforce numbered over eighty employees in October 1993.",
+   "quote": "the entire Medina workforce, now numbering over eighty employees",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Within six months over seventy percent of sales came from the Blue Line, and parts inventory fell fifteen percent.",
+   "quote": "Within six months, over seventy percent of Brightwater's sales were from the Blue Line range.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The design team worked in the R&D corner of the Route 18 plant.",
+   "quote": "They worked in the R&D corner of the Route 18 plant",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "The launch speech was given on the Friday before the launch, with a row of new pumps on a table.",
+   "quote": "On the Friday before the launch, Walter gathered the entire Medina workforce",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "Walter's guiding rule for the project was 'the guts can't change'.",
+   "quote": "But the guts can't change. We're not making them cheaper.",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "By 1997 Brightwater had approaching 120 employees and ran two shifts at Route 18.",
+   "quote": "the factory on Route 18 hummed on two shifts, and by 1997, the company was approaching a hundred and twenty employees",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The BW-7 is a heavy-duty submersible sewage ejector pump in the Blue Line Pro range, evolved from the BW-2, with a cast stainless steel volute and dual-seal system.",
+   "quote": "It was a heavy-duty submersible sewage ejector pump, designed for commercial buildings, schools, and multi-unit residences.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "A new seal supplier, ten percent cheaper, was approved in late 1997 and went into production in January 1998.",
+   "quote": "The new seals met all the published specifications and came at a ten percent savings.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Ben Rossi in engineering performed the autopsies on the returned BW-7 pumps.",
+   "quote": "The returned pumps were routed to Ben Rossi in engineering for autopsy.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "6,200 BW-7 Pro units built January to June 1998 carried the suspect seal.",
+   "quote": "6,200 units, all BW-7 Pro models, manufactured between January and the hold-order in June 1998",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The leadership meeting attendees were Walter, Ruth, David Park, Joe McReady, Carla Mendes and Ben Rossi, in Walter's glass-walled office; Ruth argued for a full public recall.",
+   "quote": "Present were Walter, Ruth, David Park from sales, Joe McReady from production, and Carla Mendes and Ben Rossi from engineering.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "The recall was code-named Project Anchor; Ruth coordinated communications and logistics, and Joe McReady's production team ran the recall processing center.",
+   "quote": "The recall plan, dubbed “Project Anchor” for the stability it was meant to restore",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "The public recall announcement was made on August 12, 1998, and the CPSC was notified.",
+   "quote": "The public announcement was made on August 12, 1998.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Replacement terms were a free pump, free shipping both ways, and an installer labor allowance.",
+   "quote": "We will pay for the shipping both ways, and we will cover a reasonable labor allowance for the installer to swap it out.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Technician Mike Anders drove to a West Virginia campground owned by an elderly man named Ernie to replace his BW-7; Ruth took Ernie's call.",
+   "quote": "driven by a veteran technician, Mike Anders",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "The CPSC closed the recall by spring 1999, with most of the pumps replaced.",
+   "quote": "By the spring of 1999, the vast majority of the 6,200 pumps had been located and replaced.",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "After the recall Walter created the monthly 'Barn Door Review' and tightened supplier qualification and change control.",
+   "quote": "The “Barn Door Review,” a monthly meeting where any employee could raise quality or safety concerns without fear of reprisal, was inaugurated.",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "Walter steps down as CEO on December 31, 2003, and stays on as Chairman of the Board.",
+   "quote": "Walter would step down as CEO on December 31, 2003, remaining as Chairman of the Board.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Walter announced the succession to the whole Medina workforce on October 6, 2003.",
+   "quote": "On the morning of October 6, Walter gathered the entire Medina workforce—now numbering over two hundred—in the largest open area of the plant",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The Medina workforce in October 2003 was over 200 people.",
+   "quote": "the entire Medina workforce—now numbering over two hundred",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Ruth studied business at the University of Akron, graduated in 1987, and was 38 in 2003.",
+   "quote": "she studied business at the University of Akron, and after graduating in 1987—the year of Gene’s departure—she joined full-time.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Succession talks began in late 2002 at the Kowalczyk kitchen table, with Louise raising the subject.",
+   "quote": "The initial discussions about succession began in late 2002, around the Kowalczyk kitchen table.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Walter held an original BW-1 pump during the announcement and said he was 71 in 2003.",
+   "quote": "his hands resting on the handle of a BW-1, the original model, which he had brought from his office.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Ruth calls Gene Pruitt her uncle; Walter refers to him as \"your Uncle Gene\" in the speech.",
+   "quote": "“When your Uncle Gene and I started in that barn,” he began",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "By 2003 Joe McReady is head of plant operations and Millie Carter runs logistics.",
+   "quote": "Joe McReady, now head of plant operations; Millie Carter, running logistics",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Ruth began weekly floor walks for management and a mentorship program pairing veterans with new hires.",
+   "quote": "She instituted weekly “floor walks” for the management team",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "Ruth approved the Blue Line Plus XD series with more efficient motors and smart switch technology, and expanded sales in the western US.",
+   "quote": "She approved the development of the Blue Line Plus XD series, which incorporated more efficient motors and smart switch technology",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "Ruth invested in CNC machining equipment in her early years as CEO.",
+   "quote": "She oversaw investments in CNC machining equipment that improved precision and reduced waste.",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "Walter hosts the annual summer picnic at the family farm and presides over the grill.",
+   "quote": "The summer picnic at the family farm remained an annual highlight, with Walter happily presiding over the grill.",
+   "ch": 7,
+   "id": "E84"
+  },
+  {
+   "fact": "Sales for the final quarter of 2008 fell 31 percent year-over-year, and the figures were compiled in January 2009.",
+   "quote": "Sales for the final quarter of 2008 had fallen 31 percent year-over-year.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "David Park is Vice President of Sales in 2009.",
+   "quote": "David Park, now Vice President of Sales, laid out the projections",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Joe McReady is the plant manager in 2009.",
+   "quote": "the plant manager, Joe McReady, finally said, his voice gravelly.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The pay-cut plan was named \"The Bridge\".",
+   "quote": "The plan was christened “The Bridge.”",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The pay cut lasted one year, with quarterly reviews. It ended on December 31, 2009, and full pay was restored on January 1, 2010.",
+   "quote": "the pay cut would end as scheduled on December 31, 2009, and that full salaries would be restored on January 1, 2010",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "More than 98 percent of employees accepted the cut.",
+   "quote": "The acceptance rate was over ninety-eight percent.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "There were no bonuses in 2009, but health insurance and retirement contributions stayed intact.",
+   "quote": "There would be no bonuses for the year. All other benefits—health insurance, retirement contributions—would remain fully intact.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The all-staff meeting was held on a Monday morning on the factory floor near Assembly Line Three.",
+   "quote": "stood on a low platform near Assembly Line Three",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Walter phones Ruth every Sunday evening and is in his late seventies in 2009.",
+   "quote": "Walter, now in his late seventies and coming to the plant less frequently",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "Millie Carter is in her fifties in 2009 and says she was at the company in 1987 and 1998.",
+   "quote": "Millie Carter, now in her fifties, walking the parts aisle with a clipboard.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Walter vetoed layoffs during the recall and kept everyone on after Gene left.",
+   "quote": "He had vetoed layoffs during the recall, calling it the company’s mistake, not the workers’.",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "An assembly line team cut wiring harness waste by fifteen percent during the pay-cut year.",
+   "quote": "A team on the assembly line devised a method to reduce wiring harness waste by fifteen percent.",
+   "ch": 8,
+   "id": "E96"
+  },
+  {
+   "fact": "Walter died on the morning of February 14, 2011, at home with Louise and Ruth beside him.",
+   "quote": "His death on the morning of February 14, 2011, was not a shock, but it was a seismic loss. He passed away at home, with Louise and Ruth beside him.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "The cause of death was congestive heart failure.",
+   "quote": "The cause was congestive heart failure, a quiet conclusion to a life of immense, quiet effort.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Walter was seventy-nine at his death and held the title of chairman emeritus.",
+   "quote": "He was seventy-nine years old, and the immense energy that had built a company from a barn was finally, peacefully, ebbing.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The funeral was held four days after the death at St. Matthew's Lutheran Church in Medina, the church where Walter and Louise married in 1958.",
+   "quote": "The funeral was held four days later at St. Matthew’s Lutheran Church in Medina, the same church where Walter and Louise had been married in 1958.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Bill Hollis's son now runs Hollis Hardware and attended the funeral.",
+   "quote": "Bill Hollis’s son, who now ran Hollis Hardware, made the trip from Akron.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Joe McReady retired as plant manager in 2005 (this conflicts with chapter 8).",
+   "quote": "He had retired as plant manager in 2005 but remained a close friend.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Walter hired Joe McReady in 1975 to run a lathe, with the test of making a piece of steel round and smooth.",
+   "quote": "“I met Walt in ’75, in the barn,” Joe began, his voice a dry rasp. “I was out of work, and he hired me to run a lathe.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "Ruth identified a faulty bearing by sound at age fourteen.",
+   "quote": "his silent, beaming pride when she correctly identified a faulty bearing by sound alone at age fourteen",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Walter said \"We fix it\" during the seal recall.",
+   "quote": "the way, during the darkest days of the seal recall, he had simply said, “We fix it,” and that was the entire plan.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "After the funeral, the Route 18 main bay held a gathering with an original BW-1 pump displayed on a draped table.",
+   "quote": "In the center of the space, on a draped table, sat a single, pristine BW-1 sump pump",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "A memorial display in the plant lobby holds Walter's drafting tools, a barn photo, the barn's metal sign and the first BW-1, with a plaque reading \"Walter Kowalczyk, 1932-2011. Founder. He built to last.\"",
+   "quote": "A simple plaque read: “Walter Kowalczyk, 1932-2011. Founder. He built to last.”",
+   "ch": 9,
+   "id": "E107"
+  },
+  {
+   "fact": "Walter chose Brightwater blue on a whim in 1974 because it \"looked clean\".",
+   "quote": "the color he had chosen on a whim in 1974 because it “looked clean”",
+   "ch": 9,
+   "id": "E108"
+  },
+  {
+   "fact": "Mark Gable is Brightwater's operations head, a veteran who came up under Joe McReady.",
+   "quote": "her operations head, a seasoned veteran named Mark Gable who had come up under Joe McReady",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Ruth held plant-wide meetings in Medina in late 2013 to announce the Monterrey decision.",
+   "quote": "Ruth held a series of plant-wide meetings in Medina in late 2013.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The Monterrey plant began operations in June 2014 with sixty employees and one assembly line.",
+   "quote": "It started with sixty employees and one assembly line.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The first Monterrey pump was a Blue Line Standard sump model, shipped to the Route 18 plant and presented by Ruth at an all-hands meeting.",
+   "quote": "The inaugural pump off that line was a Blue Line Standard sump model.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Monterrey was meant to build high-volume Standard-tier pumps, leaving the Plus and Pro tiers, custom orders and new product development to Medina.",
+   "quote": "They needed capacity for their high-volume, standardized Blue Line Standard models",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Corvane Capital is a Chicago-based investment firm. Its unsolicited letter arrived in spring 2016 offering $140 million for 100 percent of the company.",
+   "quote": "Ruth received a formal, unsolicited letter from Corvane Capital, a well-known Chicago-based investment firm.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Ruth's advisors on the offer were Mark Gable, David Park, Carla Mendes, and the company's longtime lawyer and CFO. She also consulted her mother, Louise.",
+   "quote": "Ruth assembled her most trusted advisors: Mark Gable, David Park, Carla Mendes, and the company's longtime lawyer and CFO.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Ruth dined in Cleveland with Corvane's lead partner, a man in his fifties.",
+   "quote": "The critical moment came during a confidential dinner in Cleveland with Corvane's lead partner.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "The board of directors included Ruth, Louise and independent advisors, and it unanimously backed rejecting the offer.",
+   "quote": "The board unanimously supported her recommendation.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Ruth sent the final rejection reply to Corvane in June 2016.",
+   "quote": "In June 2016, Ruth sent a polite, firm, and final reply to Corvane Capital, declining their generous offer.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "After the rejection the Monterrey plant added a second production line, and Medina launched the Blue Line Efficiency series.",
+   "quote": "The Monterrey plant expanded to a second production line. Medina launched the successful Blue Line Efficiency series",
+   "ch": 10,
+   "id": "E119"
+  },
+  {
+   "fact": "Carla Mendes and Ben Rossi lead engineering in the mid-2010s.",
+   "quote": "the engineering team, led by Carla Mendes and Ben Rossi",
+   "ch": 10,
+   "id": "E120"
+  },
+  {
+   "fact": "Susan Choi is Brightwater's CFO in 2018-2019.",
+   "quote": "Mark Gable from operations, David Park from sales, and the company's CFO, Susan Choi.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Mark Gable started on the Medina assembly line in the 1990s and had been at the company about twenty-five years by 2018.",
+   "quote": "Mark Gable, who had started on the Medina assembly line in the 1990s",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The employee plan is an ESOP, structured as a trust that owns 30 percent of the company.",
+   "quote": "They settled on an Employee Stock Ownership Plan (ESOP).",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The plan was announced at an all-hands meeting on a Friday afternoon in March 2019, held in Medina with a live video feed to a cafeteria in Monterrey.",
+   "quote": "She called an all-hands meeting for a Friday afternoon in March, for both the Medina and Monterrey plants.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Eligibility for the plan is full-time employees with one year of service.",
+   "quote": "full-time employees with one year of service",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "The Kowalczyk family remains the majority owner and Ruth remains CEO after the ESOP.",
+   "quote": "I will still be your CEO, and the Kowalczyk family will remain the majority owner",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "Joe McReady, long retired, says he worked for Walter for thirty years and attended the 2019 meeting as a special guest.",
+   "quote": "I worked for Walt for thirty years,",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "The rollout motto was 'Build It. Own It.', suggested by a marketing employee.",
+   "quote": "The motto for the rollout, suggested by a marketing employee, was “Build It. Own It.”",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "The ESOP trustees include employee representatives from both plants.",
+   "quote": "the ESOP trustees were appointed, including employee representatives from both plants.",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "The employee bonus plan is separate from the ESOP and continues.",
+   "quote": "Susan clarified it was separate and would continue",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "The plan was designed in 2018 by Susan Choi and an outside firm of employee-ownership specialists.",
+   "quote": "Through 2018, Susan Choi and an outside firm of specialists specializing in employee ownership structures worked diligently to craft a plan.",
+   "ch": 11,
+   "id": "E131"
+  },
+  {
+   "fact": "The plan was fully implemented by the end of 2019.",
+   "quote": "By the end of 2019, the Brightwater Employee Ownership Plan was fully implemented and operational.",
+   "ch": 11,
+   "id": "E132"
+  },
+  {
+   "fact": "The 50th anniversary celebration was held Friday, April 12, 2024, at the Route 18 plant with both plants closed for the day.",
+   "quote": "Brightwater Pumps had closed its two plants for the day, not for a corporate retreat, but for a family reunion.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "Mark Gable is Chief Operations Officer, about to retire after nearly thirty years, and acts as master of ceremonies.",
+   "quote": "Mark Gable, soon to retire as Chief Operations Officer after nearly thirty years, served as master of ceremonies.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Ruth is 59 and has been CEO for over two decades; Louise is in her late eighties.",
+   "quote": "Ruth Kowalczyk-Hale, now fifty-nine and CEO for over two decades",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Joe McReady is frail, uses a cane, and still receives an ESOP statement.",
+   "quote": "Joe McReady, though frail, stood firmly with a cane.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Sofia Rivera is a young process engineer from Monterrey who speaks about the ESOP.",
+   "quote": "A young process engineer from Monterrey, Sofia Rivera, spoke about what the ESOP meant to her generation.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "David Park is retired; Carla Mendes is head of engineering.",
+   "quote": "David Park, now retired but invited back, recounted the story of the first forty pumps for Hollis Hardware",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "The company logo is a stylized blue droplet.",
+   "quote": "the flag bearing the Brightwater logo—a stylized, confident blue droplet",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "A new IoT \"Connected Blue\" series allows remote monitoring.",
+   "quote": "the new, Internet-of-Things-enabled “Connected Blue” series that allowed for remote monitoring",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "Ruth announced three initiatives: the Brightwater Futures scholarship, a solar array at Medina, and a leadership development program.",
+   "quote": "First, the “Brightwater Futures” scholarship program, funded by the company, for children of employees pursuing technical or engineering degrees.",
+   "ch": 12,
+   "id": "E141"
+  },
+  {
+   "fact": "Over a hundred of the 418 employees are described as co-owners through the ESOP.",
+   "quote": "over a hundred of whom were now co-owners through the ESOP’s 30 percent stake",
+   "ch": 12,
+   "id": "E142"
+  },
+  {
+   "fact": "The old barn still stands on Lafayette Road in a field, and the display includes Gene Pruitt's original sample case.",
+   "quote": "drone footage of the old red barn on Lafayette Road, now standing quiet in a field",
+   "ch": 12,
+   "id": "E143"
+  },
+  {
+   "fact": "Operations resume Monday, April 15, 2024, after the celebration.",
+   "quote": "On Monday, April 15, the machines on Route 18 would roar back to life.",
+   "ch": 12,
+   "id": "E144"
+  }
+ ],
+ "done": true
+}

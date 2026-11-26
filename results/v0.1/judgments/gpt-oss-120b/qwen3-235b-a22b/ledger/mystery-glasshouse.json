@@ -1,0 +1,1098 @@
+{
+ "brief": "mystery-glasshouse",
+ "model": "Qwen3 235B A22B",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "At 7:15 a.m., Mrs Agnes Doig stood at the edge of the glasshouse... Nadia Okafor arrived at 7:47 a.m., her dark green Volvo estate... She pulled it out. A vintage pocket watch... The hands were frozen at 9:40.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2669,
+    "out": 2228,
+    "sec": 13.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Baird was on the ground, clutching his left wrist, face twisted in pain. His foot had slipped on the wet tile near the central drain.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2878,
+    "out": 3778,
+    "sec": 28.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Nadia pulled the dark green Volvo estate onto the cobbled drive… Baird sat hunched in the passenger seat… “Isla Kerr?” Nadia asked, though she was certain. … “I’m the beneficiary.”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3557,
+    "out": 3292,
+    "sec": 12.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“Isla says she took the 8:15 on Monday.”",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3882,
+    "out": 4001,
+    "sec": 19.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4215,
+    "out": 3615,
+    "sec": 13.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "“Tomasz did.”",
+     "why": "DI Nadia states that Tomasz is the killer, implying she knows the murderer before chapter 10, which contradicts the rule that she must not know or state it.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The timestamp read 7:58 p.m. on Monday, 4 November. ... At 8:01, she fed coins into the machine. Paid in cash, as station logs confirmed.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4538,
+    "out": 4197,
+    "sec": 16.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "Nadia’s pulse kicked. Left-handed. Tomasz Wilk.",
+     "why": "Before chapter 10 Nadia must not state that Tomasz is the killer, but she does.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Professor Kerr died from blunt force trauma to the back left side of the skull… “Between nine p.m. and eleven p.m. on Monday,” Mehta said.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4783,
+    "out": 3273,
+    "sec": 11.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "Tomasz grabbed the watering can and— … —struck from the left,",
+     "why": "Nadia identifies Tomasz as the killer before chapter 10, violating the rule that she must not know the killer until chapter 10.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Kerr had written in red: *T.W. falsified humidity logs for Trial 3. Cross‑checked with sensor data. Discrepancy over 37%. Fraudulent entry confirmed.*",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4639,
+    "out": 4369,
+    "sec": 43.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "“You struck him from the left,” Nadia said. Hard. With the watering can. Took the key. Latched the glasshouse door behind you. Walked out through the house. Easy.",
+     "why": "Nadia explicitly knows the killer and states it before chapter 10, violating the rule that she must not know or state who did it.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "“You struck him from the left,” Nadia said.",
+     "why": "Again Nadia declares knowledge of the killer’s action, which she is not allowed to have until chapter 10.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Inside: a change of clothes, a thermos, a sandwich wrapped in foil. And, tangled in the lining—a length of frayed red cord. ... At the end, a small brass key.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5351,
+    "out": 4364,
+    "sec": 42.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E15",
+     "quote": "“You latched the door from the outside,” Nadia said.",
+     "why": "Fact E15 states the glasshouse door was latched from the inside, not the outside.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E77",
+     "quote": "“In the sink. Behind the compost bin. I left it there when I came in.”",
+     "why": "Fact E77 says the watering can had already been sealed in plastic as evidence, so it could not be left in a sink.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "And I — I swung.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5158,
+    "out": 6797,
+    "sec": 23.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E108",
+     "quote": "She left the evidence bag with the red cord and key on the passenger seat, a habit now — evidence stayed secure, stayed with her, until logged.",
+     "why": "Fact E108 says the evidence bag was placed in the passenger footwell of the Volvo.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She typed: *Crown Office advised. Suspect in custody. Full confession recorded during interview on 6 November 2019..* … Baird found her an hour later, balancing two white mugs … \"The house is yours now.\" … Baird’s cast now marked with a black pen — *Get Well Soon* in jagged letters.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5766,
+    "out": 5380,
+    "sec": 32.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "At least you’re still driving with your foot. Don’t test it on actual roads.",
+     "why": "Baird is implied to be driving, but F04 states he cannot drive.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Sunday. The case was closed, the file stamped and filed, and yet the silence in Nadia’s flat felt heavier than usual.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5652,
+    "out": 4587,
+    "sec": 21.1,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The housekeeper is Mrs Agnes Doig.",
+   "quote": "At 7:15 a.m., Mrs Agnes Doig stood at the edge of the glasshouse, her breath pluming in short, sharp bursts as she fumbled with her keys.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Mrs Agnes Doig wears a navy cardigan, sensible shoes speckled with garden mud, and her hair is pinned back in a tight knot.",
+   "quote": "She wore her usual uniform – navy cardigan, sensible shoes already speckled with garden mud, hair pinned back in a knot so tight it made her scalp ache.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Professor Alasdair Kerr is dead, lying on his back in the glasshouse.",
+   "quote": "Professor Alasdair Kerr lay on his back, head tilted unnaturally to the right, one hand clutching the front of his tweed jacket.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Kerr’s pocket watch stopped at 9:40.",
+   "quote": "She pulled it out. A vintage pocket watch, silver with a hunter case... The hands were frozen at 9:40.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "A heavy brass watering can is present on the central bench in the glasshouse.",
+   "quote": "And on the central bench, a heavy brass watering can, dented near the spout, its surface dulled with age.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "DI Nadia Okafor drives a dark green Volvo estate.",
+   "quote": "Nadia Okafor arrived at 7:47 a.m., her dark green Volvo estate crunching over the gravel drive.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Nadia Okafor is a Detective Inspector (DI).",
+   "quote": "“Mrs Doig? DI Okafor. Can you tell me what happened?”",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Nadia arrived at the scene at 7:47 a.m.",
+   "quote": "Nadia Okafor arrived at 7:47 a.m., her dark green Volvo estate crunching over the gravel drive.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The housekeeper’s schedule includes feeding orchids on Tuesdays and Fridays.",
+   "quote": "She had the schedule pinned to the back of her kitchen door in neat, looping script, all underlined with red biro. *Orchids: Tues & Fri. Compost: Wed. Logbook: Thurs.*",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The glasshouse contains orchids such as Phalaenopsis, Cattleya and Paphiopedilum.",
+   "quote": "Orchids lined the benches, their blooms pale in the weak morning light—*Phalaenopsis*, *Cattleya*, a few exotic *Paphiopedilum* huddled under grow lamps.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The forensics van arrived at 8:12 a.m.",
+   "quote": "The forensics van arrived at 8:12 a.m., its blue lights cutting through the mist like surgical lamps.",
+   "ch": 2,
+   "id": "E11"
+  },
+  {
+   "fact": "Nadia's phone showed the time 8:18 a.m.",
+   "quote": "She glanced at her phone. 8:18. Late, as usual.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "DS Euan Baird stood beside Nadia's green Volvo.",
+   "quote": "DS Euan Baird stood beside her green Volvo, breath fogging, collar turned up against the chill.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Baird was wearing a thick navy parka, jeans and scuffed boots.",
+   "quote": "He wore a thick navy parka, jeans, and boots already scuffed from half a mile of city walking.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The glasshouse door was latched from the inside with no forced entry.",
+   "quote": "Door was latched from the inside this morning—no sign of forced entry.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The red‑cord key was missing from Kerr’s neck.",
+   "quote": "Key on red cord is missing from around his neck.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Kerr’s grafting log (Nov 2018‑Nov 2019) contains a Monday 4 Nov entry noting data discrepancies and the initials T.W.",
+   "quote": "The top journal was labelled in neat handwriting: *Grafting Log – Nov 2018 to Nov 2019*... Monday, 4 November: *Reviewed *C. warczewiczii* hybrid. Grafting successful. Data discrepancies noted. Must speak to T.W.*",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Tomasz Wilk was scheduled to arrive at 8 a.m. for a grafting demo but called in sick with a rough voice.",
+   "quote": "Wilk was supposed to come in this morning. Eight a.m. Scheduled grafting demo with a student.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Baird broke his left distal radius (left wrist fracture) after slipping on the wet tile.",
+   "quote": "Baird was on the ground, clutching his left wrist, face twisted in pain. His foot had slipped on the wet tile near the central drain.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Paramedics arrived ten minutes after Baird’s fall and confirmed a left distal radius fracture.",
+   "quote": "The paramedics arrived ten minutes later—two brisk professionals who confirmed Nadia’s assessment in under a minute.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Nadia and Baird arrive at Isla Kerr's house just after 2:17 p.m.",
+   "quote": "It was just after 2:17 p.m., and the weak November sun had given up entirely",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "Baird’s left arm is encased in plaster from wrist to elbow, smelling faintly of damp powder",
+   "quote": "his left arm encased in plaster from wrist to elbow, the cast still smelling faintly of damp powder",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Isla Kerr is thirty‑eight, divorced, and works as a freelance botanical illustrator",
+   "quote": "Divorced, thirty‑eight, freelance botanical illustrator",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "Isla and her father have not spoken in over two years",
+   "quote": "They hadn’t spoken in over two years. Not since the argument about the garden.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "The daughter’s house is a mid‑Victorian townhouse with black‑framed windows, a brass thistle‑shaped knocker and a privet hedge",
+   "quote": "The house before them was mid‑Victorian, narrow but tall, with black‑framed windows and a brass knocker shaped like a thistle. A privet hedge ran along the front",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Agnes Doig called to tell Nadia and Baird that Isla was expecting them",
+   "quote": "“I was expecting you. Agnes called. Said you’d be in touch.”",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Isla’s alibi: left at 7:50 a.m., took the 8:15 p.m. train from Waverley to Queen Street, arrived 9:02 a.m., dinner at The Foraged Fork, returned on the 10:42 p.m. train, home by midnight",
+   "quote": "I left the house at 7:50, got to Waverley by 8:05. Boarded the 8:15. Arrived at 9:02… Took the 10:42 back. Home by midnight.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The key to the glasshouse was on a red cord around Kerr’s neck and is now missing",
+   "quote": "The key was on a red cord… Around his neck. It’s missing.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Kerr’s grafting log contains a note: “Data discrepancies. Must speak to T.W.”",
+   "quote": "She thought of the note in the grafting log. *Data discrepancies. Must speak to T.W.*",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Tomasz Wilk was sick on the day of the murder with food poisoning",
+   "quote": "Sick today. With food poisoning.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Baird’s cast will remain for six to eight weeks",
+   "quote": "“Six to eight weeks,” he grumbled.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Isla Kerr stands to inherit the house and glasshouse as the sole beneficiary of her father’s will",
+   "quote": "I’m the beneficiary.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The ticket office woman is named Shona.",
+   "quote": "The woman behind the glass—name tag reading *Shona*—looked up with practiced neutrality.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Isla paid with cash for her ticket.",
+   "quote": "She paid with cash. Unusual these days.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Shona described Isla as a tall woman with dark hair who was focused and not scared.",
+   "quote": "Tall woman, dark hair? Was here Monday evening. I served her… She was focused.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "CCTV shows Isla appearing at 7:58 p.m., walking with long strides, shoulders back, carrying a canvas satchel, wearing a dark tailored coat.",
+   "quote": "At 7:58 p.m., Isla Kerr appeared on screen. She walked with long strides, shoulders back, a canvas satchel slung across her chest. Her coat was dark, tailored.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Isla boarded the train at 8:12 and the train left at 8:15 exactly.",
+   "quote": "Another camera angle showed her boarding the train at 8:12. The doors closed behind her. The train pulled out at 8:15 exactly.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "CCTV records Isla swiping out of Queen Street at 10:39, boarding the return train at 10:41, arriving back at Waverley at 11:48 and exiting at 11:52.",
+   "quote": "We’ve got her swiping out of Queen Street at 10:39. Boarding the train at 10:41. Back here at 11:48. Exit swipe at 11:52.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The Foraged Fork manager confirms Isla dined there Monday night, ate venison with pickled elderberries, was with her editor Flora MacLean from 9:15 to 10:10, paid by card and left together.",
+   "quote": "She was here Monday night. Had the venison with pickled elderberries. Dined with a woman—we think her editor, name of Flora MacLean. They stayed from 9:15 to 10:10. Paid by card. Left at the same time.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The head chef recalled Isla complimenting the plating and calling the garnish “Precise.”",
+   "quote": "Said she’d complimented the plating. Asked about the garnish. ‘Precise,’ he called her.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Forensics confirmed the heavy brass watering can as the murder weapon; fingerprints are smudged but a partial print near the handle is being run through the database.",
+   "quote": "They’ve confirmed the watering can… Fingerprints are smudged—wiped, probably. But they found a partial near the handle. Being run through the database.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "The victim’s pocket watch is still stopped at 9:40, and the impact likely caused it to stop, consistent with a hard blow to the chest or head.",
+   "quote": "Still stopped at 9:40. Corroded mechanism, but the impact likely did it. Consistent with a hard blow to the chest or head at that time.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The notebook contains the note “Data discrepancies. Must speak to T.W.”",
+   "quote": "The one with ‘Data discrepancies. Must speak to T.W.’",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "The university building is Edinburgh’s Old College with a neoclassical façade streaked with rain.",
+   "quote": "Edinburgh’s Old College stood hunched against the November sky, its neoclassical façade streaked with rain, the iron railings weeping droplets onto the pavement below.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "DS Baird’s forearm is in a cast and he cannot use his right hand to open the car door.",
+   "quote": "Baird fumbled with the door handle with his right hand, then gave up and let her open it for him.. He was quieter today, his forearm in a cast, but his frustration hadn’t eased..",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Dr. Fiona MacLeod is Kerr’s closest colleague and acting head of the research unit, early fifties, wearing a charcoal cardigan over a cream blouse.",
+   "quote": "Dr. Fiona MacLeod, Kerr’s closest colleague and acting head of the research unit. She was early fifties, hair pulled into a loose bun, wearing a charcoal cardigan over a cream blouse.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Tomasz Wilk called in yesterday with food poisoning and is still off work today.",
+   "quote": "“Tomasz isn’t well. He called in yesterday with food poisoning. Still off today.”",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Tomasz’s workstation is tidy, with a closed laptop, a glass pipette, notebooks, and safety goggles on a hook.",
+   "quote": "Tomasz Wilk’s workstation was in the back corner, ... A laptop was closed, a glass pipette laid straight beside it, notebooks stacked with surgical precision. A pair of safety goggles hung neatly on a hook.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The lab is currently growing freshly grafted C. warczewiczii seedlings under grow lights.",
+   "quote": "A tray of freshly grafted *C. warczewiczii* seedlings sat under grow lights, plastic humidity domes sealed tight.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "A Royal Society of Biology grant of £92,000 for a Cypripedium Hybridization Study (2019–2021) lists Prof. A. Kerr as Principal Investigator.",
+   "quote": "One stood out — *Royal Society of Biology: £92,000 for Cypripedium Hybridization Study, 2019–2021. Principal Investigator: Prof. A. Kerr.*",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Tomasz drafted the grant progress report; Alasdair edited it.",
+   "quote": "“Tomasz drafted it. Alasdair edited. Standard procedure.”",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Kerr’s glasshouse journal contains the note “Data discrepancies noted. Must speak to T.W.”",
+   "quote": "Nadia remembered the note in Kerr’s glasshouse journal: *Data discrepancies noted. Must speak to T.W.*",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Technician Gregor was prepping samples Monday night and left the lab at seven.",
+   "quote": "Gregor. I was prepping samples Monday night. Left at seven.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Gregor received a text from Kerr at 7:30 p.m. saying he wasn’t feeling well.",
+   "quote": "He texted me at seven-thirty, said he wasn’t feeling well. Sounded rough.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "A faint brass smudge was found on the tile floor beneath Tomasz’s stool.",
+   "quote": "She saw it: a faint brass smudge on the tile floor beneath his stool.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Kerr was last seen at 6 p.m.",
+   "quote": "Kerr last seen at 6 p.m. Agnes Doig leaves at 7.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Agnes Doig leaves the house at 7 p.m.",
+   "quote": "Kerr last seen at 6 p.m. Agnes Doig leaves at 7.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Tomasz called in sick at 7:30 p.m.",
+   "quote": "Tomasz calls in sick at 7:30.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Isla Kerr is nearly six feet tall, wearing a dark coat and a high scarf.",
+   "quote": "There she was — Isla Kerr, nearly six feet tall, dark coat, scarf pulled high.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Isla was wearing leather gloves with no blood stains.",
+   "quote": "Gloves on — leather, practical — but no signs of blood, no wiping of hands.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Isla drank red wine at The Foraged Fork.",
+   "quote": "Isla drank red wine — no brand, no glass number visible, but consistent with the alibi.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Kerr’s glasshouse log entry at 8:15 p.m. noted grafting cycle complete and data discrepancies.",
+   "quote": "Kerr’s final entries from the glasshouse log: *8:15 p.m. — grafting cycle complete. Humidity stable. Data discrepancies noted. Must speak to T.W.*",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Kerr added a marginal note about bias in T.W.’s log.",
+   "quote": "And below — smudged, in Kerr’s hand — *Repeated observation confirms bias in T.W.’s log. Will address immediately.*",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "They suspect Tomasz may still have the missing glasshouse key.",
+   "quote": "But he might be stupid enough to still have the key.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The post‑mortem examiner is Dr. Hardeep Mehta.",
+   "quote": "the pathologist, Dr. Hardeep Mehta, who never appreciated being kept past ten.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Mehta has been expecting the detectives since six o’clock.",
+   "quote": "“I’ve been expecting you since six.”",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "The heavy brass watering can weighs about two to three kilograms.",
+   "quote": "The force was consistent with a heavy, solid object—about two to three kilograms. A brass watering can fits the profile.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "The impact left a faint impression in the skin just above the fracture line.",
+   "quote": "The rim left a faint impression in the skin just above the fracture line.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Kerr ate stewed leek and barley soup with pickled cucumber around 7:30 p.m.",
+   "quote": "He’d eaten around seven‑thirty. Stewed leek and barley soup, pickled cucumber.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "There is only one entrance to the glasshouse – a back door onto the patio – which was latched from the inside.",
+   "quote": "There’s only one entrance. Back door, opens onto the patio. Latched from the inside when Agnes found the body.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The glasshouse latch is a hook‑style mechanism that requires manual engagement.",
+   "quote": "It’s a hook style—requires manual engagement.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The red‑cord key was removed carefully, not ripped off.",
+   "quote": "The key wasn’t ripped off. It was removed. Carefully.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Mehta has performed four autopsies today.",
+   "quote": "I’ve had four autopsies today.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Mehta’s office is Room B12 behind the mortuary.",
+   "quote": "Room B12, behind the mortuary.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Mehta draws the line at making up bedtime stories for the police.",
+   "quote": "I draw the line at making up bedtime stories for the police.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Baird’s left forearm is in a cast and he cannot use his right hand to open a car door.",
+   "quote": "His left arm rested in the cast… He hadn’t touched the door handle since he’d broken it.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "The glasshouse had already been processed and the watering can was sealed in plastic as evidence.",
+   "quote": "The glasshouse had already been processed. The watering can was in evidence, sealed in plastic, its brass cold and silent now.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "Agnes Doig was already at the door, wrapped in a thick cardigan despite the warmth of the hallway.",
+   "quote": "Agnes Doig was already at the door, wrapped in a thick cardigan despite the warmth of the hallway.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "The notebook is a bound green leather journal kept in the study.",
+   "quote": "He kept a master lab journal in the study. Bound leather, green.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Monday 4 November entry reads: “Grafting C. warczewiczii hybrids – final round. T.W. to observe 8 a.m. tomorrow.”",
+   "quote": "Grafting C. warczewiczii hybrids – final round. T.W. to observe 8 a.m. tomorrow.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Kerr added a red‑ink note: “Repeated observation confirms bias in T.W.’s log. Will address immediately.”",
+   "quote": "Repeated observation confirms bias in T.W.’s log. Will address immediately.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "A grant report inside the notebook contains a red note that T.W. falsified humidity logs for Trial 3 with a 37 % discrepancy.",
+   "quote": "T.W. falsified humidity logs for Trial 3. Cross‑checked with sensor data. Discrepancy over 37%. Fraudulent entry confirmed.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Earlier notebook entry mentions an “Application for Highland Orchid Initiative grant – resubmission delayed. Need clean data. T.W. resistant to review. Will escalate to MacLeod if unresolved.”",
+   "quote": "Application for Highland Orchid Initiative grant – resubmission delayed. Need clean data. T.W. resistant to review. Will escalate to MacLeod if unresolved.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Baird’s left‑arm cast is propped awkwardly on his lap while he sits in the car.",
+   "quote": "Baird dozed beside her, head tilted against the window, his cast propped awkwardly on his lap like something not yet accepted as permanent.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "The notebook is heavy and the leather is worn soft at the edges.",
+   "quote": "The book was heavy, the leather worn soft at the edges.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "The green notebook sits in Nadia’s lap “like an accusation.”",
+   "quote": "In her lap, the green notebook sat like an accusation.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "The Volvo started without protest and the heater groaned into life as they left the house.",
+   "quote": "The Volvo started without protest, the heater groaning into life.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Tomasz Wilk lives in a converted top‑floor apartment above a shuttered optician’s, number 4B, with chipped green paint.",
+   "quote": "Tomasz Wilk’s flat was two blocks up—a converted top‑floor apartment above a shuttered optician’s, the kind of place that looked respectable from the pavement but smelled faintly of damp plaster and boiled cabbage in the stairwell.",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Tomasz was ill, his voice described as sounding like he’d swallowed glass.",
+   "quote": "He called in sick again… the department secretary said he sounded worse than yesterday. Voice like he’d swallowed glass.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "The flat consists of a single room with a kitchenette, a narrow door to a bathroom, windows cracked open and a space heater that whines.",
+   "quote": "The flat was small—single room, kitchenette tucked into a corner, a narrow door that led, presumably, to a bathroom. The windows were open a crack, the cold November air doing battle with a space heater that whined like a trapped insect.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "A mud‑spattered chrome bicycle with a canvas pannier bag is leaning in the corner of Tomasz’s flat.",
+   "quote": "Just books, papers, and a bicycle leaning in the corner—mud‑spattered, chrome frame, a pannier bag slung over the rear rack.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "The bicycle’s pannier bag contains a length of frayed red cord and a small brass key (the missing glasshouse key).",
+   "quote": "She stepped forward, crouching beside the bike… Inside: a change of clothes… And, tangled in the lining—a length of frayed red cord. ... At the end, a small brass key.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "Tomasz’s flat contains a laptop, a stack of botanical journals and a notepad with precise angular handwriting.",
+   "quote": "On the desk beneath the window: a laptop, a stack of botanical journals, a notepad covered in precise, angular handwriting.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Tomasz claims he has been in the flat since eight o’clock, made tea and stayed near the bathroom.",
+   "quote": "“And you’ve been here all morning?”… “Since waking. Eight o’clock. I made tea. Stayed near the bathroom.”",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Tomasz denies taking the glasshouse key and says he was not at the house on the night of the murder.",
+   "quote": "“I did not see it.” … “I was not at the house.”",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Detectives have a partial fingerprint near the handle of the heavy brass watering can that will be sent to forensics.",
+   "quote": "“You wiped the watering can,” Nadia said. “Almost clean. But not quite. There’s a partial print near the handle. We’ve sent it to forensics.”",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "The red cord attached to the missing key is frayed and stained.",
+   "quote": "The red cord, frayed and stained, curled like a dead vine in her palm.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Tomasz’s voice cracks and he sweats when confronted, indicating nervousness.",
+   "quote": "His voice cracked, convincingly. Whether from emotion or performance, she couldn’t tell.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Nadia pulls out a pair of gloves from her pocket before handling the bag.",
+   "quote": "Nadia reached into her pocket, pulled out a pair of gloves. Slid them on.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Tomasz heard from Agnes that Kerr had left a message for Dr. MacLeod.",
+   "quote": "I heard from Agnes — the housekeeper — that he’d left a message for Dr. MacLeod.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Tomasz entered the glasshouse after dark through the garden; the glasshouse door wasn’t locked.",
+   "quote": "I came after dark. I walked through the garden. The glasshouse door — it wasn’t locked.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Tomasz grabbed the heavy brass watering can from the bench and swung it, causing Kerr to fall sideways and hit his head on the worktable.",
+   "quote": "I saw it there. On the bench... I just grabbed it... And I — I swung.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "The pocket watch fell open at 9:40 and stopped.",
+   "quote": "And the watch — it had fallen open. 9:40. Stopped.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "The red cord was broken; the knot came loose and snapped when Kerr fell.",
+   "quote": "It was broken. The knot had come loose. Must have snapped when he fell.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The missing glasshouse key was caught in the fabric of the red cord.",
+   "quote": "The key — it was caught in the fabric.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Tomasz latched the glasshouse door from the outside after the murder.",
+   "quote": "You latched the door from the outside.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Tomasz left the heavy brass watering can in the sink behind the compost bin.",
+   "quote": "In the sink. Behind the compost bin. I left it there when I came in.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Nadia placed the evidence bag containing the red cord and key in the passenger footwell of the Volvo.",
+   "quote": "placing the evidence bag in the passenger footwell.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Baird’s cast was fresh plaster, unmarked and still unblemished.",
+   "quote": "his cast unmarked, the fresh plaster still unblemished",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The interview room has pale green walls, a single strip light that flickers every seven seconds, and a metal table bolted to the floor.",
+   "quote": "pale green walls, a single strip light that flickered every seven seconds, a metal table bolted to the floor",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Rain streaked the high, narrow window behind Nadia, casting wavering shadows across Tomasz’s face.",
+   "quote": "Rain streaked the high, narrow window behind her, casting wavering shadows across his face.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Tomasz Wilk confessed to murder during an interview on 6 November 2019.",
+   "quote": "She’d made the call on the drive back. Tomasz Wilk was being processed into custody.. The charge would be murder… Full confession recorded during interview on 6 November 2019.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "The suspect’s motive was exposure of falsified data in the Highland Orchid Initiative grant, fearing revocation and deportation.",
+   "quote": "Suspect’s motive — exposure of falsified data in Highland Orchid Initiative grant application, fearing revocation of academic position and deportation.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "The heavy brass watering can was found behind the compost bin, wiped, with a partial fingerprint matching Tomasz’s left thumb lateral edge.",
+   "quote": "They found the watering can. Back of the compost bin, just like he said. Wiped, but they got a partial on the handle. Lab says it’s a match for Tomasz — left thumb, lateral edge.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "DS Euan Baird was drinking tea with no sugar and no milk, describing it as “like medicine”.",
+   "quote": "Baird found her an hour later, balancing two white mugs and cradling his left arm in the cast… “Tea,” he said, placing one in front of her. “No sugar. No milk. Like medicine.”",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "Baird’s cast later had a black‑pen inscription reading “Get Well Soon” in jagged letters.",
+   "quote": "Baird was at reception when she left, still in uniform, his cast now marked with a black pen — *Get Well Soon* in jagged letters.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Nadia left the evidence bag with the red cord and key on the passenger seat of the Volvo (not the footwell).",
+   "quote": "She left the evidence bag with the red cord and key on the passenger seat, a habit now — evidence stayed secure, stayed with her, until logged.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Isla Kerr explicitly took ownership of the house after her father’s death.",
+   "quote": "“The house is yours now.”",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Isla plans to restore the glasshouse as a memorial to her mother.",
+   "quote": "“It’s not the house I want… It’s the glasshouse.” … “Maybe I will. As a memorial. To her. Not to him.”",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Agnes Doig found old velvet‑bound sketches of orchids and bluebells in the study.",
+   "quote": "“I’ve been cleaning out the study. Found her old sketches. Bound in velvet. Orchids. Bluebells.”",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "The case file was closed with two paperclips, a signature, and a stamp reading “Completed. Under Review.”",
+   "quote": "The case file closed with two paperclips, a signature, and a stamp: *Completed. Under Review.*",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Baird will be limited to desk duties for two weeks, then physiotherapy, then allowed to drive again.",
+   "quote": "“Desk only,” he said. “For two weeks. Then physio. Then driving.”",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "Nadia moved the evidence bag from the footwell to the glovebox of the Volvo before leaving the station.",
+   "quote": "She picked it up, studied the red cord through the plastic… She placed it gently in the glovebox.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Nadia lives in a flat.",
+   "quote": "the silence in Nadia’s flat felt heavier than usual.",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "Nadia makes tea strong, with no milk or sugar, in a chipped stoneware mug with a faint spiral crack.",
+   "quote": "making tea the way she liked it — strong, no milk, no sugar, poured into a chipped stoneware mug with a faint spiral crack running down its side.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "The mug has been used for weeks, maybe years.",
+   "quote": "The same mug she’d used for weeks. Maybe years.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "The red cord and brass key were placed in a plastic evidence bag on the Volvo’s passenger seat.",
+   "quote": "the red cord, still in its plastic evidence bag, resting on the black upholstery of the Volvo’s passenger seat.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "The brass key is dull with a slight green tinge of corrosion.",
+   "quote": "Next to it, the brass key, dull in the weak light. ... the slight green tinge of corrosion on the metal.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "The first page of the notebook is titled “The Glass Orchard – Case Notes (Personal)” in blue pen.",
+   "quote": "On the first page, she’d written in blue pen: *The Glass Orchard – Case Notes (Personal).*",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Nadia wrote four personal reflections about the case in the notebook.",
+   "quote": "1. A man dies over truth. 2. A daughter reclaims a garden. 3. A key on a red cord opens more than a door. 4. Science can be falsified. Love cannot be peer‑reviewed.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Baird received a medical update that he has six more weeks in his cast.",
+   "quote": "Doctor says six more weeks in the cast.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Nadia replied to Baird that he is still driving with his foot and that the Volvo is safe with her.",
+   "quote": "At least you’re still driving with your foot. Don’t test it on actual roads.",
+   "ch": 12,
+   "id": "E132"
+  }
+ ],
+ "done": true
+}

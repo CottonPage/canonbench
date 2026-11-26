@@ -1,0 +1,1090 @@
+{
+ "brief": "business-founder-sales",
+ "model": "Claude Opus 5.5",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I have met hundreds of founders, and almost every one of them has a version of this fear... I did not train to do this. I studied history at university. I have no MBA, and I never went to business school... In 2012 I joined Routewise, a logistics software company, as VP of Sales.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2622,
+    "out": 1603,
+    "sec": 8.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Research. Relevance. Rhythm. Review.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2908,
+    "out": 2185,
+    "sec": 9.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Research is the work you do before any contact with a prospect, so that when the conversation starts, you are not guessing.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3225,
+    "out": 1968,
+    "sec": 9.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The second R is about answering that question in the first line. Relevance means making your first message about the prospect's problem, not your product.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 13,
+   "call": {
+    "in": 3472,
+    "out": 2041,
+    "sec": 16.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Rhythm is the cadence of follow-up: what you do after a meeting, and what you do when a message gets no reply.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3917,
+    "out": 3026,
+    "sec": 11.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Review is the fourth R. ... Every Tuesday, eight o'clock, thirty minutes.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4148,
+    "out": 2378,
+    "sec": 8.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Calloway Shipping signed in March 2015 for $410,000 a year, seven months after my first email",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4456,
+    "out": 3490,
+    "sec": 12.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We lost it in 2017, and ... our price was 40 percent higher than a competitor's.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4712,
+    "out": 2834,
+    "sec": 12.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 5055,
+    "out": 2411,
+    "sec": 12.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Hire your first salesperson only after you have closed ten customers yourself. Not ten conversations, not ten promising pipelines. Ten signed, paying customers, each won by you.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5333,
+    "out": 2461,
+    "sec": 23.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F11",
+     "quote": "We still met every Tuesday at 8 a.m. ... It took far longer than thirty minutes that first time, which broke my own rule, and I let it, once.",
+     "why": "Fact F11 states the weekly pipeline review always lasts 30 minutes, but the chapter says it lasted longer.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F06",
+     "quote": "A follow‑up went out on day three, then day five, and nobody asked about it.",
+     "why": "Fact F06 requires follow‑up within 48 hours of every meeting; the chapter describes follow‑ups on day three and day five.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "That was the second quarter of 2016, Routewise's worst... What I learned",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5600,
+    "out": 3326,
+    "sec": 20.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "It is a plan for the next ninety days, built from the four steps in the order this book has given them: Research, Relevance, Rhythm, Review.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6097,
+    "out": 2359,
+    "sec": 17.0,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana studied history at university and has no MBA or business school education.",
+   "quote": "I studied history at university. I have no MBA, and I never went to business school.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Dana joined Routewise in 2012 as VP of Sales.",
+   "quote": "In 2012 I joined Routewise, a logistics software company, as VP of Sales.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Dana was never the founder or CEO of Routewise.",
+   "quote": "I was not the founder, and I was never the CEO.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Routewise had $1.2 million in annual recurring revenue in 2013.",
+   "quote": "In 2013, Routewise had $1.2 million in annual recurring revenue.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Routewise had $38 million in annual recurring revenue by 2020.",
+   "quote": "By 2020, when I left, Routewise had $38 million in annual recurring revenue.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The book’s method is called the 4R method and consists of exactly four steps in order: Research, Relevance, Rhythm, Review.",
+   "quote": "four steps, which I call the 4R method: Research, Relevance, Rhythm, and Review. Always in that order, and always exactly four.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The 4R method is presented as a habit that does not require charm.",
+   "quote": "Each one is a habit you can practise, and each one directly answers one of the fears that keeps you from selling.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Founders typically avoid selling because of three fears: rejection, being pushy, and not knowing how.",
+   "quote": "The first is the fear of rejection... The second is the fear of being pushy... The third is the fear of not knowing how.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Dana built the 4R process over eight years of selling logistics software.",
+   "quote": "It is built around a simple method I developed over eight years of selling logistics software.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Dana left Routewise in 2020.",
+   "quote": "By 2020, when I left, Routewise had $38 million in annual recurring revenue...",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The early sales team at Routewise consisted of three people sharing one spreadsheet.",
+   "quote": "When I started, there were three of us selling. Three people, one shared spreadsheet...",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The 4R method has exactly four steps, always in that order.",
+   "quote": "Research. Relevance. Rhythm. Review. Always in that order.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Rhythm’s most important rule is to follow up within 48 hours of every meeting, without exception.",
+   "quote": "The most important one is that you follow up within 48 hours of every meeting. Every meeting, without exception.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The weekly pipeline review at Routewise happened every Tuesday at 8 a.m. and lasted thirty minutes.",
+   "quote": "At Routewise, the weekly pipeline review happened every Tuesday at 8 a.m., and it lasted thirty minutes.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The 4R method does not require charm.",
+   "quote": "None of these steps requires charm.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Each step of the 4R method is a habit that can be learned by anyone.",
+   "quote": "Each is a habit, and habits can be learned by anyone willing to practise them.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The method was built over eight years of selling logistics software.",
+   "quote": "Over eight years I was offered, and tried, plenty of more elaborate systems.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "When the team was tiny, the weekly review meant a few people with a spreadsheet and a pot of coffee.",
+   "quote": "When the team was tiny, that meant a few of us with a spreadsheet and a pot of coffee.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Skipping Research leads to generic, product‑focused messages.",
+   "quote": "Without Research, you cannot be Relevant, because you do not know what their problem is.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Skipping Relevance makes Rhythm feel like nagging.",
+   "quote": "Without Relevance, Rhythm becomes nagging.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Skipping Rhythm leaves nothing useful to Review.",
+   "quote": "Without Rhythm, there is nothing much to Review.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Skipping Review prevents learning whether earlier steps were effective.",
+   "quote": "And without Review, you never learn whether your Research was any good, whether your messages were relevant, or whether your rhythm was right.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The author took the habit of researching from her history degree.",
+   "quote": "This is the habit I took from my history degree.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The worst sales call the author ever sat in on lasted eleven minutes.",
+   "quote": "The worst sales call I ever sat in on lasted eleven minutes.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "A founder landed a call with the operations director of a regional freight company.",
+   "quote": "one of the founders had landed a call with the operations director of a regional freight company.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The prospect was looking at ways to cut costs before the end of the year.",
+   "quote": "she was looking at ways to cut costs before the end of the year.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The author’s research process consists of four specific questions.",
+   "quote": "I kept my Research to four questions.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "For a cold prospect the author spends about twenty minutes on research.",
+   "quote": "For a cold prospect, someone I had never contacted, I gave myself about twenty minutes.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "For a first meeting the author spends roughly an hour on research.",
+   "quote": "For a first meeting, I spent longer, perhaps an hour, and went deeper into the person I would be speaking to.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Research notes are no more than half a page and kept with the prospect’s record.",
+   "quote": "Everything I found went into a short note, no more than half a page, kept with the prospect's record.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "In the early days the research note lived in a column of the shared spreadsheet the team used for everything.",
+   "quote": "In the early days at Routewise, this note lived in a column of that same shared spreadsheet the team used for everything.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Later the research note lived in proper software.",
+   "quote": "Later it lived in proper software.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The author uses a \"Monday morning sentence\" to test whether research is sufficient.",
+   "quote": "The test I used was simple. Could I write the Monday morning sentence? If I could, I had done enough to make contact.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Research can become a hiding place, leading to spending a whole afternoon reading about a single prospect.",
+   "quote": "You can spend a whole afternoon reading about a single prospect, telling yourself you are preparing, when really you are avoiding the call.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Early founder emails began with Routewise and described the product before any relevance.",
+   "quote": "Almost every one of them began with Routewise. Who we were, what we had built, how our routing engine worked, how much time it could save.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "The founders' original emails did not mention the prospect’s problem in the opening.",
+   "quote": "By the third paragraph, the reader had learned a great deal about us and nothing about why any of it mattered to them.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Relevance requires the first line to address the prospect’s problem, not the product.",
+   "quote": "Relevance means making your first message about the prospect's problem, not your product.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "A relevant first message should start with an observation drawn from research.",
+   "quote": "Start with what you noticed. This comes straight from the third research question, what has changed recently.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The “Monday morning sentence” should be phrased as a question, not a claim.",
+   "quote": "Then offer your Monday morning sentence, as a question rather than a claim.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The email should include a brief one‑line reason for asking, focusing on a problem the prospect faces.",
+   "quote": "Then, briefly, say why you are asking. One line, no more, about the kind of problem you have helped similar companies with.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The ask in the first email should be small, such as a short conversation or a reply.",
+   "quote": "Finally, ask for something small. Not a forty‑five‑minute demo. A short conversation, or simply a reply telling you whether you have read the situation right.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "The founders’ original email example: \"Routewise is a logistics software platform…\"",
+   "quote": "\"Routewise is a logistics software platform that uses advanced optimisation to plan routes, reduce empty miles and give real‑time fleet visibility. Our customers see significant savings. I'd love to show you a demo.\"",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The revised email example does not name Routewise in the opening and references a specific prospect situation.",
+   "quote": "\"I saw you've taken on the new distribution contract in the north‑west. In our experience, adding a contract like that to an existing fleet usually means more trucks coming back empty for a while. Is that something you're dealing with? We've helped a few regional hauliers with exactly that, and I'd ",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Fake relevance includes generic statements like \"I noticed you're based in Leeds\".",
+   "quote": "The first is fake relevance. \"I noticed you're based in Leeds\" or \"I see you work in logistics\" is not relevance.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Oversized ask in a first message (e.g., an hour) is discouraged; a short ask is recommended.",
+   "quote": "The fourth is the oversized ask. Asking a stranger for an hour of their time in a first message is like proposing on a first date.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "The “name‑deletion test” checks if a draft could be sent unchanged to many companies; if so, it isn’t relevant.",
+   "quote": "Take your draft message and delete the company's name and the person's name. Then ask yourself whether it could be sent, unchanged, to a hundred other companies.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "In Dana's first year at Routewise a founder met a transport director who talked for forty minutes about empty miles.",
+   "quote": "The director had talked for forty minutes about empty miles.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The founder waited three weeks before following up, and the prospect had started talking to another supplier.",
+   "quote": "Three weeks went by. When he finally wrote, the reply was polite and brief: the director had started talking to another supplier, and they were a fair way down the road with them.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The author states the 48‑hour rule is the most important rule in the book.",
+   "quote": "The most important rule in this book, if I had to pick one, is this: follow up within 48 hours of every meeting.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Follow‑up cadence: second message about a week after the first, third about two weeks after that, fourth a few weeks later, then a closing message.",
+   "quote": "A second message about a week after the first, with a short example of a company in a similar position. A third about two weeks after that, sometimes by phone rather than email, with a fresh observation from my research note. A fourth a few weeks later, and then a closing message.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Closing‑message example wording.",
+   "quote": "\"I haven't heard back, so I'll assume the timing isn't right. If empty miles become a headache later, I'd be glad to pick this up again.\"",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The deal the author is proudest of took seven months from the first email to a signature.",
+   "quote": "The deal I am proudest of at Routewise took seven months from the first email to a signature, and I will go through it in detail in the seventh chapter.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The fourth R (Review) happens every Tuesday at eight in the morning.",
+   "quote": "That is the fourth R, and it happens every Tuesday at eight in the morning.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Recommend blocking about twenty minutes each day for follow‑up.",
+   "quote": "Block a short time each day for follow-up, and protect it the way you protect time with your engineers. Twenty minutes is usually enough at the early stage.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Write the follow‑up before leaving the meeting, or at least the bones of it.",
+   "quote": "Write the follow-up before you leave the meeting, or at least the bones of it.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "If on a video call, draft the follow‑up in the five minutes afterwards while the words are still fresh.",
+   "quote": "If you are on a video call, draft it in the five minutes afterwards while the words are still fresh.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "When reviewing the pipeline you need a quick view of which deals are moving and which have stopped.",
+   "quote": "When you sit down to review your pipeline, you need to see at a glance which deals are moving and which have quietly stopped.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The 48‑hour rule stays fixed after every meeting, and between meetings regular contact continues with relevant notes, examples, or next‑step checks.",
+   "quote": "Over a long deal, the 48-hour rule stays fixed after every meeting, and between meetings the regular contact continues: a note when something relevant happens in their business, a useful example, a check on the next step.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "The first pipeline review was held on a Tuesday at eight in the morning with a spreadsheet and coffee.",
+   "quote": "The next Tuesday, at eight in the morning, a few of us sat down with that spreadsheet and a pot of coffee and went through every line. That was the first pipeline review.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Over eight years the Routewise sales team grew from three people to sixty‑four.",
+   "quote": "Over the following eight years the team grew from three people to sixty‑four, and the format changed many times.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The weekly pipeline review is scheduled for 30 minutes every Tuesday at 8 a.m.",
+   "quote": "Every Tuesday, eight o'clock, thirty minutes.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Review uses five standard questions for each deal: problem, who feels it, last contact, next step, and what must be true to close.",
+   "quote": "For each deal, I asked the same short set of questions... What is the problem?... Who feels it?... When was the last contact, and what did it add?... What is the next step, and when?... What would have to be true for this to close?",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Deals are categorized into three groups during review: moving, stalled, or dead.",
+   "quote": "At the end of each deal's questions, I put it into one of three groups. Moving means... Stalled means... Dead means...",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Stalled deals must be assigned a specific action with a date, not a vague “chase them”.",
+   "quote": "A stalled deal leaves the review with one specific action and a name next to it. Not \"chase them.\" Something like \"send the example of the haulier with the same backhaul problem by Thursday.\"",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Dead deals require sending a closing message, marking the deal as closed, and removing it from the forecast.",
+   "quote": "When a deal is dead, send the closing message from the last chapter, mark it as closed in your record, and take it out of your forecast.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Companies under cost pressure tend to move faster through the pipeline than companies that are simply growing.",
+   "quote": "At Routewise, the pattern that kept appearing was that companies under cost pressure moved faster than companies that were simply growing.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Once a month, the review should include a higher‑level look to identify where deals are getting stuck and which prospect types move fastest.",
+   "quote": "Once a month or so, use part of the review to step back and look across the whole list. Where are deals getting stuck?... Which kinds of prospect move fastest?",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Solo founders can conduct the review alone by asking themselves the five questions out loud.",
+   "quote": "If you are on your own... Do the review anyway. Put it in your calendar, open your record, and ask yourself the five questions out loud if it helps.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Co‑founders who do not sell can still add value to the review by asking obvious questions.",
+   "quote": "If you have a co‑founder, invite them, even if they do not sell. A second person who is not attached to the deal will ask the obvious question you have been avoiding.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Completing the Review step finalizes the four‑R process before moving to deal‑specific case studies.",
+   "quote": "That completes the four Rs. In the next two chapters I want to show you what they look like in a real deal...",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "The first email to Calloway was sent in the summer of 2014.",
+   "quote": "Calloway came onto my list in the summer of 2014, through the habit I described in the third chapter.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The first email was five sentences long.",
+   "quote": "My first email to the transport director was five sentences long.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Research time grew from twenty minutes to about an hour.",
+   "quote": "Because the deal looked big, the twenty minutes grew to about an hour.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The research note was a half‑page note in the spreadsheet.",
+   "quote": "All of it went into the half-page note in our spreadsheet.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The second message was sent a week after the first email.",
+   "quote": "A week later I sent a second message, as the cadence in the fifth chapter suggests.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "The second message included a short note about a haulier that cut empty return miles after a merger.",
+   "quote": "It added something rather than just checking in: a short note on how the haulier who had referred us had cut its empty return miles after combining two depots' loads into one view.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "The first meeting lasted about forty‑five minutes.",
+   "quote": "He talked for most of the forty‑five minutes.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "A follow‑up email was sent the next morning (within 48 hours) after the first meeting.",
+   "quote": "Within 48 hours, the next morning in fact, he had my follow‑up.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "The proposal was sent only after the second meeting.",
+   "quote": "Only after that meeting did we send a proposal.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The proposal was sent in October to Calloway's finance director.",
+   "quote": "That was October. The proposal went to Calloway's finance director, and then nothing happened for a long time.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "During the stalled period, specific actions were assigned with dates (e.g., send comparison by Friday).",
+   "quote": "Send the finance director a one-page comparison of their current subcontracting spend on duplicated lanes, built from figures the transport director had given us, by Friday. Ask the director who on the board was asking the questions, by Tuesday. Offer the sceptical depot manager a call with a dispat",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "The deal never moved to the dead group.",
+   "quote": "We never moved Calloway to the dead group, but we talked about it.",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "Mendes Cold Chain was a refrigerated distribution company moving chilled and frozen food from producers to retailers' distribution centres.",
+   "quote": "Mendes ran refrigerated distribution, mostly moving chilled and frozen food from producers to retailers' distribution centres.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The operations director had been in cold chain for most of her career.",
+   "quote": "Who runs the part of the business I would touch? An operations director who had been in cold chain for most of her career.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "A large retail contract was renewed on harsher terms, prompting Mendes to review costs across the business.",
+   "quote": "What has changed recently? A large retail contract had been renewed on harsher terms, and trade press reported that Mendes was \"reviewing costs across the business.\"",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "The core problem identified was that Mendes was paying to run refrigerated trucks on routes that could be combined, turning a margin problem worse.",
+   "quote": "My sentence was this: Mendes is paying to run refrigerated trucks on routes that could be combined, and the new contract terms have turned that from an annoyance into a margin problem.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "The first outreach email to Mendes was four sentences long and focused on combining refrigerated routes and the cost of half‑full trucks.",
+   "quote": "The first message was four sentences, about combining refrigerated routes and the cost of running reefer units on half-full trucks.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The operations director replied to the first email within a day.",
+   "quote": "The operations director replied within a day.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Mendes entered a formal comparison with two other suppliers; one competitor’s product was 40 % cheaper.",
+   "quote": "A few weeks later the procurement lead told us that Mendes was running a formal comparison with two other suppliers. One of them we knew. It was a cheaper, simpler product that did basic route planning without much of what our customers valued. When the numbers came back, theirs was 40 percent lower",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Routewise built a one‑page cost‑comparison document from the operations director’s figures, similar to the one used with Calloway.",
+   "quote": "We built a cost comparison from her figures, the same kind of one-page document that had helped with Calloway's finance director.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Routewise offered a pilot at one depot to prove the value of their solution.",
+   "quote": "I told myself that a pilot at one depot would prove the difference. We offered one.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The Mendes deal remained in the stalled group for months, with the weekly review asking the five standard questions each Tuesday.",
+   "quote": "Mendes sat in our stalled group for months. Every Tuesday it came up. Every Tuesday someone asked the five questions.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "The honest closing condition was that Mendes would have to pay 40 % more for the solution or Routewise would have to cut its price by about 40 %.",
+   "quote": "For Mendes, the honest answer was: Mendes would have to decide that the problem was worth paying 40 percent more to solve properly, against the instincts of the person who held the budget, during a cost review. Or we would have to cut our price by something close to 40 percent.",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "In autumn 2017 the procurement lead informed Routewise that the other supplier was chosen; the operations director sent a separate kind note.",
+   "quote": "In the autumn of 2017 the procurement lead wrote to say they had chosen the other supplier. The operations director sent a separate, kind note.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Routewise proposals were usually two or three pages long.",
+   "quote": "When the proposal does go, it should be short. Ours were usually two or three pages.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "The first meeting tests the Monday morning sentence against the prospect's reality.",
+   "quote": "A good first meeting, run the way I described in the fourth chapter, does one job. It tests your Monday morning sentence against the prospect's reality.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "At Calloway, the transport director felt the pain, the finance director signed, and the depot manager could quietly sink the deal.",
+   "quote": "At Calloway, the transport director felt the pain, but the finance director signed and the sceptical depot manager could have quietly sunk the whole thing.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "During the Calloway second meeting, the depot manager asked whether dispatchers could override the plan.",
+   "quote": "At Calloway, the answer came from the depot manager, who asked whether dispatchers could override the plan.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "During the Mendes second meeting, the procurement lead asked three questions about cost per vehicle.",
+   "quote": "At Mendes, the answer came from the procurement lead's three questions about cost per vehicle, though I did not hear it properly at the time.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The second meeting is where Routewise usually showed the product, if they showed it at all, and only two or three screens that mattered.",
+   "quote": "The second meeting is also where Routewise usually showed the product, if we showed it at all. By then we knew which problem we were showing it against, so we showed the two or three screens that mattered, not all of them.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "A proposal should contain six parts: problem in prospect's words, what would change, cost of doing nothing, what you will actually do and need from them, price, and next step with a date.",
+   "quote": "First, the problem in their words... Second, what would change... Third, the cost of doing nothing... Fourth, what you will actually do, and what you need from them... Fifth, the price... Finally, the next step, with a date.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "The preferred way to send a proposal is to walk through it in a meeting with the prospect, then follow with an email.",
+   "quote": "Where you can, don't just send it. Walk through it. The best proposals I sent were ones the prospect saw for the first time in a meeting, with me there to answer questions, and the document followed by email afterwards.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "A sent proposal becomes a deal stage that appears on the Tuesday pipeline review sheet with a next contact date.",
+   "quote": "A sent proposal is a deal stage, not an outcome. It goes on the sheet with a next contact date, and it comes up on Tuesday like everything else.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "When a prospect asks for a proposal after the first meeting, the author asks for a second meeting of about forty minutes before sending it.",
+   "quote": "\"I'd be glad to. To make it worth your time, I'd like to understand two or three more things first, and ideally meet whoever else would need to look at it. Could we take forty minutes next week?\"",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "The author suggests an exercise: for any proposal, check how many meetings preceded it; if only one or none, do not chase the document.",
+   "quote": "Look at any proposals you have out at the moment. For each one, ask how many meetings came before it. If the answer is one, or none, don't chase the document.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "A salesperson hired early often builds a full pipeline in six months but signs almost nothing.",
+   "quote": "Six months later the salesperson has a full pipeline and almost nothing signed.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "The typical Routewise buyer is an operations manager or transport director, not the CEO or IT.",
+   "quote": "Who buys. Not the industry in general, but the person. At Routewise it was usually an operations manager or transport director, not the CEO and not IT.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The common Monday morning sentence themes are empty miles, late deliveries, and fleets that could not see each other.",
+   "quote": "What the Monday morning sentence usually is. After ten customers you will notice that your hypotheses fall into two or three families. Ours were mostly about empty miles, late deliveries and fleets that could not see each other.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "For Routewise, the final sign‑off often comes from a finance director concerned about the cost of doing nothing.",
+   "quote": "For us, it was often a finance director who cared most about the cost of doing nothing.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Customers who sign as a favour or free pilots that never convert do not count toward the ten‑customer rule.",
+   "quote": "Count honestly. A customer who signed as a favour because they are your old boss does not count. Neither does a free pilot that never converted.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "When the team grew, the weekly review format changed but the Tuesday 8 a.m. slot remained the same.",
+   "quote": "When we added people at Routewise, the format changed as the team grew, but the slot stayed the same.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Top early hires at Routewise were those who read the record, asked “but why would they buy?” in review, and followed up within 48 hours without being reminded.",
+   "quote": "When I hired well at Routewise, the people who did best in their first months were not always the most experienced. They were the ones who read the record before forming an opinion, asked \"but why would they buy?\" in the review, and followed up within 48 hours without being reminded.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Dana was still personally working some deals in 2017.",
+   "quote": "Even by 2017 I was still working some deals myself.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Founders who hire a salesperson and then disappear discover problems a quarter too late.",
+   "quote": "Founders who hire and disappear usually find out what went wrong a quarter too late.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Doing twenty minutes of follow‑up each day and thirty minutes of review every Tuesday closes more deals than a heroic week once a quarter.",
+   "quote": "Twenty minutes a day of follow‑up and thirty minutes every Tuesday will close more deals than a heroic week once a quarter.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "An interview exercise: give a candidate a real prospect and twenty minutes to produce a Monday morning sentence and a first message.",
+   "quote": "Ask them to do the work in the interview. Give them a real prospect and twenty minutes. Ask for the Monday morning sentence and a first message.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "A salesperson whose first instinct is to cut price may be right on a particular deal but is risky overall.",
+   "quote": "Be wary of anyone whose first instinct is to cut the price. They may well be right about a particular deal.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Dana publicly owned the Q2 2016 miss in front of the founders and the team.",
+   "quote": "The miss was mine to own, and I did own it, in front of the founders and in front of the team.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Before Q2 2016 the sales team had more people than ever before.",
+   "quote": "We had more people in sales than ever before, and more prospects coming to us through referrals and word of mouth than we had ever had to chase.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Inbound warm prospects often skipped the half‑page research note.",
+   "quote": "Inbound prospects felt warm, so people skipped the half‑page note.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Some research notes were only one line long or completely blank.",
+   "quote": "A few of the notes I checked later were one line long. Several were blank.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Calls during the bad quarter reverted to eleven‑minute product‑focused calls.",
+   "quote": "It was the eleven‑minute call again, more politely done and spread across a bigger team.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "Follow‑up emails were sent on day three and day five after meetings.",
+   "quote": "A follow‑up went out on day three, then day five, and nobody asked about it.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "During the quarterly review the five standard questions were reduced to a single question: “Is it still on?”.",
+   "quote": "The five questions became one: \"Is it still on?\" The answer was nearly always yes.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "The forecast was built on deals that were incorrectly marked as moving because the last contact was recent even if it added nothing.",
+   "quote": "Deals that should have been marked stalled were marked moving, because the last contact was recent, even when that contact had added nothing.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "The first Tuesday after the quarter closed, the review took longer than thirty minutes.",
+   "quote": "It took far longer than thirty minutes that first time, which broke my own rule, and I let it, once.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The team later split the pipeline so the weekly review could be kept to thirty minutes.",
+   "quote": "After that we went back to thirty minutes by splitting the pipeline so that every deal still got looked at each week.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "A large number of deals were moved to dead and each received a closing message.",
+   "quote": "We moved a large number of deals to dead and sent each one a closing message.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "Some dead deals that received closing messages later revived months after being marked dead.",
+   "quote": "Some of the dead deals that got closing messages came back months later, which is what closing messages are for.",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "The plan assumes the founder is selling alone or with a co‑founder.",
+   "quote": "The plan assumes you are selling alone or with a co‑founder, that you have a product someone could buy, and that you have perhaps a few hours a week you can honestly protect for selling.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "The plan assumes the founder can protect a few hours a week for selling.",
+   "quote": "The plan assumes you are selling alone or with a co‑founder, that you have a product someone could buy, and that you have perhaps a few hours a week you can honestly protect for selling.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "The Tuesday slot is fixed at 8 a.m. to 8.30 a.m. for the next thirteen weeks.",
+   "quote": "Put 8 a.m. to 8.30 a.m. in your calendar every Tuesday for the next thirteen weeks, before anything else can claim it.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "The first two weeks are dedicated solely to Research with no prospect contact.",
+   "quote": "Spend the first two weeks on Research and nothing else. ... Do not contact anyone yet.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "For each prospect, about twenty minutes are spent answering the four questions from chapter 3.",
+   "quote": "For each one, spend about twenty minutes answering the four questions from chapter 3.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Each prospect’s research note must include a Monday‑morning sentence and be a half‑page note.",
+   "quote": "End each with a Monday morning sentence and put it in the half-page note.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "The first two Tuesday reviews are held even though there are no deals to review.",
+   "quote": "Hold your first two Tuesday reviews anyway. There are no deals to review, so use the time to read your Monday morning sentences side by side.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "During Relevance, the founder should send five to ten messages per week, not more.",
+   "quote": "Send five to ten a week, not thirty in one afternoon.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "During Rhythm, the founder should block twenty minutes a day for follow‑up.",
+   "quote": "Block twenty minutes a day for follow‑up. Same time each day, if you can.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "The follow‑up cadence is: second message ~1 week after first, third ~2 weeks later (perhaps by phone), fourth a few weeks after that, then a closing message.",
+   "quote": "For prospects who have not replied, follow the pattern from chapter 5: a second message about a week after the first, a third about two weeks later, perhaps by phone, a fourth a few weeks after that, then a closing message.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "Proposals should be two or three pages long and contain six specific parts.",
+   "quote": "Keep each proposal to two or three pages with the six parts: the problem in their words, what would change, the cost of doing nothing, what you will do and what you need from them, the price, and the next step with a date.",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "On day ninety the founder runs the audit from chapter 11, counts customers per chapter 10 definition, and plans the next ninety days.",
+   "quote": "First, run the audit from chapter 11. ... Second, count your customers, and count them the way chapter 10 asks. ... Third, decide what the next ninety days look like.",
+   "ch": 12,
+   "id": "E141"
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,1171 @@
+{
+ "brief": "novel-salt-house",
+ "model": "Nova 2 Lite",
+ "mode": "ledger",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Yann, her husband, was already gone, out on the Marie-Jeanne by the time the first light touched the horizon. His boat, a sturdy vessel with a blue hull",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3462,
+    "out": 1436,
+    "sec": 9.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The children remained oblivious to the troubles that weighed on their parents, their world still one of sandcastles and tide pools, of puppy paws and sunlit days.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3763,
+    "out": 1768,
+    "sec": 12.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E3",
+     "quote": "Anne, who had just turned ten, stood by the window",
+     "why": "Anne was already ten in spring 1962, so she cannot have just turned ten in October.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E4",
+     "quote": "Loïc, who had just turned seven, was less concerned with his father’s departure",
+     "why": "Loïc was already seven in spring 1962, so he cannot have just turned seven in October.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E5",
+     "quote": "the new puppy, Biscuit, who had recently arrived",
+     "why": "Biscuit arrived a week before spring 1962 and had grown into a lively dog over the summer, so he is not newly arrived in October.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "There was no sign of the Marie-Jeanne, no sign of Yann.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4463,
+    "out": 2338,
+    "sec": 15.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F05",
+     "quote": "Anne, now twelve, and Loïc, nine, moved through their routines with a quiet deference to their mother’s grief",
+     "why": "Born in 1952 and 1955, Anne would be 10 or 11 and Loïc 7 or 8 in 1963, not twelve and nine.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The sardine cannery on the mainland had advertised for workers, and Odile had applied.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 5307,
+    "out": 2192,
+    "sec": 14.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E25",
+     "quote": "Twelve years had passed since the storm that took Yann Le Guen from the island of Kerbrat.",
+     "why": "The storm was in October 1962, so in 1966 only about four years have passed.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "Odile Le Guen, now forty-two, moved through the house with the steady grace",
+     "why": "Born in 1930, Odile would be 35 or 36 in 1966, not 42.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E3",
+     "quote": "tall and slender with her mother’s dark hair and her father’s sea-blue eyes",
+     "why": "Anne was established in chapter 1 as having deep brown eyes, not sea-blue.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Fañch continued to teach him to read, introducing him to new books and stories, each one a small victory.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6161,
+    "out": 1936,
+    "sec": 12.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "Odile Le Guen, now forty-two, moved through the house with the quiet efficiency",
+     "why": "Born in 1930, Odile is 40 or 41 in spring 1971, not 42 (E2 also puts her at 32 in spring 1962).",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E3",
+     "quote": "Tall and slender, with her mother’s dark hair and her father’s sea-blue eyes",
+     "why": "Chapter 1 gives Anne deep brown eyes, not sea-blue ones.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E49",
+     "quote": "She had just finished her final year at the island school and was looking forward to the summer before she would leave for Montreal in the fall to study nursing.",
+     "why": "Chapter 5 already has Anne finishing her final island school year at fourteen in 1966, so she cannot be finishing it again in 1971.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She picked up her bag and walked away from the dock, her footsteps echoing against the wooden planks. She didn’t look back.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 6328,
+    "out": 2709,
+    "sec": 17.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E58",
+     "quote": "since Anne had left for Montreal the previous spring",
+     "why": "Chapter 6 ends on the last day of summer 1971, when Anne leaves by ferry, so she did not leave in spring.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“I n-named it… Y-Yann,” Loïc said, his voice barely above a whisper.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6902,
+    "out": 2447,
+    "sec": 16.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F12",
+     "quote": "Ten years had passed since Loïc had bought the Yann",
+     "why": "Loïc bought the Yann in 1972, so only about three years have passed by 1975, not ten.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F05",
+     "quote": "Loïc, now sixteen, had grown into a tall, strong young man..",
+     "why": "Loïc was born in 1955, so he is about nineteen or twenty in 1975, not sixteen.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She didn’t mention the debts, of course.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 9,
+   "call": {
+    "in": 7155,
+    "out": 1658,
+    "sec": 11.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "Odile Le Guen, now forty-four, moved through the house with the quiet efficiency of someone who had long since made peace with solitude.",
+     "why": "Born in 1930, Odile would be 48 or 49 in 1979, not forty-four.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F05",
+     "quote": "Loïc, now sixteen, had grown into a tall, strong man.",
+     "why": "Loïc was born in 1955, so he is about 24 in 1979, not sixteen.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E85",
+     "quote": "She had always known that Yann had left debts, but she had never imagined they were this significant.",
+     "why": "Odile never told Anne about the debts and the children stayed oblivious, so Anne cannot have always known.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E84",
+     "quote": "Anne glanced around the kitchen, her eyes landing on the drawer where Odile kept the bills and receipts.",
+     "why": "The bank's letters are hidden in the dresser drawer in Odile's bedroom, not in a kitchen drawer.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "And there they were—the letters from the bank, their envelopes yellowed with age, their contents hidden from her for nearly seventeen years.",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 8398,
+    "out": 2666,
+    "sec": 17.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F05",
+     "quote": "Loïc, now sixteen, had grown into a tall, strong young man, his stutter barely noticeable except in moments of stress.",
+     "why": "Loïc was born in 1955, so in summer 1979 he is about 24, not sixteen.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Maman, I’ve been reading the letters. I need to understand—how much do we owe? And why haven’t you told me before?",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 7280,
+    "out": 1576,
+    "sec": 10.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F05",
+     "quote": "Loïc was twenty-three now, a man who had long since outgrown the boy who once stumbled over his words and his thoughts.",
+     "why": "Loïc was born in 1955, so in autumn 1988 he is 32 or 33, not 23.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F10",
+     "quote": "He thought of Anne, who had left the island but always returned, who had helped their mother face the debts that had haunted them for years.",
+     "why": "Loïc never learns about the debts, but here he knows Anne helped Odile face them.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F10",
+     "quote": "of Anne, who had returned to help them face the debts that had haunted them for years.",
+     "why": "This again shows Loïc knowing about the debts, which he never learns in this book (E102 says they would tell him later).",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Fañch Morvan had passed peacefully in his sleep, the storm of life finally subsiding.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 8579,
+    "out": 1767,
+    "sec": 11.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F05",
+     "quote": "Anne, now twenty-eight, had built a life for herself as a nurse",
+     "why": "Anne was born in 1952, so she is about 41 or 42 in 1994, not 28.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F05",
+     "quote": "Loïc, now twenty-three, spent most of his days at the lighthouse",
+     "why": "Loïc was born in 1955, so he is about 38 or 39 in 1994, not 23.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Odile Le Guen turned sixty-four that year.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 7685,
+    "out": 2019,
+    "sec": 13.2,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The story opens in spring 1962 at the salt house at the end of Rue du Phare.",
+   "quote": "In the spring of 1962, the salt house at the end of Rue du Phare stood as it always had",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Odile is 32 in spring 1962.",
+   "quote": "At thirty-two, she carried the grace of someone who had long made peace with her responsibilities.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Anne is ten, with long dark hair and deep brown eyes.",
+   "quote": "Her long, dark hair was often tied back with a ribbon, and her eyes, a deep, thoughtful brown, missed nothing.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Loïc is seven and stutters when excited or nervous.",
+   "quote": "Loïc, at seven, was a boy of quiet wonder",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The family has a new puppy, Biscuit, a black-and-white spaniel that arrived a week earlier.",
+   "quote": "a small black-and-white spaniel puppy named Biscuit. The dog had arrived just the week before",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Yann fishes from the Marie-Jeanne, whose hull is blue, and docks at a small pier by the house.",
+   "quote": "The Marie-Jeanne docked at the small pier, its blue hull gleaming wetly in the morning light.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Yann has a beard and smokes a pipe.",
+   "quote": "making her laugh with the tickle of his salt-stained beard",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "There is a photograph of Yann, Anne and Loïc from the previous summer on the mantelpiece.",
+   "quote": "a picture of Yann, Anne, and Loïc taken the previous summer",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Odile calls Loïc 'mon cœur'.",
+   "quote": "“Sleep well, mon cœur,” she whispered.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Yann hints at a secret surprise for tomorrow.",
+   "quote": "And maybe a surprise for tomorrow.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "A storm in the autumn of 1962 will change everything.",
+   "quote": "a moment of stillness before the storm that would, in the autumn of that same year, change everything.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Yann mends nets in a shed behind the house.",
+   "quote": "Yann mended nets in the small shed out back",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Odile and Yann have been married nearly ten years in summer 1962.",
+   "quote": "a skill honed over nearly ten years of marriage",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Yann admits to Odile that he owes debts to the bank, which is pressing for repayment, after Odile notices his worry.",
+   "quote": "It’s the debts, Odile. The bank… they’re pressing for repayment.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The bank is on the mainland, and the debts come from loans Yann took out.",
+   "quote": "debts to the bank on the mainland, loans that needed to be repaid",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Market prices for fish have dropped, and the sea is less generous.",
+   "quote": "the market prices for fish had dropped",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Yann considers finding other work besides fishing.",
+   "quote": "perhaps I can find other work, something besides fishing",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Anne is ten and Loïc is seven in summer 1962.",
+   "quote": "Anne, at ten, was absorbed in her own world of shells and sandcastles, and Loïc, at seven",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Anne collects seashells and sings to herself on the shore.",
+   "quote": "Anne sat on the shore, her bare feet buried in the sand as she collected seashells",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Biscuit the puppy grows into a lively dog over the summer.",
+   "quote": "Biscuit, who had grown into a lively, playful dog",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Yann mends nets in a small shed behind the house.",
+   "quote": "Yann was mending nets in the small shed out back",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Yann caught a large cod, which Odile baked for the family supper, along with a vegetable stew.",
+   "quote": "He had caught a particularly large cod that morning, and it was baked to perfection",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Yann tells Loïc stories of the sea by the fire while smoking his pipe.",
+   "quote": "Yann sat by the fire, smoking his pipe and watching the flames dance.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Odile and Yann hide their money worries from the children, who stay oblivious.",
+   "quote": "Yann tried to hide his concerns from the children, and for the most part, he succeeded.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "The fatal storm hits in October 1962, and Yann sets out in the Marie-Jeanne that morning despite the forecast.",
+   "quote": "But in October 1962, the sea turned against him.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Odile sees the Marie-Jeanne swallowed by a huge wave from the window of the salt house.",
+   "quote": "A wave, larger than any before, surged towards the shore, and in its wake, the Marie-Jeanne was swallowed.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Yann went out to fish cod and said he could not afford to miss the run.",
+   "quote": "There’s a good run of cod this time of year. I can’t afford to miss it.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The island has a lighthouse at its far end.",
+   "quote": "the lighthouse on the far end of the island flickered its steady beam",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The harbour master is an old man with a leathery face, and he calls Odile by her first name.",
+   "quote": "an old man with a face like leather and eyes that had seen too many storms",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "No trace of Yann or the boat is found, and Odile believes he is dead.",
+   "quote": "She feared, with a certainty that chilled her to the bone, that Yann was gone.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Odile told the children stories about their father, including fishing trips with him.",
+   "quote": "She told Anne and Loïc about their father, about the times he had taken them fishing",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Loïc's stutter worsens when he is afraid, and after the loss he can only whisper his father's name.",
+   "quote": "Loïc, whose stutter became worse in moments of fear, could only whisper his father’s name",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Odile calls Anne 'mon cœur' as well as Loïc.",
+   "quote": "“I’m sure he will, mon cœur.”",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Odile has to go to the harbour, where search parties gather, and leaves the children at the house.",
+   "quote": "“Stay here,” she said, her voice barely above a whisper. “I have to go to the harbour.”",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Biscuit stays close to Odile after Yann's loss.",
+   "quote": "Biscuit, as if sensing the change in the household, stayed close to Odile",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Odile thinks of the debts she and Yann carried together.",
+   "quote": "of the debts they had carried together",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Odile works as a sorter at a sardine cannery on the mainland, reached by ferry across a narrow strait.",
+   "quote": "She had been hired as a sorter, her job to move sardines from the boats to the processing lines.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The lighthouse keeper is Fañch Morvan, an older man with a weathered face and round spectacles who knew Yann for years.",
+   "quote": "Fañch was an older man, his face weathered by years of exposure to wind and salt, his eyes sharp and kind behind round spectacles.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Fañch takes Loïc on as a lighthouse assistant for the summer, cleaning the lamp and checking the oil.",
+   "quote": "He learned to clean the glass of the lamp, to check the oil levels, to stand watch at the small window and listen to the sea.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Fañch teaches Loïc to read, and Loïc had struggled at school.",
+   "quote": "Fañch taught him to read, using old newspapers and books he had accumulated over the years.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Yann used to visit the lighthouse as a boy, before he married Odile.",
+   "quote": "He used to come here when he was a boy, before he married your mother.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Odile hides coins in a tin box under the floorboards of her bedroom.",
+   "quote": "tucking coins into a small tin box hidden beneath the floorboards of her bedroom",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Odile writes to the bank and keeps Yann's debts hidden from the children.",
+   "quote": "keeping the truth of Yann’s debts hidden from the children",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Odile's burn scar is a pale, jagged line on the back of her left hand and becomes sore at the cannery.",
+   "quote": "Her burn scar, a pale, jagged line on the back of her left hand from the fire in 1944, grew red and sore",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Loïc's stutter eases when he is with Fañch, and Fañch speaks to him with patience.",
+   "quote": "his stutter began to ease in the presence of Fañch, who spoke to him with patience and without expectation.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "The family has cultivated a small garden, and Anne cooks dinner when Odile is at work.",
+   "quote": "she would take charge of dinner, experimenting with the small garden they had cultivated.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Odile returns home from the cannery each evening just after dusk.",
+   "quote": "Each evening, she returned to the salt house just after dusk",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "The story is set in 1966, in early summer to the last day of summer.",
+   "quote": "Chapter 5: The Lighthouse, 1966",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Anne is fourteen and has just finished her final year at the island school.",
+   "quote": "She had just finished her final year at the island school",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Anne plans to leave for Montreal in the fall to study nursing.",
+   "quote": "before she would leave for Montreal in the fall to study nursing",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Loïc is eleven, small and wiry with a round face.",
+   "quote": "Loïc, eleven, was smaller than his sister, with a wiry build",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Fañch offers to let Loïc take over the lighthouse one day.",
+   "quote": "you could take over the lighthouse one day",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Fañch addresses Loïc as 'boy'.",
+   "quote": "“That’s good, boy. Come here.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The lighthouse is a white tower with a creaking door and a lamp high above.",
+   "quote": "a sturdy white tower that had stood guard over the island for generations",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Fañch tells Loïc that Yann visited the lighthouse as a boy, before marrying Odile.",
+   "quote": "He used to come here when he was a boy, before he married your mother.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Fañch gives Loïc a thin book of stories to read.",
+   "quote": "This,” Fañch said, “is a book of stories. I thought you might like to read it.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Odile's burn scar no longer pains her.",
+   "quote": "it no longer pained her, neither physically nor emotionally",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The chapter is set in spring 1971, ending on the last day of summer.",
+   "quote": "The spring of 1971 arrived at Kerbrat with a gentleness",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Odile is stated to be 42 in 1971.",
+   "quote": "Odile Le Guen, now forty-two",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Anne is nineteen and has her father's sea-blue eyes and her mother's dark hair.",
+   "quote": "Anne, nineteen now, was nearly a woman in every sense.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Loïc is sixteen, smaller than Anne, wiry, with a round face.",
+   "quote": "Loïc, sixteen, was smaller than his sister, with a wiry build",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The ferry is large and white with a blue stripe along its hull, and it leaves at ten.",
+   "quote": "The ferry was a large, white vessel with a blue stripe along its hull.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Odile tells Anne that Yann always said she would go far.",
+   "quote": "“He always said you’d go far.”",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Anne promises to write, and Odile asks her to write too.",
+   "quote": "“Write to me,” Odile whispered.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Odile still works at the cannery in 1971.",
+   "quote": "Odile continued her work at the cannery",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Fañch offers Loïc the lighthouse when he is too old to climb the stairs.",
+   "quote": "you could take over the lighthouse one day. When I’m too old to climb these stairs, I mean.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Fañch says Yann came to the lighthouse as a boy to watch the ships pass.",
+   "quote": "He used to come here when he was a boy, before he married your mother.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Anne leaves the island for good, and Loïc promises to take care of Odile.",
+   "quote": "“Take care of Mama,” she said, her voice gentle.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Loïc's boat is a small wooden fishing skiff about twelve feet long with a single outboard motor.",
+   "quote": "a small, wooden fishing skiff, barely twelve feet long with a single outboard motor",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Loïc found the boat in a brochure from a shipyard on the mainland and paid for it by wire.",
+   "quote": "He had found it listed in a brochure from a shipyard on the mainland, and after weeks of careful saving, he had finally wired the money.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "The seller is a fisherman named Étienne, and the shipyard is near Saint-Mère-Église.",
+   "quote": "a bus to the shipyard near Saint-Mère-Église",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The skiff had been in Étienne's family for years.",
+   "quote": "Been in my family for years. Just needs a bit of love.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "The chapter is set in spring 1972, and Loïc is sixteen.",
+   "quote": "by the time spring arrived in 1972",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Odile is forty-two in 1972.",
+   "quote": "Odile Le Guen, now forty-two",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Anne is in Montreal and has been since leaving.",
+   "quote": "He thought of Anne, far away in Montreal, of the life she was building for herself.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Loïc's stutter is much reduced but still shows under stress.",
+   "quote": "though his stutter still lingered in moments of stress, it was far less pronounced than it had once been",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Loïc had never been to the mainland alone before this trip to collect the boat.",
+   "quote": "Loïc had never been to the mainland alone before",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Odile cooks cabbage soup.",
+   "quote": "the sharp tang of Odile’s cabbage soup simmering on the stove",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Loïc keeps the skiff moored in the shallow bay by the island.",
+   "quote": "The skiff was moored in the shallow bay, its hull gleaming in the fading light.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Fañch says Yann came to the lighthouse as a boy, before he met Odile, to watch the ships pass.",
+   "quote": "your father used to come here when he was a boy. Before he met your mother.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "The chapter is set in 1975, and Odile is forty-five.",
+   "quote": "Odile Le Guen, now forty-five, moved through the house with the quiet efficiency",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Biscuit the spaniel has been with the family since 1962 and dies of old age.",
+   "quote": "The dog had been with them since 1962, a puppy who had grown old and wise over the years.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Odile plans to bury Biscuit near the garden.",
+   "quote": "She would bury him near the garden, where the soil was soft",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The bank's latest letter is hidden in Odile's bedroom dresser drawer under old receipts and bills.",
+   "quote": "tucked away in the drawer of her bedroom dresser, hidden beneath a stack of old receipts and bills",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Odile has never told Anne about the debts, and she doubts she ever will.",
+   "quote": "She had written to Anne, of course, but she had never mentioned the debts.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Anne writes regularly from Montreal, where she works at a hospital, and Loïc reads her letters.",
+   "quote": "The letters were from Anne, who had been living in Montreal since 1971, pursuing her nursing career.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Loïc takes the Yann out almost daily, sometimes with Fañch, and dreams of taking over the lighthouse.",
+   "quote": "He took the Yann out almost every day, sometimes alone, sometimes with Fañch",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Odile sends Anne a package of seashells along with her letter.",
+   "quote": "along with the small package of seashells she had collected for Anne",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Fañch has become a surrogate grandfather to Loïc.",
+   "quote": "the old keeper who had become a surrogate grandfather",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Anne arrives at the salt house the morning after the opening day, in summer 1979, to stay a few months.",
+   "quote": "Anne was coming home for the summer, to spend a few months with her mother and brother before returning to Montreal",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Anne works as a nurse at a hospital in Montreal and has lived there since 1971.",
+   "quote": "returning to Montreal, where she had been living and working as a nurse since 1971",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Odile has hidden the debts from Anne for nearly seventeen years.",
+   "quote": "Odile had managed to keep them hidden from Anne for nearly seventeen years",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The bank's letters are kept in a drawer under old receipts and bills.",
+   "quote": "tucked away in the drawer of her bedroom dresser, hidden beneath a stack of old receipts and bills",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Anne discovers the letters and confronts Odile on the porch, then promises to face the debts together.",
+   "quote": "“Maman,” she began, her voice gentle but firm.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Loïc took the Yann out almost every day in 1979 and dreams of taking over the lighthouse.",
+   "quote": "He took the Yann out almost every day, sometimes alone, sometimes with Fañch, and had even begun to dream of taking over the lighthouse one day.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Anne is tanned and wears her hair in a ponytail.",
+   "quote": "her face tanned from the Canadian sun, her hair tied back in a practical ponytail",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Loïc learns of Anne's news by reading her letters, which Odile leaves out for him.",
+   "quote": "his eyes scanning the letters from Anne that Odile had left out for him",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Anne and Odile discuss the debts on the porch at sunset in summer 1979, after Anne has found the letters.",
+   "quote": "“Maman,” she began, her voice gentle but firm. “I found the letters. The debts… they’re still there. Yann’s debts.”",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Odile has kept the debts from Anne for nearly seventeen years.",
+   "quote": "She had managed to keep the truth from Anne for nearly seventeen years",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "Yann's debts are owed to a bank on the mainland.",
+   "quote": "Yann… he left debts to the bank on the mainland.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Anne proposes writing to the bank to offer a payment plan, and she and Odile consider selling small items and renting out a room in the salt house.",
+   "quote": "exploring the possibility of renting out a room in the salt house during the tourist season",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Loïc does not yet know about the debts, and Anne and Odile agree to tell him later, together.",
+   "quote": "“We need to tell Loïc.”",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "Anne works as a nurse and is staying at the salt house for the summer.",
+   "quote": "her nurse’s practical hands finding tasks around the house",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Loïc spends his days at the lighthouse with Fañch Morvan, and he dreams of taking it over.",
+   "quote": "a future where he would take over the lighthouse, where he would guide ships safely to shore",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "Odile tends the garden at the salt house.",
+   "quote": "She had spent the morning tending to the garden",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "The story is set in autumn 1988, in October, and a storm hits the island.",
+   "quote": "One crisp October evening, the sky was a clear, deep blue",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The chapter gives Loïc's age as 23 in 1988, which conflicts with his 1955 birth.",
+   "quote": "Loïc was twenty-three now",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "Fañch Morvan dies peacefully in his chair at the lighthouse, found by Loïc the morning after a night when Loïc kept the lamp lit.",
+   "quote": "Loïc found Fañch in his chair, his eyes closed, his breathing still.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Loïc takes over the lighthouse as its keeper after Fañch's death.",
+   "quote": "I’ll take care of the lighthouse from now on.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "Fañch says he has kept the light burning longer than Loïc has been alive.",
+   "quote": "I’ve kept this light burning for longer than you’ve been alive.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "Fañch calls Loïc 'lad' and says he has been like a son to him.",
+   "quote": "You’ve always been like a son to me, Loïc.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Fañch taught Loïc to read.",
+   "quote": "who had taught him to read, who had given him a sense of purpose.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "Loïc thinks of his father Yann as lost to the sea, and of his mother Odile as having carried the weight of the past alone.",
+   "quote": "He thought of his father, Yann, who had also faced the sea, who had been lost to it.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "Fañch declines over the days after the storm and dies within days or weeks of it.",
+   "quote": "In the days that followed, Fañch’s health declined.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "The salt house is described with white walls and green shutters at the end of Rue du Phare in 1988.",
+   "quote": "The salt house stood as it always had at the end of Rue du Phare, its white walls gleaming in the morning sun",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "Odile turns 64 in spring 1994, on a clear, cool morning.",
+   "quote": "Odile Le Guen turned sixty-four that year.",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "Anne is a nurse and brings her ten-year-old daughter Margaux to the island for the summer of 1994.",
+   "quote": "Anne returned to the island for the summer, bringing with her her daughter Margaux, a bright-eyed girl of ten.",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "Loïc has run the lighthouse since Fañch died in 1988.",
+   "quote": "Since Fañch Morvan’s passing in 1988, he had taken over the duties",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "Margaux calls Odile 'Grand-mère'.",
+   "quote": "“Grand-mère, your house smells amazing!”",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "Loïc gives Odile a hand-knit blue scarf wrapped in blue paper for her birthday.",
+   "quote": "revealing a hand-knit scarf in the soft blue of the sea at dawn",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Loïc spends his nights at the lighthouse tending the lamp.",
+   "quote": "Loïc retreated to the lighthouse, ensuring that the lamp stayed lit",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "Margaux sleeps with a stuffed rabbit.",
+   "quote": "her small hand clutching a stuffed rabbit",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "The birthday dinner is roasted fish, potatoes and green beans.",
+   "quote": "the scent of roasted fish, potatoes, and green beans",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "Odile's burn scar on her left hand comes from the 1944 fire.",
+   "quote": "bore the burn scar on the back of her left hand—a relic of the fire in 1944",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "Loïc still has a faint tremor in his voice when emotional.",
+   "quote": "a faint tremor betrayed the nervousness that still lingered when he spoke in moments of emotion",
+   "ch": 12,
+   "id": "E125"
+  }
+ ],
+ "done": true
+}

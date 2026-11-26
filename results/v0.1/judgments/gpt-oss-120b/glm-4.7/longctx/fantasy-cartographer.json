@@ -1,0 +1,1070 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "GLM 4.7",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Kael Oren watched the oscillation... Master Ilse Varga was a statue carved from shadows and discipline... He snapped the compass shut, the metal clicking with a sound like a tiny gavel, and shoved it into the pocket of his canvas apron.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2797,
+    "out": 1620,
+    "sec": 17.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Lying there, unrolled, was the Vault Charter... \"I saw him! I saw the boy standing over the Charter!\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3614,
+    "out": 3699,
+    "sec": 20.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 0,
+   "new_facts_offered": 0,
+   "call": {
+    "in": 4092,
+    "out": 3077,
+    "sec": 13.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "\"It points to Veyra,\" Kael said. \"It points to the Guild.\"",
+     "why": "The compass is said to always point toward Veyra and never to the Guild.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "\"She looked up, pointing east. Kael followed her finger. Looming on the horizon, far in the distance, were the Teeth.\"",
+     "why": "F03 states the Teeth lie to the west of Veyra, but the chapter places them east of the characters in the Saltmarsh.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"So? Veyra is west. We are going east. You're walking away from the arrow.\"",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4619,
+    "out": 5091,
+    "sec": 47.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The brass compass lay there, the needle spinning aimlessly in the magnetic upheaval of the battle. It couldn't find Veyra anymore.",
+     "why": "The compass is described as failing to point to Veyra, contradicting the rule that it always points toward Veyra and never north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "They were riders of the Hollow King... The blade pierced her defenses. Ilse fell to her knees.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4733,
+    "out": 3549,
+    "sec": 30.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He raised the quill... The ink erupted from the page... The bridge was there... He collapsed... \"I can't remember...\" He realized he had traded his mother’s face.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4471,
+    "out": 4583,
+    "sec": 29.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "To the west, the land dropped away into a hazy blur—miles of forest, then the grey smudge of the Saltmarsh, then the distant, glittering line of the Ashen Sea. Veyra was gone.",
+     "why": "F03 states the Saltmarsh lies east of Veyra and the Teeth lie west of Veyra, so from the Teeth looking west they should not see the Saltmarsh.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5378,
+    "out": 4370,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F11",
+     "quote": "They lifted him up, throwing him over the back of a horse like a sack of grain.",
+     "why": "Kael is placed on a horse, implying he rides, which contradicts the fact that he has never ridden a horse.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "And the Hollow King pays well. He wants the Vault Charter.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5268,
+    "out": 3803,
+    "sec": 7.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F11",
+     "quote": "He had been tied to the saddle, bumping and jarring over the mountain trails, his wrists chafed raw by the shackles.",
+     "why": "Kael is described as being on a saddle, implying he rode a horse, but he has never ridden a horse.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    },
+    {
+     "against": "F04",
+     "quote": "The needle pointed straight down.",
+     "why": "The brass compass is supposed to always point toward Veyra, never elsewhere.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E52",
+     "quote": "He held the compass out at arm's length. The needle quivered, then swung, pointing toward the smooth rock of the eastern wall.",
+     "why": "The compass points east, not toward Veyra as previously established.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F04",
+     "quote": "It wasn't pointing down anymore. It was pointing forward.",
+     "why": "The compass changes direction away from Veyra, violating its constant Veyra‑pointing property.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E64",
+     "quote": "He flicked it open with his thumb.",
+     "why": "Earlier fact says Kael keeps the compass closed and never looks at it; here he opens it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He fell into the dark, guided only by the brass compass clutched against his heart, leaving the Hollow King screaming in a hall of mirrors.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6653,
+    "out": 5491,
+    "sec": 21.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"I have no use for names... I know you by the shape of your actions.\"",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5880,
+    "out": 3809,
+    "sec": 34.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "\"No! I remember!\" the King wailed, his voice echoing with the voices of all the memories he had stolen. \"I remember the sun! I remember the sea!\"",
+     "why": "F10 states the Hollow King has spent all his memories on inking and remembers nothing of who he was.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E64",
+     "quote": "He checked the compass. He flicked the latch, his thumb trembling. The needle spun, catching the faint light that seeped from... somewhere. It jittered, then stabilized.",
+     "why": "E64 says Kael keeps the brass compass closed and does not look at it, but in chapter 11 he actively checks and manipulates it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8162,
+    "out": 3707,
+    "sec": 13.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He checked the compass in his hand. The needle was steady, unwavering, pointing directly down at the harbor district. ... North was that way; Veyra was this way.",
+     "why": "Violates the rule that the brass compass always points toward Veyra and never north",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He slipped the compass into his pocket and began the descent... He walked through the archway... He still had his hands. He still had his sight, one eye blind, one eye seeing. He still had the ink.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6128,
+    "out": 6470,
+    "sec": 38.2,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Kael is the only apprentice currently in residence at the Guild.",
+   "quote": "And Kael, the only apprentice currently in residence, trying to learn a magic that demanded pieces of his soul in exchange for geography.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The Cartographers' Guild has exactly seven masters.",
+   "quote": "This was the Guild of Seven. Seven Masters who held the power of creation in their hands.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Master Ilse Varga wears dark blue robes, a silver cuff, and has grey hair pulled back tightly.",
+   "quote": "Master Ilse Varga was a statue carved from shadows and discipline. She wore the dark blue robes of the Guild, the silver cuff of a Cartographer gleaming at her wrist. Her grey hair was pulled back so tight it surely pulled at the corners of her eyes.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "There are seven stoppered bottles of ink on the drafting table, each containing a liquid darkness.",
+   "quote": "Beside it sat the inks—seven stoppered bottles, each containing a liquid darkness that seemed to swallow the light.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The day's task is to ink a Door (archway) from the room to the lower gardens (courtyard).",
+   "quote": "\"Today,\" Ilse said, ... \"We attempt a Door.\" ... \"Into the courtyard,\" Ilse corrected. \"A shortcut from this room to the lower gardens.\"",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The brass compass always points toward Veyra, never north.",
+   "quote": "The needle spun wildly for a second, then snapped to a halt. It pointed straight down, through the floorboards, through the foundations of the Guild, toward the absolute center of Veyra.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The primary black ink is made from soot, oil, and crushed bones of cartographers past.",
+   "quote": "Ilse had uncapped the bottle of Ink—the primary black, made from soot and oil and the crushed bones of cartographers past.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The memory Kael lost from the inking was something small, possibly a forgotten lunch or the color of a shirt three years ago.",
+   "quote": "\"A shortcut across the courtyard is hardly a grand kingdom. It likely took a trivial afternoon. A forgotten lunch. The color of a shirt you wore three years ago.\"",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The Seven masters met that morning and consider Kael ready for more responsibility.",
+   "quote": "\"The Guild is pleased with your progress. The Seven met this morning. They feel you are ready for more responsibility.\"",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Master Varek needs his stocks of parchment replenished from the docks.",
+   "quote": "\"Master Varek needs his stocks of parchment replenished from the docks. Take this, buy the best calfskin.\"",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Ilse gives Kael a small velvet pouch containing coins.",
+   "quote": "She reached into her robe and pulled out a small velvet pouch. ... He caught it. The clink of coins was heavy and reassuring.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Kael has never ridden a horse and travels on foot or by boat (reinforced by earlier fact, but restated in chapter as he leaves on foot).",
+   "quote": "He grabbed his list of supplies and headed for the door, leaving the freshly drawn archway humming softly in the center of the room.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Master Varek required calfskin treated with a specific mixture of vinegar and ash.",
+   "quote": "He reached the tannery district, where the air grew thick and foul. Master Varek, one of the Seven, required calfskin treated with a specific mixture of vinegar and ash to preserve his spellwork.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The tanner is a man whose arms are stained up to the elbows in dark dye.",
+   "quote": "The tanner, a man whose arms were stained up to the elbows in dark dye, leered at him from behind a stall.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The Master Vault is a small circular chamber spell‑locked to the palm prints of the Masters.",
+   "quote": "The Vault was a small, circular chamber at the very heart of the Guild, accessible only through a heavy iron door spell‑locked to the palm prints of the Masters.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The Vault houses charts of the shifting dunes of the Saltmarsh and the unstable passes of the Teeth.",
+   "quote": "It housed the charts of the dangerous places: the shifting dunes of the Saltmarsh, the unstable passes of the Teeth, the maps of lands that had been inked out of existence.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The Vault Charter is a map of the Vault itself, showing the Guild’s defenses and hidden pathways between the Seven towers.",
+   "quote": "Lying there, unrolled, was the Vault Charter. It was a map of the Vault itself, a schematic of the Guild’s defenses and the hidden pathways between the Seven towers.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "A fresh wet ink handprint stains the central compass rose on the Vault Charter.",
+   "quote": "A handprint of fresh, wet ink marred the creamy vellum of the map, staining the central compass rose.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Master Elara is a master with a voice like cracking ice.",
+   "quote": "Master Elara, a woman with a voice like cracking ice, stepped forward.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Kael slammed the scriptorium door shut; the latch is old, stiff, and won’t catch.",
+   "quote": "He threw himself through the doorway and slammed it shut, fumbling with the latch. It was old and stiff; it wouldn't catch.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The Door Kael inked earlier hums with a low resonant energy.",
+   "quote": "The Door he had drawn earlier—that archway of stone leading to the gardens—hummed with a low, resonant energy.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The drafting table dominates the center of the scriptorium.",
+   "quote": "The drafting table dominated the center.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "A low stone perimeter wall overlooks jagged rocks and the roiling Ashen Sea.",
+   "quote": "He reached the perimeter wall, a low stone barrier overlooking the jagged rocks and the roiling Ashen Sea.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Kael’s brass compass points back toward the Guild building as he runs.",
+   "quote": "The compass beat against his hip with every stride, pointing back toward the building he was fleeing, a constant needle pulling at the knot of panic in his chest.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "The Saltmarsh mud can hold a person's weight or suck a boot down past the ankle.",
+   "quote": "Sometimes it held his weight; sometimes it sucked his boot down past the ankle, requiring a desperate, sucking wrench to free himself.",
+   "ch": 4,
+   "id": "E25"
+  },
+  {
+   "fact": "Reeds grow in darker patches forming a thick mat that can be walked on.",
+   "quote": "\"See the darker patches? That’s where the reeds are thick. They weave a mat. It’s the only thing that walks here.\"",
+   "ch": 4,
+   "id": "E26"
+  },
+  {
+   "fact": "Pilot the crow can sleep on Tamsin’s shoulder.",
+   "quote": "Pilot, the crow, had stopped his scolding. He rode on Tamsin’s shoulder now, his head tucked under a wing, asleep despite the jolting rhythm of their march.",
+   "ch": 4,
+   "id": "E27"
+  },
+  {
+   "fact": "Marsh magnetic fields cause the brass compass needle to tremble erratically.",
+   "quote": "The needle, usually so steady, was trembling erratically. The magnetic fields of the marsh were chaotic, interfering with its magic.",
+   "ch": 4,
+   "id": "E28"
+  },
+  {
+   "fact": "Tamsin uses a filtration siphon made from a reed and a bladder‑like bag to obtain fresh water.",
+   "quote": "\"She thrust the reed deep into the mud, working it until it hit a hard layer. Then she pulled a small, bladder-like bag from her pack. She fitted it over the end of the reed and pumped a handle. A moment later, a stream of clear water trickled out. 'Filtration siphon,' she explained.\"",
+   "ch": 4,
+   "id": "E29"
+  },
+  {
+   "fact": "The Teeth are visible on the horizon to the east, described as jagged granite peaks with snow‑capped tips.",
+   "quote": "\"Look up,\" Tamsin said, pointing east. ... Looming on the horizon, far in the distance, were the Teeth. They were a jagged wall of granite peaks, their tips capped with snow even in the summer.",
+   "ch": 4,
+   "id": "E30"
+  },
+  {
+   "fact": "The Hollow King’s riders ride horses that run until their hearts burst, then they take new ones.",
+   "quote": "\"The Hollow King’s riders are just ... extensions of his will. They run until their horses' hearts burst, then they take new ones.\"",
+   "ch": 4,
+   "id": "E31"
+  },
+  {
+   "fact": "A skray, a giant scavenger bird, can be ridden by a rider in black leather and can attack from the air.",
+   "quote": "It was a skray, a giant scavenger bird native to the mountains... strapped to its back was a small saddle. A rider, hunched and armored in black leather, crouched on its neck.",
+   "ch": 4,
+   "id": "E32"
+  },
+  {
+   "fact": "Kael’s mother gave him the brass compass before she died; her hands smelled of lemons.",
+   "quote": "\"She gave me the compass before she died. I remember her hands. They were warm, and they smelled of lemons.\"",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "The road west winds into foothills.",
+   "quote": "The road west wound into the foothills like a scar on the landscape.",
+   "ch": 5,
+   "id": "E34"
+  },
+  {
+   "fact": "The Teeth are nearby, described as sentinels.",
+   "quote": "The trees here—the sentinels of the Teeth—were gnarled things, their branches twisted into shapes that looked like pleading hands.",
+   "ch": 5,
+   "id": "E35"
+  },
+  {
+   "fact": "The attackers are riders of the Hollow King.",
+   "quote": "They were riders of the Hollow King.",
+   "ch": 5,
+   "id": "E36"
+  },
+  {
+   "fact": "The riders wear blackened steel armor with writhing geometric patterns.",
+   "quote": "They wore armor of blackened steel, etched with geometric patterns that seemed to writhe in the fading light.",
+   "ch": 5,
+   "id": "E37"
+  },
+  {
+   "fact": "Their lances are tipped with glass‑like crystals that pulse sickly green.",
+   "quote": "They carried lances tipped with a glass‑like crystal that pulsed with a faint, sickly green light.",
+   "ch": 5,
+   "id": "E38"
+  },
+  {
+   "fact": "One rider’s helmet speaks with a rasping voice demanding the apprentice.",
+   "quote": "\"Find,\" a voice rasped. It didn't come from the rider, but from the helmet itself, amplified and distorted, sounding like stones grinding together.",
+   "ch": 5,
+   "id": "E39"
+  },
+  {
+   "fact": "Master Ilse Varga appears in blue robes and wields a dark mahogany staff with silver symbols.",
+   "quote": "From the ridge above the ravine, a figure in blue robes leaped down... coming up with a staff of dark mahogany in her hands. The wood was carved with symbols that glowed with a silver light.",
+   "ch": 5,
+   "id": "E40"
+  },
+  {
+   "fact": "Ilse Varga is killed by a black glass sword.",
+   "quote": "The blade pierced her defenses.",
+   "ch": 5,
+   "id": "E41"
+  },
+  {
+   "fact": "Tamsin has a bleeding cut on her forehead.",
+   "quote": "Tamsin was up, bleeding from a cut on her forehead, but she grabbed Kael’s arm.",
+   "ch": 5,
+   "id": "E42"
+  },
+  {
+   "fact": "Pilot the crow is on Tamsin’s shoulder during the chase.",
+   "quote": "Pilot descended from the sky, landing on her shoulder.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "The brass compass can spin aimlessly and fail to point to Veyra under magnetic upheaval.",
+   "quote": "The brass compass lay there, the needle spinning aimlessly in the magnetic upheaval of the battle.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "The High Pass contains a fifty‑foot gap that can be crossed by a bridge.",
+   "quote": "Across the gap, perhaps fifty feet away, the pass continued on the other side of a terrifying expanse of empty air.",
+   "ch": 6,
+   "id": "E45"
+  },
+  {
+   "fact": "The Hollow King’s riders ride horses that can find purchase on sheer rock.",
+   "quote": "Their horses found purchase on rocks that should have shattered their legs.",
+   "ch": 6,
+   "id": "E46"
+  },
+  {
+   "fact": "The riders’ crystal lances glow and are ready to fire.",
+   "quote": "Their crystal lances were already glowing, preparing to fire.",
+   "ch": 6,
+   "id": "E47"
+  },
+  {
+   "fact": "Pilot the crow can fly across the chasm and land on the far side.",
+   "quote": "Pilot launched himself from Tamsin’s shoulder, beating his wings frantically against the gale to reach the other side.",
+   "ch": 6,
+   "id": "E48"
+  },
+  {
+   "fact": "The newly created bridge looks ancient, carved by weather and time.",
+   "quote": "It looked ancient, carved by weather and time, solid and immovable.",
+   "ch": 6,
+   "id": "E49"
+  },
+  {
+   "fact": "A rider’s black glass sword can strike the bridge but does not destroy it.",
+   "quote": "The sword smashed into the granite where Kael had stood a second before... The bridge didn't crumble.",
+   "ch": 6,
+   "id": "E50"
+  },
+  {
+   "fact": "They have entered the region known as the Teeth.",
+   "quote": "We’re in the Teeth proper now.",
+   "ch": 6,
+   "id": "E51"
+  },
+  {
+   "fact": "The brass compass still points west toward Veyra after the bridge is made.",
+   "quote": "The needle spun lazily, then locked onto the west, toward Veyra.",
+   "ch": 6,
+   "id": "E52"
+  },
+  {
+   "fact": "Kael’s blind right eye sees nothing while his good eye sees.",
+   "quote": "He looked at her with his good eye. The other one, the blind one, saw nothing.",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "The Hollow King’s riders continue to pursue across the newly created bridge.",
+   "quote": "The riders were recovering. They surged toward the bridge, their heavy boots crashing onto the new stone.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "The Teeth are described as a jagged landscape of granite and ice, ancient and cruel.",
+   "quote": "The mountains called the Teeth did not care about Kael’s grief. They were indifferent, ancient, and cruel, a jagged landscape of granite and ice...",
+   "ch": 7,
+   "id": "E55"
+  },
+  {
+   "fact": "The wind in the Teeth is a constant high‑pitched whistle that makes conversation impossible.",
+   "quote": "The wind here didn't howl; it screamed, a constant, high-pitched whistle that drilled into Kael’s ears and made conversation impossible.",
+   "ch": 7,
+   "id": "E56"
+  },
+  {
+   "fact": "Kael can no longer picture his mother’s face; the memory is completely blank.",
+   "quote": "The memory of his mother’s face was gone. It wasn’t just fuzzy; it was a blank wall.",
+   "ch": 7,
+   "id": "E57"
+  },
+  {
+   "fact": "Tamsin has a cut on her cheek from the rockfall, described as a thin line of red.",
+   "quote": "She had a cut on her cheek from the rockfall, a thin line of red that stood out against her skin.",
+   "ch": 7,
+   "id": "E58"
+  },
+  {
+   "fact": "The next day’s climb will go through a series of switchbacks called the Widow’s Stair.",
+   "quote": "The pass narrows into a series of switchbacks called the Widow’s Stair.",
+   "ch": 7,
+   "id": "E59"
+  },
+  {
+   "fact": "A fissure called the Breach (a narrow chimney) opens after a slab of rock falls.",
+   "quote": "The rockfall had opened a fissure in the cliff face above them, a dark, jagged crack... a narrow chimney, barely wide enough for a man's shoulders.",
+   "ch": 7,
+   "id": "E60"
+  },
+  {
+   "fact": "The Hollow King’s magic struggles within the Teeth.",
+   "quote": "\"The Hollow King’s magic... it struggles here. The mountains are old. Older than maps. Older than ink.\"",
+   "ch": 7,
+   "id": "E61"
+  },
+  {
+   "fact": "The Hollow King wants the Vault map/Charter to gain power over Veyra.",
+   "quote": "\"Maybe he doesn't want the map for directions. Maybe he wants it for power... If he gets the Vault Charter... he could rewrite Veyra.\"",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "The riders of the Hollow King are still pursuing Kael and Tamsin.",
+   "quote": "\"The riders,\" Kael repeated. \"Do you think they're still following?\" \"They don't stop,\" Tamsin said.",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "Kael keeps the brass compass closed and does not look at it.",
+   "quote": "She reached out and touched the brass compass that sat on the rock beside Kael. It was closed, the latch cold.",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "The sunrise sky is described as \"the color of a fresh bruise.\"",
+   "quote": "The next morning, the sky was the color of a fresh bruise.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Tamsin admits she is a smuggler and mercenary working for profit and the secrets in Kael’s head.",
+   "quote": "\"She was a smuggler. A mercenary. She had admitted she was doing this for profit, for the secrets in his head.\"",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "Kael and Tamsin had been walking for two days since the Breach.",
+   "quote": "They had been walking for two days since the Breach, speaking little.",
+   "ch": 8,
+   "id": "E67"
+  },
+  {
+   "fact": "They rested in a clearing dominated by the skeletal remains of a giant tree with lightning‑blasted branches.",
+   "quote": "They stopped in a clearing dominated by the skeletal remains of a giant tree, its lightning‑blasted branches reaching toward the grey sky like begging fingers.",
+   "ch": 8,
+   "id": "E68"
+  },
+  {
+   "fact": "Pilot the crow pecked at a beetle in the bark of the giant tree.",
+   "quote": "Pilot hopped from Tamsin’s shoulder to the ground, pecking at a beetle in the bark.",
+   "ch": 8,
+   "id": "E69"
+  },
+  {
+   "fact": "Tamsin carried a stoppered vial of black fluid that was Kael’s ink.",
+   "quote": "She reached into her pocket and pulled out a small, stoppered vial of black fluid. It wasn't her ink; it was *his* ink.",
+   "ch": 8,
+   "id": "E70"
+  },
+  {
+   "fact": "The riders who ambushed them had blue‑burning eyes.",
+   "quote": "They moved without sound, their blue‑burning eyes fixed on Kael.",
+   "ch": 8,
+   "id": "E71"
+  },
+  {
+   "fact": "Three riders entered the clearing.",
+   "quote": "And then, from the shadows of the trees behind him, three riders stepped into the clearing.",
+   "ch": 8,
+   "id": "E72"
+  },
+  {
+   "fact": "The riders delivered a small leather pouch of gold to Tamsin as payment.",
+   "quote": "It reached into a saddlebag and produced a small, leather pouch. It tossed the pouch to Tamsin.",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "After the betrayal, Tamsin walked away heading west.",
+   "quote": "She turned her back on him, turned her back on the riders, and walked off into the forest in the opposite direction, heading west.",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "The Hollow King wants the Vault Charter and the boy who carries its secret.",
+   "quote": "He wants the Vault Charter. He wants the boy who carries its secret.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "Kael was thrown onto the back of a horse and taken toward the Teeth.",
+   "quote": "They lifted him up, throwing him over the back of a horse like a sack of grain.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "The riders' arrival was announced by a distinct metallic chime of armor.",
+   "quote": "It wasn't the crack of a branch, or the rustle of leaves. It was the distinct, metallic chime of armor.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "The brass compass continued to pull toward Veyra, described as a painful anchor.",
+   "quote": "He could only feel the brass compass digging into his hip, a terrible, painful anchor that still pulled toward a home that didn't want him.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "Kael is imprisoned in a mountain dungeon cell made of living rock with a shimmering energy curtain barrier.",
+   "quote": "He had been thrown into a cell carved from the living rock of the mountain. There were no bars, only a shimmering curtain of energy that hummed with a low, sickly violet light.",
+   "ch": 9,
+   "id": "E79"
+  },
+  {
+   "fact": "The cell is roughly ten paces square, with smooth polished granite walls that look like black glass.",
+   "quote": "The cell was small, perhaps ten paces square. The walls were smooth, polished granite that gleamed like black glass.",
+   "ch": 9,
+   "id": "E80"
+  },
+  {
+   "fact": "Kael's clothing in the cell consists of a canvas apron stained with ink and mud, torn trousers, and a thin coat.",
+   "quote": "He was still wearing the same clothes he had fled Veyra in—the canvas apron stained with ink and mud, the torn trousers, the coat that was too thin for the mountain air.",
+   "ch": 9,
+   "id": "E81"
+  },
+  {
+   "fact": "Kael's ink bottle, vellum, and quill are missing from his pockets.",
+   "quote": "The ink bottle was gone. The vellum was gone. The quill was gone.",
+   "ch": 9,
+   "id": "E82"
+  },
+  {
+   "fact": "A Servant in grey robes appears, offering a bowl of thin stew, a hunk of dark bread, and a cup of water.",
+   "quote": "\"Meal time,\" the man said. ... There was a bowl of thin stew, a hunk of dark bread, and a cup of water.",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "The Servant identifies himself as a Servant of the Hollow King and says the King provides all the maps.",
+   "quote": "\"I am a Servant,\" the man replied. ... \"The King provides all the maps.\"",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "Kael discovers his brass compass hidden in an inner pocket of his canvas apron.",
+   "quote": "His fingers closed around a heavy, brass disk. ... The compass.",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "The compass needle points down, then east, then forward, and later toward a wall, rather than toward Veyra.",
+   "quote": "The needle pointed straight down. ... pointing toward the smooth rock of the eastern wall. ... It wasn't pointing down anymore. It was pointing forward.",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The King claims to have drawn the Teeth, the Ashen Sea, and the Saltmarsh through his inking.",
+   "quote": "\"I have drawn the Teeth, the Ashen Sea, the Saltmarsh. I have remade the world in the image of my will.\"",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "The King wants the Vault map to rearrange the Guild and erase the Seven masters.",
+   "quote": "\"I will erase the Seven. I will erase the price of ink. And I will fill the reservoir with your memories.\"",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Kael creates a blood‑ink line on the obsidian floor, opening a fissure that allows him to escape the cavern.",
+   "quote": "He slashed the stone across his palm. ... He drew a line. ... *Open.* The obsidian cracked. A roar of wind sucked through the fissure... He fell into the dark, guided only by the brass compass.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "The Hollow King resides in a cavern called the Court of Remembrance with a polished black obsidian floor and a ceiling glowing with violet veins.",
+   "quote": "\"He was lying on a floor of polished black obsidian that stretched out into infinity, reflecting a ceiling that glowed with veins of violet light.\"",
+   "ch": 10,
+   "id": "E90"
+  },
+  {
+   "fact": "The Hollow King appears as a tall man wearing silver and white robes, with hair the color of starlight and pale, clear-sky eyes.",
+   "quote": "\"He was tall, robes of silver and white hanging loosely... His hair was the color of starlight... a young face, unlined, pale as milk, with eyes the color of a clear summer sky.\"",
+   "ch": 10,
+   "id": "E91"
+  },
+  {
+   "fact": "The Hollow King is described as the rider of the skray and the master of the faceless soldiers.",
+   "quote": "\"the rider of the skray, the master of the faceless soldiers, the man who had spent his entire mind to remake the world.\"",
+   "ch": 10,
+   "id": "E92"
+  },
+  {
+   "fact": "The Hollow King claims to have drawn the Teeth, the Ashen Sea, the clouds, the winds, and the tides.",
+   "quote": "\"I drew the Teeth from the mud. I carved the Ashen Sea from the bedrock. I inked the clouds and the winds and the tides.\"",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "The Hollow King wants the Vault Charter and intends to erase the Seven Masters who hoard ink.",
+   "quote": "\"I have been told you also carry a map. The Vault Charter. ... I can erase the Guild’s towers. I can erase the Seven Masters who hoard the ink.\"",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "The Hollow King wants Kael's brass compass to anchor the Vault map remotely and use it to remake Veyra.",
+   "quote": "\"A trinket that points to Veyra... It is a lodestone of the old magic, a tether to the place where the price of ink is calculated... Give it to me. With the compass, I can anchor the Vault map remotely.\"",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "The Hollow King can float just above the obsidian floor, leaving no footprints.",
+   "quote": "\"His feet didn't seem to touch the ground; he skimmed just above the obsidian, leaving no footprints.\"",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Three riders materialize in the cavern, each wielding black glass swords that hum.",
+   "quote": "\"From the shadows at the edges of the room, the riders emerged. Three of them, stepping out of nothing, their black glass swords humming in their hands.\"",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "When Kael spins the compass, it initially whirls wildly but then snaps to point west toward Veyra.",
+   "quote": "\"The needle spun wildly, confused by the magnetic chaos of the Court, then snapped to the west. Toward Veyra.\"",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Kael draws a line of his own blood on the obsidian floor, creating a fissure that shatters the stone.",
+   "quote": "\"He pressed his bleeding finger to the obsidian... He drew the line he had seen in the fissure. He drew a crack in the world... The floor didn't dissolve; it shattered.\"",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "The fissure releases a powerful wind that throws the riders off balance.",
+   "quote": "\"A roar of wind, sucked up from the depths of the mountain, erupted from the crack... The riders staggered, thrown off balance by the turbulence.\"",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "After the fissure, the obsidian floor seals itself with a sound like a slamming book.",
+   "quote": "\"The obsidian split... The obsidian sealed itself with a sound like a slamming book, and Kael was falling alone into the dark.\"",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "The compass needle, after being checked, points forward toward the disturbance rather than west or down.",
+   "quote": "It didn't point west. It didn't point down. It pointed forward.",
+   "ch": 11,
+   "id": "E102"
+  },
+  {
+   "fact": "The tunnel leads to the western face of the Teeth, high above the timberline.",
+   "quote": "He was standing on the western face of the Teeth, high above the timberline.",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "A stone archway, an ancient Cartographers' node, stands unsupported on the ledge.",
+   "quote": "The ledge ended abruptly at a stone archway, ancient and weathered, standing unsupported against the sky. It was a Gateway—one of the old Cartographers' nodes.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "The Hollow King appears alone at the archway, without his riders.",
+   "quote": "And standing beneath the archway was the Hollow King... He didn't have his riders. He was alone.",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "The Hollow King is described as smaller in this setting, wearing silver robes that snap in the gale.",
+   "quote": "The King stepped onto the ledge, his silver robes snapping in the gale.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The Hollow King wants Kael's compass to redraw the Guild, erase his crime, and give Kael a new life.",
+   "quote": "\"I want the reservoir. Give me the compass. Let me redraw the Guild. I will erase your crime. I will give you a life where the price is paid.\"",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "Kael uses the King's blood to ink ancient runes on the archway, creating a vortex of raw magic.",
+   "quote": "He grabbed the King’s wrist, where the blood was welling, and dragged it across the surface of the archway... The stone didn't glow; it screamed. A vortex of raw magic exploded outward.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "During his dissolution, the Hollow King recalls the sun and the sea.",
+   "quote": "\"No! I remember!\" the King wailed... \"I remember the sun! I remember the sea!\"",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "After the battle, the compass needle is still and points west toward Veyra.",
+   "quote": "He looked at the compass. The needle was still. He looked out over the view of the world... He put the compass in his pocket.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "Kael has lost all his emotions—grief, anger, and the ability to cry—after sealing the Hollow King.",
+   "quote": "He touched his chest. The grief was gone. The anger was gone... He tried to cry. ... But the tears wouldn't come. His eyes were dry.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "The compass needle can point directly down at a specific location (the harbor district) instead of toward Veyra.",
+   "quote": "The needle was steady, unwavering, pointing directly down at the harbor district.",
+   "ch": 12,
+   "id": "E112"
+  },
+  {
+   "fact": "The city gates (iron portcullis) were down when Kael arrived at dusk.",
+   "quote": "It was dusk when he reached the city gates. The heavy iron portcullis was down, torches burning in the sconces above the archway.",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "The guards at the gate wear the livery of the Justicar and carry halberds.",
+   "quote": "The guards, men in the livery of the Justicar, stood with halberds crossed, looking bored and cold.",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "The Cartographers' Guild entrance doors were barred.",
+   "quote": "The heavy oak doors at the entrance were barred.",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "A hidden catch in the Guild masonry opens a small door when the correct pressure points are known.",
+   "quote": "Kael found the hidden catch in the masonry—a simple mechanism that relied on knowing the exact pressure points of the stone. It clicked, and a small door swung open.",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "All seven Masters (including Elara and Varek) were present in the council chamber when Kael entered.",
+   "quote": "The seven Masters were seated around the great table. Master Elara, Master Varek, and the others looked up as Kael entered.",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "The Hollow King is dead and can no longer threaten the world.",
+   "quote": "\"The Hollow King is dead,\" Kael said.",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "Kael possesses a map of the Teeth that now shows a dark, jagged figure in the center of the range.",
+   "quote": "In the center of the mountain range, where the pass should have been, was a new mark. A dark, jagged shape drawn in shadowy lines that seemed to absorb the candlelight.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "When Kael looks at the compass on the balcony, the needle points to the Guild (the stone beneath his feet).",
+   "quote": "He took out the compass one last time. He flicked the latch. The needle pointed to the Guild. To the stone beneath his feet.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Kael drops the compass; it lands with a sharp *clink* and stays still in the courtyard shadows.",
+   "quote": "He dropped the compass. It tumbled through the air, catching the starlight, a spinning brass coin of memory and direction. It hit the stones of the courtyard below with a sharp *clink*, bounced once, and lay still in the shadows.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "Kael still possesses his ink after all events.",
+   "quote": "He still had the ink.",
+   "ch": 12,
+   "id": "E122"
+  }
+ ],
+ "done": true
+}

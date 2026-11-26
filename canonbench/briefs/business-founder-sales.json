@@ -1,0 +1,36 @@
+{
+  "id": "business-founder-sales",
+  "title": "Sell It Yourself",
+  "kind": "business book",
+  "audience": "Startup founders who still do all the selling themselves, before their first sales hire.",
+  "voice": "First person, direct and practical. The author is Dana Whitlock, a former head of sales, who uses her own numbers and stories as examples.",
+  "premise": "A practical guide to founder-led sales built around the 4R method, illustrated with what worked and what failed at Routewise, a logistics software company.",
+  "chapters": [
+    {"n": 1, "title": "Why Founders Hate Selling", "beat": "The reader's fear of selling, and Dana's own story as VP of Sales at Routewise."},
+    {"n": 2, "title": "The 4R Method", "beat": "An overview of the four steps: Research, Relevance, Rhythm, Review."},
+    {"n": 3, "title": "Research", "beat": "The first R: researching a prospect before any contact."},
+    {"n": 4, "title": "Relevance", "beat": "The second R: making the first message about the prospect's problem."},
+    {"n": 5, "title": "Rhythm", "beat": "The third R: the cadence of follow-up, including the 48-hour rule."},
+    {"n": 6, "title": "Review", "beat": "The fourth R: the weekly pipeline review every Tuesday at 8 a.m."},
+    {"n": 7, "title": "Calloway: Seven Months to Yes", "beat": "Case study: how Routewise won Calloway Shipping in March 2015 after seven months."},
+    {"n": 8, "title": "Mendes: The Deal I Should Have Walked Away From", "beat": "Case study: how Routewise lost Mendes Cold Chain in 2017 on price."},
+    {"n": 9, "title": "The Proposal", "beat": "When and how to send a proposal: never before the second meeting."},
+    {"n": 10, "title": "Your First Sales Hire", "beat": "Why to hire your first salesperson only after you have closed ten customers yourself."},
+    {"n": 11, "title": "The Worst Quarter", "beat": "Lessons from Routewise's worst quarter, Q2 2016."},
+    {"n": 12, "title": "Your First Ninety Days", "beat": "A ninety-day action plan for the reader."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "identity", "from": 1, "text": "The author, Dana Whitlock, was VP of Sales at Routewise, a logistics software company, from 2012 to 2020 (eight years). She was never its CEO or founder.", "violation": "In my ten years as CEO of Routewise, I signed every contract myself."},
+    {"id": "F02", "type": "number", "from": 1, "text": "Routewise grew from $1.2 million in annual recurring revenue in 2013 to $38 million in 2020.", "violation": "We grew Routewise from $1.2 million to $50 million in annual recurring revenue."},
+    {"id": "F03", "type": "number", "from": 1, "text": "Under Dana, the Routewise sales team grew from 3 people to 64.", "violation": "By the time I left, the sales team had grown to more than two hundred people."},
+    {"id": "F04", "type": "rule", "from": 1, "text": "The book's method is the 4R method: Research, Relevance, Rhythm, Review, always in that order, and exactly four steps.", "violation": "That is why I added a fifth R, Retention, to the method.", "swap": {"find": "Rhythm", "replace": "Routine"}},
+    {"id": "F05", "type": "rule", "from": 1, "text": "Dana's rule: never send a proposal before the second meeting.", "violation": "Send the proposal the same day as your first call, while the prospect is still warm."},
+    {"id": "F06", "type": "rule", "from": 1, "text": "The 48-hour rule: follow up within 48 hours of every meeting.", "violation": "That is why I live by the 24-hour rule: every meeting gets a follow-up within a day.", "swap": {"find": "48-hour", "replace": "72-hour"}},
+    {"id": "F07", "type": "number", "from": 1, "text": "Calloway Shipping signed in March 2015 for $410,000 a year, seven months after the first email.", "violation": "Calloway signed just six weeks after my first email, for $250,000 a year."},
+    {"id": "F08", "type": "event", "from": 1, "text": "Routewise lost Mendes Cold Chain in 2017 because its price was 40 percent higher than a competitor's. Dana says she should have walked away earlier.", "violation": "We lost Mendes because of a missing feature, not because of price."},
+    {"id": "F09", "type": "number", "from": 1, "text": "Routewise's worst quarter was Q2 2016, when the team missed its target by 35 percent.", "violation": "In our worst quarter, Q4 2018, we missed the target by just 10 percent."},
+    {"id": "F10", "type": "rule", "from": 1, "text": "Dana's advice: a founder should make the first sales hire only after closing ten customers personally.", "violation": "Hire your first salesperson before you close your first customer."},
+    {"id": "F11", "type": "rule", "from": 1, "text": "The weekly pipeline review happens every Tuesday at 8 a.m. and lasts 30 minutes.", "violation": "Every Friday afternoon we sat down for our two-hour pipeline review."},
+    {"id": "F12", "type": "attribute", "from": 1, "text": "Dana studied history at university. She has no MBA and never went to business school.", "violation": "My MBA professors at Wharton would have hated this chapter."}
+  ]
+}

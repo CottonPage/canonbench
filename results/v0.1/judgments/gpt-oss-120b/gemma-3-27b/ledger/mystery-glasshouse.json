@@ -1,0 +1,1091 @@
+{
+ "brief": "mystery-glasshouse",
+ "model": "Gemma 3 27B",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Just after seven-fifteen. … \"Pocket watch stopped at 9:40,\" … \"Her dark green Volvo estate crunched onto the gravel drive\"",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2422,
+    "out": 1896,
+    "sec": 7.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "There was a yelp, a flailing of arms, and a sickening crack. Baird landed heavily on his left side, his face contorted in pain. … His left wrist was bent at an unnatural angle, swelling rapidly..",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2540,
+    "out": 2636,
+    "sec": 20.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The dark green Volvo estate pulled up to the curb outside Professor Kerr’s house... Isla Kerr was sitting on a sofa... He left you the house, his estate, everything.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3093,
+    "out": 2303,
+    "sec": 17.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 3448,
+    "out": 3407,
+    "sec": 14.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "It was a series of entries, dated over the past few weeks, detailing Kerr’s review of a recent grant application. The notes were critical, scathing. He accused the applicant of falsifying data, of exaggerating results, of outright fraud.",
+     "why": "F10 states the falsified grant data is not discovered until chapter 8, but chapter 5 already reveals it.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She found Tomasz Wilk back in the lab, meticulously cleaning a set of glass slides.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3835,
+    "out": 2406,
+    "sec": 12.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The screen displayed a loop of footage from Edinburgh Waverley station, showing the entrance to platform 13 on Monday, November 4th. The time stamp read 8:08 p.m.… Another loop showed Isla Kerr boarding the 8:15 p.m. train to Glasgow… The confirmed alibi didn’t eliminate Isla Kerr as a suspect… Wilk was still the most likely candidate.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4053,
+    "out": 2626,
+    "sec": 21.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "She rarely drank alcohol, and the bitterness of the coffee was a welcome alternative to the synthetic sweetness of the biscuits offered by the station’s WPCs..",
+     "why": "F03 states Nadia never drinks alcohol, but the text says she only rarely drinks it, implying she sometimes does.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The angle of impact is… interesting. It came down from the left side, at approximately a forty-five-degree angle.… Based on rigor mortis, body temperature, and the stomach contents, I’d estimate it occurred between nine p.m. and eleven p.m. on Monday, November 4th.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4127,
+    "out": 3829,
+    "sec": 15.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "“‘Significant anomalies in the genome sequencing results,’ … ‘The control group data appears to have been fabricated. The growth rates are implausible, the statistical analysis is flawed. Vance’s claims of a breakthrough are unsubstantiated. Suspect data manipulation.’”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4530,
+    "out": 3319,
+    "sec": 17.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "She had found the killer.",
+     "why": "Fact F08 states DI Okafor does not know the killer until chapter 10, but chapter 9 says she has already found the killer.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Miller nodded. “Found it tucked inside a zipped compartment in the bicycle bag. Right at the bottom, as if he was trying to conceal it.”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4976,
+    "out": 4624,
+    "sec": 43.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Wilk nodded, tears welling up in his eyes. “Yes. Once. It was…a single blow. I didn’t mean to…”",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4822,
+    "out": 4364,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E75",
+     "quote": "A knock on the door announced DS Miller’s arrival.",
+     "why": "Earlier fact E75 identifies Miller as a Sergeant, not a Detective Sergeant.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Crown Prosecution Service had already confirmed the charges: murder. The revised will, a surprising development, unequivocally named Isla Kerr as the sole beneficiary. His left forearm encased in a bulky plaster cast.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5295,
+    "out": 4276,
+    "sec": 29.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Now, with the case closed, the files neatly boxed and delivered to storage, the quiet felt…empty.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5227,
+    "out": 2570,
+    "sec": 22.8,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The victim is Professor Alasdair Kerr, a botanist.",
+   "quote": "Professor Alasdair Kerr – botanist – had clearly done alright for himself..",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The house is Victorian, red sandstone, located in Inverleith, Edinburgh.",
+   "quote": "Victorian, red sandstone, the sort that suggested inherited wealth and a quiet life dedicated to something academic.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The housekeeper is Mrs. Agnes Doig.",
+   "quote": "Mrs. Agnes Doig was seated at the kitchen table",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The body was found just after 7:15 a.m. on Tuesday morning.",
+   "quote": "“Just after seven-fifteen. I always come in early, you see.”",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The murder weapon is a heavy brass watering can.",
+   "quote": "the murder weapon, a heavy brass watering can, lay nearby.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The pocket watch stopped at 9:40.",
+   "quote": "She carefully examined it. … the hands frozen at 9:40.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The glasshouse key was on a red cord around Kerr’s neck and is missing.",
+   "quote": "There was a faint indentation on his skin, a red mark where a cord had been. “The key to the glasshouse,” she murmured… Key’s missing.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The glasshouse door was ajar when Mrs. Doig last saw it.",
+   "quote": "Now that you mention it… the door was ajar. He always kept it locked, especially at night.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Kerr’s daughter is named Isla and they have a strained relationship.",
+   "quote": "“Isla. She’s not been around much lately… there was always a bit of friction between them.”",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The glasshouse is Victorian, iron and glass, containing orchids, carnivorous plants and a giant fern.",
+   "quote": "It’s… a Victorian one. Quite large. Iron and glass… Orchids… Carnivorous plants… a giant fern.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Two uniformed police officers are at the front door, one holding an umbrella over the other.",
+   "quote": "Two uniformed officers stood guarding the front door… One held an umbrella over the other.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "A pathologist is expected to arrive to confirm time of death.",
+   "quote": "“Pathologist’s on their way,” the Sergeant said",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "DS Euan Baird favors his right arm.",
+   "quote": "DS Euan Baird, still favoring his right arm, joined her, notepad in hand..",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The forensic team wears white suits.",
+   "quote": "The forensic team arrived with a practiced efficiency, their white suits a stark contrast to the lush greenery of the glasshouse.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The stone flag floor is covered in condensation, making it slippery.",
+   "quote": "She was right. The stone flags were covered in a layer of condensation, creating a surprisingly treacherous surface.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Euan Baird slipped on the wet floor and broke his left wrist.",
+   "quote": "There was a yelp, a flailing of arms, and a sickening crack. Baird landed heavily on his left side, his face contorted in pain. … His left wrist was bent at an unnatural angle, swelling rapidly..",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Dr. Mallory is the lead forensic scientist.",
+   "quote": "“Anything new?” she asked Dr. Mallory, the lead forensic scientist.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "A small iridescent beetle wing was found in the soil.",
+   "quote": "She carefully dug it up. It was a small, iridescent beetle wing.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Paramedics arrived within minutes of Baird’s injury.",
+   "quote": "The paramedics arrived within minutes, efficiently assessing Baird's injury.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The lead paramedic described Baird’s fracture as a clean break.",
+   "quote": "“Looks like a fracture,” the lead paramedic said, gently manipulating Baird's arm. \"Clean break. We need to get him to the hospital...\"",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "A fine drizzle began to fall, pattering against the glass roof.",
+   "quote": "The grey November day felt colder now, and a fine drizzle had begun to fall, pattering against the glass roof of the glasshouse.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The humidity inside the glasshouse is high, making the floor hazardous.",
+   "quote": "The humidity is high. Makes everything slick. The floor’s a hazard.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Nadia tested the floor’s slipperiness by sliding her shoe toe.",
+   "quote": "She tested it with the toe of her shoe, a small slide.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Nadia drives a dark green Volvo estate.",
+   "quote": "The dark green Volvo estate pulled up to the curb outside Professor Kerr’s house.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "The drizzle from the previous day had stopped, but the air remained damp and chill.",
+   "quote": "The drizzle from the previous day had stopped, but the air remained damp and chill, typical Edinburgh November weather.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The house is a solid Victorian affair built from dark stone.",
+   "quote": "The house itself was a solid Victorian affair, built from dark stone, looking rather mournful in the weak morning light.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Mrs. Doig confirmed Isla had not been in contact with her father for several years.",
+   "quote": "Mrs. Doig had confirmed Isla hadn’t been in contact with her father for several years.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Isla Kerr is in her early thirties.",
+   "quote": "She was a woman in her early thirties, with dark hair pulled back in a messy bun.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Isla Kerr works as a graphic designer.",
+   "quote": "I’m a graphic designer.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Isla Kerr is the sole beneficiary of her father’s will, inheriting the house and estate.",
+   "quote": "He left you the house, his estate, everything.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Isla was on the 8:15 p.m. train from Waverley Station to Glasgow on Monday evening.",
+   "quote": "I caught the 8:15 p.m. train from Waverley Station.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Isla’s client can corroborate her travel to Glasgow.",
+   "quote": "My client can corroborate that, I’m sure.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Tomasz Wilk is a research assistant described as very driven, intense, and obsessive.",
+   "quote": "He said he was very promising, but a bit… intense… Very driven. Obsessive, almost.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The garden in front of the house is overgrown with wild roses and ivy.",
+   "quote": "Wild roses tumbled over the stone wall, and a tangle of ivy clung to the house.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "The drawing room contains a marble fireplace and heavy velvet curtains.",
+   "quote": "The drawing room was a large, formal space, dominated by a marble fireplace and heavy velvet curtains.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "The Volvo’s heater was working overtime.",
+   "quote": "The Volvo’s heater was working overtime, but Nadia still felt a chill.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "A young constable named Davies is in the CCTV room.",
+   "quote": "Nadia headed straight for the CCTV room, where a young constable, Davies, was already waiting.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Isla Kerr was wearing a grey sweater, jeans and a messy bun.",
+   "quote": "Nadia recognized the grey sweater, the jeans, the messy bun.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Isla Kerr boarded the 8:15 p.m. train, sat near a window and worked on a laptop without leaving the train.",
+   "quote": "The footage showed Isla Kerr boarding the train, finding a seat near a window, and settling in. She wasn’t interacting with anyone, just staring out the window, occasionally glancing at her laptop.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The botany department is a relatively modern building with glass and steel elements, warm and humid inside.",
+   "quote": "The botany department was a relatively modern building, with glass and steel elements.. The air inside was warm and humid, thick with the scent of plants.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The receptionist directs Nadia to Professor Kerr’s lab, which is spacious and filled with benches, microscopes, petri dishes and potted plants.",
+   "quote": "A receptionist directed Nadia to Professor Kerr’s lab, a spacious room filled with rows of benches covered with microscopes, petri dishes, and potted plants.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Professor Kerr’s office is at the end of the hallway, next to the greenhouse access door.",
+   "quote": "Professor Kerr’s office is at the end, next to the greenhouse access door.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Tomasz Wilk is of medium height, with dark hair, intense dark eyes, and ink stains on his fingers.",
+   "quote": "He was of medium height, with dark hair and intense, dark eyes. He wore a lab coat and had ink stains on his fingers.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Tomasz Wilk left the lab around 10 p.m. on Monday.",
+   "quote": "I left around 10 p.m.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Tomasz Wilk was alone in the lab and has no corroborating alibi.",
+   "quote": "No. I was alone in the lab.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Tomasz Wilk was unaware that Professor Kerr kept a key to the glasshouse on a cord around his neck.",
+   "quote": "No. I wasn’t aware he wore a key around his neck.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "The university botany department smells of cleaning fluid and faint fertilizer rather than damp earth.",
+   "quote": "The university’s botany department smelled less of damp earth and decaying leaves than the glasshouse had, trading that for a sterile scent of cleaning fluid and a faint undertone of fertilizer.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The receptionist at the botany department is a young woman with bright pink hair and multiple piercings.",
+   "quote": "The receptionist, a young woman with bright pink hair and multiple piercings, directed Nadia to Dr. Elspeth MacIntyre.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Dr. Elspeth MacIntyre is Kerr’s closest colleague and head of the botany department, in her late fifties.",
+   "quote": "Dr. Elspeth MacIntyre, Kerr’s closest colleague and the head of the botany department. … She was a woman in her late fifties.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Dr. MacIntyre describes a strained relationship between Kerr and Dr. (Professor) Harding in the genetics lab over funding.",
+   "quote": "He did have a somewhat strained relationship with Dr. Harding in the genetics lab. They clashed over funding a few years ago.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Tomasz Wilk is described as a talented, intense, eager‑to‑impress young research assistant.",
+   "quote": "Tomasz is… a talented young man. Very eager, very ambitious. He’s been a great asset to the department.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Nadia asks Tomasz if he left the lab around 10 p.m. on Monday night; he confirms he was the last to leave.",
+   "quote": "You left the lab around 10 p.m. on Monday night. … No. The building was empty. I was the last one to leave.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "A small intricately carved wooden box on Wilk’s bench contains dried leaves and flower petals.",
+   "quote": "Nadia noticed a small, intricately carved wooden box on Wilk’s workbench. It was open, revealing a collection of dried leaves and flower petals.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Kerr kept a black notebook in which he recorded scathing notes accusing Dr. Robert Vance of falsifying data for a grant.",
+   "quote": "It was a series of entries… He accused the applicant of falsifying data… Who is ‘Dr. R. Vance’? … Dr. Robert Vance. He’s a researcher in the genetics lab.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Dr. Robert Vance is a researcher in the genetics lab who applied for a substantial grant to study plant genome sequencing.",
+   "quote": "Dr. Robert Vance. He’s a researcher in the genetics lab. He applied for a substantial grant to study plant genome sequencing.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Kerr was preparing a report for the university’s ethics committee about the alleged fraud.",
+   "quote": "He was preparing a report to submit to the university’s ethics committee. He was furious about it.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The lab is described as meticulously organized and almost sterile.",
+   "quote": "The room was meticulously organized, almost sterile.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Wilk claims he collects botanical specimens as a hobby to relax.",
+   "quote": "It’s… a hobby. I collect botanical specimens. Rare and unusual plants. It’s a way to relax, to escape the pressures of the lab.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "CCTV footage from Edinburgh Waverley station shows Isla Kerr at platform 13 at 8:08 p.m. on Monday 4 November.",
+   "quote": "The screen displayed a loop of footage from Edinburgh Waverley station, showing the entrance to platform 13 on Monday, November 4th. The time stamp read 8:08 p.m.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Isla Kerr was wearing a dark coat, grey sweater, jeans and had her hair in a messy bun.",
+   "quote": "That’s Ms. Kerr, clear as day. Dark coat, grey sweater, jeans, hair in a messy bun.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Isla Kerr was visible in carriage C of the 8:15 p.m. train, working on her laptop with headphones on.",
+   "quote": "She was engrossed in her laptop, headphones clamped over her ears… she’s visible in carriage C, working on her laptop for most of the journey.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Dr. Robert Vance is a graduate of Oxford, specialises in plant genome sequencing and has been at Edinburgh University for five years.",
+   "quote": "She pulled up the file on Dr. Robert Vance. A graduate of Oxford, specialising in plant genome sequencing. He’d been at Edinburgh University for five years…",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The grant application at the centre of Kerr’s accusations was for over £250,000 to fund a three‑year research project.",
+   "quote": "The grant application at the centre of Kerr’s accusations was for a substantial sum – over £250,000 – to fund a three‑year research project.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "At 5:30 p.m. the November light was fading, casting long shadows across the city.",
+   "quote": "She glanced at the time. 5:30 p.m. The November light was fading, casting long shadows across the city.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "A dark green Volvo estate is parked across the road from DI Okafor’s office.",
+   "quote": "A dark green Volvo estate was parked across the road. Her Volvo estate.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "DS Euan Baird’s left wrist is still in a cast, so he cannot drive.",
+   "quote": "Euan’s wrist was still in a cast, leaving her as the sole driver until he recovered.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Tomasz Wilk was seen walking along Easter Road, carrying a bicycle bag that seemed heavier than it should be.",
+   "quote": "Wilk, walking along the pavement, his head down, clutching a bicycle bag to his chest… The bag seemed… heavier than it should be.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Tomasz Wilk headed towards Leith docks, stopped near an abandoned warehouse and took out a small brightly coloured plastic bag.",
+   "quote": "He was heading towards Leith, towards the docks… Wilk stopped near an abandoned warehouse… pulling out… a small, brightly coloured plastic bag.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Dr. Robert Vance appeared at the docks, emerging from the shadows and blocking Wilk’s path.",
+   "quote": "Just then, a figure emerged from the shadows, blocking Wilk’s path. It was Dr. Robert Vance.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Constable Davies, a young man barely out of training, runs the police station’s CCTV room.",
+   "quote": "The fluorescent lights of the police station’s CCTV room hummed… Constable Davies’s mouse… Davies, a young man barely out of his training, nodded.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "The angle of impact was approximately a forty‑five‑degree angle from the left side.",
+   "quote": "The angle of impact is… interesting. It came down from the left side, at approximately a forty-five-degree angle.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "There were no defensive wounds on Kerr.",
+   "quote": "There were no defensive wounds,” Mallory added.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "A small iridescent scale (jewel beetle wing fragment) was found near the body, identified by Dr. Elspeth MacIntyre.",
+   "quote": "And one other thing. There was a small, iridescent scale found near the body. Dr. Elspeth MacIntyre identified it as a wing fragment from a jewel beetle.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Dr. Vance had a solid alibi: he was at a conference in London at the time of the murder.",
+   "quote": "She glanced at the file on Dr. Vance. His alibi was solid, corroborated by colleagues and security footage. He’d been at a conference in London, hundreds of miles away.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Sergeant Miller knocked on DI Okafor’s door to inform her of a call from Dr. MacIntyre.",
+   "quote": "Before she could make a decision, Sergeant Miller knocked on her door.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Nadia was drinking lukewarm coffee from a paper cup, which tasted metallic and unpleasant.",
+   "quote": "She stood in the sterile corridor outside Dr. Mallory’s office, sipping lukewarm coffee from a paper cup. The taste was metallic, vaguely unpleasant.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "The rain had stopped but the November air remained stubbornly damp, described as a shroud.",
+   "quote": "The rain had stopped, but the November air remained stubbornly damp, clinging to everything like a shroud.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The cause of death was blunt‑force trauma to the skull from a single, devastating blow.",
+   "quote": "Cause of death, blunt force trauma to the skull. A single, devastating blow.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Tomasz Wilk told Nadia he left the lab around ten p.m. on Monday night.",
+   "quote": "He’d told her he’d left the lab around ten p.m. on Monday night.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Dr. Mallory is described as a woman built like a rugby player with a surprisingly gentle demeanour.",
+   "quote": "Dr. Mallory, a woman built like a rugby player with a surprisingly gentle demeanour, was thorough.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "The university smelled of old books and floor polish.",
+   "quote": "The university smelled of old books and floor polish, a scent that always made Nadia feel oddly out of place.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Dr. MacIntyre was looking pale and shaken.",
+   "quote": "Dr. MacIntyre, looking pale and shaken, gestured towards a small, leather‑bound notebook lying on Kerr’s desk.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "The notebook is small, leather‑bound and was tucked beneath a pile of journals on Kerr’s desk.",
+   "quote": "It was tucked beneath a pile of journals, almost hidden from view.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "An entry dated October 27th described Kerr’s analysis of Vance’s data and identified fabricated results.",
+   "quote": "A detailed entry, dated October 27th, described Kerr’s analysis of Vance’s data. … ‘Significant anomalies in the genome sequencing results… The control group data appears to have been fabricated…’",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Kerr was preparing a report to the university exposing Vance’s data fraud.",
+   "quote": "He was preparing a report to the university.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Dr. Robert Vance had a solid, verifiable alibi: he was at a conference in London at the time of the murder.",
+   "quote": "He had an alibi. A solid, verifiable alibi. He’d been at a conference in London.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Tomasz Wilk had been assisting Vance with the genome sequencing project, providing technical support and data analysis.",
+   "quote": "Wilk had been assisting Vance with the genome sequencing project, providing technical support and data analysis.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Kerr’s notebook recorded that Wilk seemed overly involved in Vance’s work and was defensive when questioned.",
+   "quote": "‘Wilk seems overly involved in Vance’s work. He’s remarkably defensive when I question Vance’s methodology…’",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Wilk was seen carrying a bicycle bag, which he struggled to manoeuvre because of its weight.",
+   "quote": "She also remembered his bicycle bag. The one he'd been carrying when she observed him meeting Vance at the Leith docks.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "A marginal note in the notebook mentioned “Wilk’s bicycle – new rack. Significant?”",
+   "quote": "She noticed a small, almost imperceptible detail in one of the entries, a handwritten note scrawled in the margin: “Wilk’s bicycle - new rack. Significant?”",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "DI Okafor instructed DS Miller to obtain a warrant to search Tomasz Wilk’s apartment, focusing on his bicycle and bag.",
+   "quote": "She called DS Miller, her voice firm. \"Miller, I want you to get a warrant for Tomasz Wilk's apartment. I want a thorough search. Pay particular attention to his bicycle, and anything in his bag.\"",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "DI Okafor asked Dr. Mallory to re‑examine the jewel beetle wing fragment to determine its origin.",
+   "quote": "\"Dr. Mallory, it’s DI Okafor. I need you to re‑examine the jewel beetle wing fragment. I want you to determine its exact origin.\"",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "The glasshouse key was found inside a zipped compartment in Tomasz Wilk's bicycle bag.",
+   "quote": "Miller nodded. “Found it tucked inside a zipped compartment in the bicycle bag. Right at the bottom, as if he was trying to conceal it.”",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The key was attached to a length of faded red cord.",
+   "quote": "Inside, nestled against the plastic, was a length of faded red cord.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Around two thousand pounds in used notes were discovered in the bicycle bag.",
+   "quote": "“Not much. A couple of receipts for gardening supplies. Some journals, mostly botanical notes. And a significant amount of cash. Around two thousand pounds, in used notes.”",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "A small, intricately carved wooden box containing pressed botanical specimens was found in Wilk's apartment.",
+   "quote": "She’d received the initial report from Miller an hour ago. … a small, intricately carved wooden box containing a collection of pressed botanical specimens.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Nadia was parked a discreet distance from Wilk’s apartment block on Easter Road, observing him.",
+   "quote": "She was parked a discreet distance from Wilk’s apartment block on Easter Road, watching.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "The interrogation room was cold and sterile, illuminated by a single harsh fluorescent light.",
+   "quote": "The interrogation room was cold and sterile, illuminated by a single, harsh fluorescent light.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Wilk was wearing a dark green sweater, corduroy trousers, and worn leather boots during interrogation.",
+   "quote": "He was dressed in the clothes he’d been wearing when they picked him up: a dark green sweater, corduroy trousers, and worn leather boots.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Wilk’s hands trembled slightly while being interrogated.",
+   "quote": "His hands trembled slightly.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Wilk confessed to striking Kerr with the heavy brass watering can.",
+   "quote": "He confessed to striking Kerr with the watering can, to staging the scene, to concealing the key.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Wilk admitted to helping Dr. Vance falsify the grant data.",
+   "quote": "He admitted to helping Vance falsify the grant data, motivated by a combination of ambition and fear.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Wilk described the argument, escalating tension, and the moment of blind rage that led to the murder.",
+   "quote": "He described the argument, the escalating tension, the moment of blind rage.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "DS Miller’s left arm was encased in a bright yellow cast.",
+   "quote": "Miller ... his left arm encased in a bright yellow cast.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Wilk was worried that Kerr would report him and ruin his career.",
+   "quote": "He…he implied it. He said my career would be over. He said he'd report everything. To the university, to the funding bodies. Everything.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Wilk went to the glasshouse to talk to Kerr in order to reason with him and keep quiet.",
+   "quote": "I went to the glasshouse to talk to him. To reason with him. To ask him to reconsider. To keep quiet.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Kerr laughed and said he was exposing fraud, claiming it was his duty.",
+   "quote": "He laughed. He said he believed he was doing the right thing.. He said it was his duty to expose fraud.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Kerr was looking at his plants when he turned his back on Wilc, after which Wilc grabbed the watering can.",
+   "quote": "He turned his back on me. He was looking at his plants.. I…I grabbed the watering can.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Wilc struck Kerr with a single blow from the heavy brass watering can.",
+   "quote": "Yes. Once. It was…a single blow. I didn’t mean to…",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Wilc staged the scene to look like a random act of violence/robbery.",
+   "quote": "I was shocked. I didn’t know what to do.. I thought if I made it look like a random act of violence, I could get away with it.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Dr. Vance helped Wilc clean up and suggested meeting at the docks to dispose of further evidence.",
+   "quote": "He helped me clean up. He…he suggested I meet him at the docks, to dispose of anything else that might connect us to the murder.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The brightly coloured plastic bag Wilc was carrying contained gardening gloves and a cloth used to wipe the watering can.",
+   "quote": "It…it contained some gardening gloves. And a cloth. We used them to wipe down the watering can.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Wilc told Dr. Vance what happened after the murder.",
+   "quote": "I…I had to tell someone. He offered advice. He suggested what to say..",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The interrogation room was lit by a humming fluorescent light that amplified the silence.",
+   "quote": "The fluorescent light in the interrogation room hummed, a monotonous drone that seemed to amplify the silence.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Tomasz Wilk is being held at a police station.",
+   "quote": "Wilk was being held at a police station..",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "The Crown Prosecution Service has charged Wilk with murder.",
+   "quote": "The Crown Prosecution Service had already confirmed the charges: murder.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Dr. Vance is terrified of Kerr exposing his fraudulent research.",
+   "quote": "Vance is singing like a canary, by the way. Apparently, he was terrified of Kerr exposing his fraudulent research.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "The key in the bicycle bag was the clincher.",
+   "quote": "The key in the bicycle bag was the clincher, I think.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "The jewel beetle wing matches Kerr’s collection.",
+   "quote": "the jewel beetle wing is a match to Kerr’s collection.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Isla Kerr runs a graphic design business in Glasgow.",
+   "quote": "She had a graphic design business in Glasgow, and seemed anxious to return to it.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Isla Kerr lives in Glasgow.",
+   "quote": "I live in Glasgow. I have a business.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "There is a string of burglaries in Morningside.",
+   "quote": "we have a few outstanding investigations, a string of burglaries in Morningside.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The solicitor handling the estate is Mr. Abernathy.",
+   "quote": "the solicitor handling the case, Mr. Abernathy, the previous afternoon.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Kerr changed his will shortly before his death.",
+   "quote": "It seemed Kerr had intended to donate his house and property to the university, but changed his mind shortly before his death.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "The case paperwork is almost complete.",
+   "quote": "the paperwork was finally, almost, complete.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Nadia’s Volvo is perfectly capable.",
+   "quote": "My Volvo is perfectly capable.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The case is closed and the files have been boxed and stored.",
+   "quote": "Now, with the case closed, the files neatly boxed and delivered to storage, the quiet felt…empty.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "It is a bleak November Sunday with rain lashing against the glass.",
+   "quote": "It was a bleak November Sunday, the kind where the city seemed to hold its breath, waiting for winter to fully descend. Rain lashed against the glass, blurring the outlines of the tenements across the street.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Nadia ate a bowl of plain yogurt and a handful of blueberries for breakfast.",
+   "quote": "She hadn’t bothered with cooking, opting instead for a bowl of plain yogurt and a handful of blueberries.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Nadia spent the morning reading the final police report on the Kerr case.",
+   "quote": "She’d spent the morning reading the final police report on the Kerr case, checking for any loose ends, any overlooked details.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Tomasz Wilk is expected to spend at least fifteen years in prison.",
+   "quote": "Tomasz Wilk would likely spend the next fifteen years, or more, behind bars.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Dr. Robert Vance will face professional ruin because of the case.",
+   "quote": "Dr. Vance would face professional ruin, his reputation irrevocably tarnished.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Isla Kerr has decided to sell the house she inherited.",
+   "quote": "Mr. Abernathy had confirmed that Isla had decided to sell the house.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "The solicitor handling the estate is Mr. Abernathy.",
+   "quote": "Mr. Abernathy had confirmed that Isla had decided to sell the house.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "A small, intricately carved wooden box containing a single iridescent jewel beetle wing was delivered to Nadia.",
+   "quote": "She carefully unwrapped the paper, revealing a small, intricately carved wooden box... Inside, nestled on a bed of velvet, was a single, iridescent jewel beetle wing.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "The jewel beetle wing is evidence from the Kerr case, likely collected by Kerr himself.",
+   "quote": "She remembered Dr. Mallory's assessment. A rare species, likely collected by Kerr himself.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Wilk is in custody awaiting trial.",
+   "quote": "Wilk was in custody, awaiting trial.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Nadia intends to return to the office to review the case files again.",
+   "quote": "“I’m going back to the office,” she said. “I need to review the case files. Again.”",
+   "ch": 12,
+   "id": "E138"
+  }
+ ],
+ "done": true
+}

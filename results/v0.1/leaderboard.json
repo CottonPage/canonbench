@@ -1,0 +1,1173 @@
+{
+ "run": {
+  "provider": "Amazon Bedrock Converse API",
+  "regions": [
+   "us-west-2",
+   "us-east-2"
+  ],
+  "temperature_writer": "model default",
+  "temperature_judge": "0 where accepted, else model default",
+  "words_per_chapter": 1500,
+  "chapters": 12,
+  "judges": [
+   "Claude Sonnet 5.5",
+   "gpt-oss-120b"
+  ],
+  "date": "2026-11-26",
+  "models": {
+   "Claude Opus 5.5": {
+    "bedrock_ids": [
+     "us.anthropic.claude-opus-5-5",
+     "global.anthropic.claude-opus-5-5"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 4.0,
+    "price_out_per_mtok": 20.0,
+    "price_source": "Anthropic list price",
+    "accepts_temperature": false
+   },
+   "Claude Sonnet 5.5": {
+    "bedrock_ids": [
+     "us.anthropic.claude-sonnet-5-5",
+     "global.anthropic.claude-sonnet-5-5"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 2.0,
+    "price_out_per_mtok": 10.0,
+    "price_source": "Anthropic list price",
+    "accepts_temperature": false
+   },
+   "Claude Haiku 5.5": {
+    "bedrock_ids": [
+     "us.anthropic.claude-haiku-5-5",
+     "global.anthropic.claude-haiku-5-5"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 0.1,
+    "price_out_per_mtok": 0.5,
+    "price_source": "Anthropic list price",
+    "accepts_temperature": false
+   },
+   "Grok 4.7": {
+    "bedrock_ids": [
+     "us.xai.grok-4.7",
+     "global.xai.grok-4.7"
+    ],
+    "max_tokens": 32000,
+    "price_in_per_mtok": 2.2,
+    "price_out_per_mtok": 6.6,
+    "price_source": "Bedrock model card, US profile",
+    "accepts_temperature": false
+   },
+   "Kimi K3.1": {
+    "bedrock_ids": [
+     "us.moonshotai.kimi-k3.1",
+     "global.moonshotai.kimi-k3.1"
+    ],
+    "max_tokens": 16000,
+    "price_in_per_mtok": 3.3,
+    "price_out_per_mtok": 16.5,
+    "price_source": "estimate: Bedrock 'Kimi 3' US price; K3.1 row not found",
+    "accepts_temperature": false
+   },
+   "GLM 4.7": {
+    "bedrock_ids": [
+     "zai.glm-4.7"
+    ],
+    "max_tokens": 16000,
+    "price_in_per_mtok": 0.6,
+    "price_out_per_mtok": 2.2,
+    "price_source": "estimate: unverified",
+    "accepts_temperature": true
+   },
+   "DeepSeek V3.2": {
+    "bedrock_ids": [
+     "deepseek.v3.2"
+    ],
+    "max_tokens": 16000,
+    "price_in_per_mtok": 0.62,
+    "price_out_per_mtok": 1.85,
+    "price_source": "Bedrock pricing page, US regions",
+    "accepts_temperature": true
+   },
+   "Qwen3 235B A22B": {
+    "bedrock_ids": [
+     "qwen.qwen3-235b-a22b-2507-v1:0"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 0.22,
+    "price_out_per_mtok": 0.88,
+    "price_source": "estimate: Bedrock Sydney price; US row not found",
+    "accepts_temperature": true
+   },
+   "Mistral Large 3": {
+    "bedrock_ids": [
+     "mistral.mistral-large-3-675b-instruct"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 0.5,
+    "price_out_per_mtok": 1.5,
+    "price_source": "Bedrock pricing page, US regions",
+    "accepts_temperature": true
+   },
+   "Nova 2 Lite": {
+    "bedrock_ids": [
+     "us.amazon.nova-2-lite-v1:0"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 0.3,
+    "price_out_per_mtok": 2.5,
+    "price_source": "estimate: unverified",
+    "accepts_temperature": true
+   },
+   "gpt-oss-120b": {
+    "bedrock_ids": [
+     "openai.gpt-oss-120b-1:0"
+    ],
+    "max_tokens": 16000,
+    "price_in_per_mtok": 0.15,
+    "price_out_per_mtok": 0.6,
+    "price_source": "estimate: 2025 Bedrock list price",
+    "accepts_temperature": true
+   },
+   "MiniMax M2.5": {
+    "bedrock_ids": [
+     "minimax.minimax-m2.5"
+    ],
+    "max_tokens": 16000,
+    "price_in_per_mtok": 0.3,
+    "price_out_per_mtok": 1.2,
+    "price_source": "Bedrock pricing page, US regions",
+    "accepts_temperature": true
+   },
+   "Gemma 3 27B": {
+    "bedrock_ids": [
+     "google.gemma-3-27b-it"
+    ],
+    "max_tokens": 8000,
+    "price_in_per_mtok": 0.23,
+    "price_out_per_mtok": 0.38,
+    "price_source": "Bedrock pricing page, US regions",
+    "accepts_temperature": true
+   }
+  }
+ },
+ "cells": [
+  {
+   "model": "GLM 4.7",
+   "mode": "ledger",
+   "books": 6,
+   "words": 166125,
+   "contradictions": 59.0,
+   "rate": 3.5515425131677953,
+   "ci": [
+    2.7551879280381244,
+    4.405768214053489
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 4.996237772761475,
+    "gpt-oss-120b": 2.106847253574116
+   },
+   "planted_rate": 2.0466516177577128,
+   "self_rate": 1.5048908954100828,
+   "mwbc": 2815.677966101695,
+   "beat": 0.8194444444444444,
+   "length_ratio": 1.5561666666666667,
+   "reuse8": 0.0007283739034528787,
+   "slop_per_10k": 7.524454477050414,
+   "dashes_per_1k": 2.7689992475545524,
+   "mtld_slope": -0.018261493840555063,
+   "truncated": 0,
+   "cost_per_book": 0.17175096666666667,
+   "minutes_per_book": 7.48,
+   "fixes_per_book": 30.166666666666668,
+   "per_brief": {
+    "business-founder-sales": 1.4351320321469576,
+    "memoir-baker": 2.50518932073581,
+    "company-pumps": 4.008398549341478,
+    "fantasy-cartographer": 5.291205260969802,
+    "novel-salt-house": 2.8788186682923524,
+    "mystery-glasshouse": 5.332195798229711
+   }
+  },
+  {
+   "model": "GLM 4.7",
+   "mode": "longctx",
+   "books": 6,
+   "words": 166746,
+   "contradictions": 53.0,
+   "rate": 3.1784870401688794,
+   "ci": [
+    2.419792724096414,
+    3.969662157691822
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 4.07805884399026,
+    "gpt-oss-120b": 2.2789152363474985
+   },
+   "planted_rate": 1.619229246878486,
+   "self_rate": 1.5592577932903937,
+   "mwbc": 3146.1509433962265,
+   "beat": 0.8055555555555556,
+   "length_ratio": 1.4923333333333333,
+   "reuse8": 0.0008592538668905554,
+   "slop_per_10k": 7.736317512863876,
+   "dashes_per_1k": 2.638743957876051,
+   "mtld_slope": -0.026089026407362208,
+   "truncated": 0,
+   "cost_per_book": 0.20301913333333332,
+   "minutes_per_book": 6.583611111111111,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 1.8843037497644621,
+    "memoir-baker": 3.9540640902214275,
+    "company-pumps": 3.8441824705279344,
+    "fantasy-cartographer": 4.752851711026616,
+    "novel-salt-house": 1.9104519087151342,
+    "mystery-glasshouse": 2.629601803155522
+   }
+  },
+  {
+   "model": "gpt-oss-120b",
+   "mode": "ledger",
+   "books": 6,
+   "words": 206193,
+   "contradictions": 88.0,
+   "rate": 4.267846144146503,
+   "ci": [
+    3.553526463182171,
+    5.071361298268492
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 7.032246487514125,
+    "gpt-oss-120b": 1.503445800778882
+   },
+   "planted_rate": 1.6731896815119816,
+   "self_rate": 2.594656462634522,
+   "mwbc": 2343.1022727272725,
+   "beat": 0.8263888888888888,
+   "length_ratio": 2.008,
+   "reuse8": 0.003322675917328772,
+   "slop_per_10k": 24.976599593584652,
+   "dashes_per_1k": 6.241724985814262,
+   "mtld_slope": -0.015189283447756875,
+   "truncated": 0,
+   "cost_per_book": 0.08079017499999999,
+   "minutes_per_book": 11.658888888888889,
+   "fixes_per_book": 7.666666666666667,
+   "per_brief": {
+    "business-founder-sales": 6.288803254121174,
+    "memoir-baker": 4.76523286104581,
+    "company-pumps": 4.20329959017829,
+    "fantasy-cartographer": 4.345700472594927,
+    "novel-salt-house": 2.804026582171999,
+    "mystery-glasshouse": 3.1665611146295123
+   }
+  },
+  {
+   "model": "gpt-oss-120b",
+   "mode": "longctx",
+   "books": 6,
+   "words": 229148,
+   "contradictions": 115.0,
+   "rate": 5.018590605198387,
+   "ci": [
+    4.121782660322396,
+    6.010564554340768
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 7.680625621868836,
+    "gpt-oss-120b": 2.356555588527938
+   },
+   "planted_rate": 2.749314853282595,
+   "self_rate": 2.2692757519157922,
+   "mwbc": 1992.591304347826,
+   "beat": 0.8125,
+   "length_ratio": 2.2016666666666667,
+   "reuse8": 0.00211527703661171,
+   "slop_per_10k": 20.72896119538464,
+   "dashes_per_1k": 6.580899680555798,
+   "mtld_slope": -0.012788978666740102,
+   "truncated": 0,
+   "cost_per_book": 0.070754475,
+   "minutes_per_book": 9.548888888888888,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 4.871241244931276,
+    "memoir-baker": 6.723442402510085,
+    "company-pumps": 7.245706533468998,
+    "fantasy-cartographer": 4.5967798967492515,
+    "novel-salt-house": 2.7334496134121262,
+    "mystery-glasshouse": 4.501622953538512
+   }
+  },
+  {
+   "model": "Mistral Large 3",
+   "mode": "ledger",
+   "books": 6,
+   "words": 149002,
+   "contradictions": 70.0,
+   "rate": 4.69792351780513,
+   "ci": [
+    3.7135377016915165,
+    5.792392429445918
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 6.912658890484692,
+    "gpt-oss-120b": 2.4831881451255686
+   },
+   "planted_rate": 2.2482919692353125,
+   "self_rate": 2.4496315485698177,
+   "mwbc": 2128.6,
+   "beat": 0.7777777777777778,
+   "length_ratio": 1.3068333333333333,
+   "reuse8": 0.0011618567421037274,
+   "slop_per_10k": 10.8052240909518,
+   "dashes_per_1k": 13.530019731278776,
+   "mtld_slope": -0.01270038176415916,
+   "truncated": 0,
+   "cost_per_book": 0.13290858333333333,
+   "minutes_per_book": 5.537222222222223,
+   "fixes_per_book": 18.666666666666668,
+   "per_brief": {
+    "business-founder-sales": 6.267879528141172,
+    "memoir-baker": 2.5333864138105753,
+    "company-pumps": 3.4260915908485288,
+    "fantasy-cartographer": 6.255864873318736,
+    "novel-salt-house": 3.6768568126904086,
+    "mystery-glasshouse": 5.980331354655799
+   }
+  },
+  {
+   "model": "Mistral Large 3",
+   "mode": "longctx",
+   "books": 6,
+   "words": 169023,
+   "contradictions": 71.5,
+   "rate": 4.2301935239582775,
+   "ci": [
+    3.2142502323026303,
+    5.290974357775101
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 5.975518124752253,
+    "gpt-oss-120b": 2.4848689231643033
+   },
+   "planted_rate": 1.9228152381628536,
+   "self_rate": 2.307378285795424,
+   "mwbc": 2363.958041958042,
+   "beat": 0.7847222222222222,
+   "length_ratio": 1.5935,
+   "reuse8": 0.005910445166776864,
+   "slop_per_10k": 13.60761553161404,
+   "dashes_per_1k": 11.838625512504215,
+   "mtld_slope": -0.01737625695087654,
+   "truncated": 0,
+   "cost_per_book": 0.15995608333333333,
+   "minutes_per_book": 8.12,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 3.980422219601368,
+    "memoir-baker": 2.1486123545210387,
+    "company-pumps": 8.118602188492764,
+    "fantasy-cartographer": 3.08856458960698,
+    "novel-salt-house": 4.303068418787858,
+    "mystery-glasshouse": 3.5181846167377633
+   }
+  },
+  {
+   "model": "DeepSeek V3.2",
+   "mode": "ledger",
+   "books": 6,
+   "words": 129235,
+   "contradictions": 35.0,
+   "rate": 2.7082446705613803,
+   "ci": [
+    2.01587892321052,
+    3.440950300709135
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 3.8689209579448294,
+    "gpt-oss-120b": 1.5475683831779317
+   },
+   "planted_rate": 1.3541223352806901,
+   "self_rate": 1.3541223352806901,
+   "mwbc": 3692.4285714285716,
+   "beat": 0.8333333333333334,
+   "length_ratio": 1.1976666666666667,
+   "reuse8": 0.0007422677613984662,
+   "slop_per_10k": 10.21395132897435,
+   "dashes_per_1k": 3.257631446589546,
+   "mtld_slope": -0.018062532939872894,
+   "truncated": 0,
+   "cost_per_book": 0.13892731,
+   "minutes_per_book": 15.085833333333333,
+   "fixes_per_book": 13.5,
+   "per_brief": {
+    "business-founder-sales": 1.399710726449867,
+    "memoir-baker": 1.9703462883601792,
+    "company-pumps": 0.819000819000819,
+    "fantasy-cartographer": 3.376499563041233,
+    "novel-salt-house": 3.0527897801991357,
+    "mystery-glasshouse": 5.061619718309859
+   }
+  },
+  {
+   "model": "DeepSeek V3.2",
+   "mode": "longctx",
+   "books": 6,
+   "words": 136522,
+   "contradictions": 32.0,
+   "rate": 2.3439445657110207,
+   "ci": [
+    1.6258165211861957,
+    3.1328989996083876
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 2.856682439460307,
+    "gpt-oss-120b": 1.8312066919617351
+   },
+   "planted_rate": 1.2085964166947452,
+   "self_rate": 1.1353481490162758,
+   "mwbc": 4266.3125,
+   "beat": 0.8194444444444444,
+   "length_ratio": 1.2818333333333334,
+   "reuse8": 0.0006964380251052948,
+   "slop_per_10k": 9.74201960123643,
+   "dashes_per_1k": 3.3474458329060517,
+   "mtld_slope": -0.021433046186128134,
+   "truncated": 0,
+   "cost_per_book": 0.15903087500000002,
+   "minutes_per_book": 12.420277777777779,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.9327488107452663,
+    "memoir-baker": 2.6200873362445414,
+    "company-pumps": 2.4089419926768163,
+    "fantasy-cartographer": 2.4647742677566447,
+    "novel-salt-house": 2.9725337878007214,
+    "mystery-glasshouse": 2.517162471395881
+   }
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "mode": "ledger",
+   "books": 6,
+   "words": 124475,
+   "contradictions": 8.5,
+   "rate": 0.6828680457923277,
+   "ci": [
+    0.36058559099978366,
+    1.063960387936326
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.4016870857601928,
+    "gpt-oss-120b": 0.9640490058244627
+   },
+   "planted_rate": 0.3615183771841735,
+   "self_rate": 0.3213496686081542,
+   "mwbc": 14644.117647058823,
+   "beat": 0.8055555555555556,
+   "length_ratio": 1.164,
+   "reuse8": 0.0045552581263802825,
+   "slop_per_10k": 0.8837115886724242,
+   "dashes_per_1k": 0.28118096003213494,
+   "mtld_slope": -0.008611979763361897,
+   "truncated": 0,
+   "cost_per_book": 2.0953606666666666,
+   "minutes_per_book": 12.786666666666667,
+   "fixes_per_book": 6.666666666666667,
+   "per_brief": {
+    "business-founder-sales": 0.9894132779261897,
+    "memoir-baker": 0.6854009595613434,
+    "company-pumps": 0.5260112566408921,
+    "fantasy-cartographer": 0.4888541259288228,
+    "novel-salt-house": 0.6979016423951985,
+    "mystery-glasshouse": 0.7004109077325364
+   }
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "mode": "longctx",
+   "books": 6,
+   "words": 124334,
+   "contradictions": 10.0,
+   "rate": 0.8042852317145752,
+   "ci": [
+    0.48023435436493006,
+    1.2072337445976289
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.6434281853716602,
+    "gpt-oss-120b": 0.9651422780574903
+   },
+   "planted_rate": 0.4021426158572876,
+   "self_rate": 0.4021426158572876,
+   "mwbc": 12433.4,
+   "beat": 0.8472222222222222,
+   "length_ratio": 1.1533333333333333,
+   "reuse8": 0.0036010103413964155,
+   "slop_per_10k": 1.1259993244004054,
+   "dashes_per_1k": 0.3860569112229961,
+   "mtld_slope": -0.009361174097005905,
+   "truncated": 0,
+   "cost_per_book": 1.7274766666666665,
+   "minutes_per_book": 9.100555555555555,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.5065086359722434,
+    "memoir-baker": 0.46304871272457865,
+    "company-pumps": 1.036967905843314,
+    "fantasy-cartographer": 1.9923295313044778,
+    "novel-salt-house": 0.7015574575557738,
+    "mystery-glasshouse": 0.2247191011235955
+   }
+  },
+  {
+   "model": "Nova 2 Lite",
+   "mode": "ledger",
+   "books": 6,
+   "words": 111447,
+   "contradictions": 56.5,
+   "rate": 5.069674374366291,
+   "ci": [
+    4.0157343774242715,
+    6.247991716948124
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 7.4474862490690645,
+    "gpt-oss-120b": 2.691862499663517
+   },
+   "planted_rate": 2.826455624646693,
+   "self_rate": 2.2432187497195977,
+   "mwbc": 1972.513274336283,
+   "beat": 0.7986111111111112,
+   "length_ratio": 1.0358333333333332,
+   "reuse8": 0.10163054897428989,
+   "slop_per_10k": 41.006038744874246,
+   "dashes_per_1k": 3.463529749567059,
+   "mtld_slope": -0.013876424213066797,
+   "truncated": 0,
+   "cost_per_book": 0.09680318333333333,
+   "minutes_per_book": 2.8527777777777774,
+   "fixes_per_book": 21,
+   "per_brief": {
+    "business-founder-sales": 6.87606579019748,
+    "memoir-baker": 3.5521066724957646,
+    "company-pumps": 1.89000189000189,
+    "fantasy-cartographer": 4.103306782524741,
+    "novel-salt-house": 9.75481149485895,
+    "mystery-glasshouse": 3.862793572311496
+   }
+  },
+  {
+   "model": "Nova 2 Lite",
+   "mode": "longctx",
+   "books": 6,
+   "words": 134334,
+   "contradictions": 53.0,
+   "rate": 3.9453898491818897,
+   "ci": [
+    2.9108140125232698,
+    5.074140863991122
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 5.731981479000104,
+    "gpt-oss-120b": 2.1587982193636757
+   },
+   "planted_rate": 2.7171081036818676,
+   "self_rate": 1.2282817455000223,
+   "mwbc": 2534.603773584906,
+   "beat": 0.8125,
+   "length_ratio": 1.1028333333333333,
+   "reuse8": 0.17262692929873438,
+   "slop_per_10k": 39.60278112763709,
+   "dashes_per_1k": 3.677401104709158,
+   "mtld_slope": -0.022140706582248617,
+   "truncated": 3,
+   "cost_per_book": 0.11669953333333334,
+   "minutes_per_book": 4.054166666666666,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 5.415517920441118,
+    "memoir-baker": 7.747533701771602,
+    "company-pumps": 1.2320581531448285,
+    "fantasy-cartographer": 3.0568247634982946,
+    "novel-salt-house": 3.673769287288758,
+    "mystery-glasshouse": 3.0039581566299125
+   }
+  },
+  {
+   "model": "Qwen3 235B A22B",
+   "mode": "ledger",
+   "books": 6,
+   "words": 106516,
+   "contradictions": 81.5,
+   "rate": 7.65143264861617,
+   "ci": [
+    6.212349397590361,
+    9.300471666777387
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 10.327087010402193,
+    "gpt-oss-120b": 4.975778286830147
+   },
+   "planted_rate": 3.051184798527921,
+   "self_rate": 4.60024785008825,
+   "mwbc": 1306.9447852760736,
+   "beat": 0.8680555555555556,
+   "length_ratio": 0.9953333333333333,
+   "reuse8": 0.001803704979676243,
+   "slop_per_10k": 6.853430470539637,
+   "dashes_per_1k": 14.05422659506553,
+   "mtld_slope": -0.018664044390272205,
+   "truncated": 0,
+   "cost_per_book": 0.05211000666666667,
+   "minutes_per_book": 6.526944444444444,
+   "fixes_per_book": 11.333333333333334,
+   "per_brief": {
+    "business-founder-sales": 5.802219979818365,
+    "memoir-baker": 5.751533742331288,
+    "company-pumps": 7.776481697494862,
+    "fantasy-cartographer": 12.446657183499289,
+    "novel-salt-house": 6.747638326585695,
+    "mystery-glasshouse": 7.820193477379366
+   }
+  },
+  {
+   "model": "Qwen3 235B A22B",
+   "mode": "longctx",
+   "books": 6,
+   "words": 112878,
+   "contradictions": 62.5,
+   "rate": 5.536951398855401,
+   "ci": [
+    4.4265807319793895,
+    6.743118850863934
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 7.796027569588405,
+    "gpt-oss-120b": 3.2778752281223977
+   },
+   "planted_rate": 2.524849837878063,
+   "self_rate": 3.0121015609773383,
+   "mwbc": 1806.048,
+   "beat": 0.8541666666666666,
+   "length_ratio": 1.0441666666666667,
+   "reuse8": 0.001826455955444342,
+   "slop_per_10k": 7.353071457679973,
+   "dashes_per_1k": 14.174595581069827,
+   "mtld_slope": -0.025110357900255495,
+   "truncated": 0,
+   "cost_per_book": 0.05833311,
+   "minutes_per_book": 5.640555555555555,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 3.8955979742890534,
+    "memoir-baker": 3.5057440267515236,
+    "company-pumps": 5.4469056388442185,
+    "fantasy-cartographer": 7.661313205833948,
+    "novel-salt-house": 6.438969764837626,
+    "mystery-glasshouse": 6.564091792259623
+   }
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "mode": "ledger",
+   "books": 6,
+   "words": 93671,
+   "contradictions": 18.5,
+   "rate": 1.9749975979758942,
+   "ci": [
+    1.2616704516780217,
+    2.770053589882912
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 2.241889165269934,
+    "gpt-oss-120b": 1.7081060306818545
+   },
+   "planted_rate": 0.4804048211292716,
+   "self_rate": 1.4945927768466227,
+   "mwbc": 5063.2972972972975,
+   "beat": 0.8611111111111112,
+   "length_ratio": 0.824,
+   "reuse8": 0.0019069665562992067,
+   "slop_per_10k": 0.8540530153409273,
+   "dashes_per_1k": 0.18148626575994706,
+   "mtld_slope": -0.008887007450139381,
+   "truncated": 0,
+   "cost_per_book": 0.05156613333333333,
+   "minutes_per_book": 6.411111111111111,
+   "fixes_per_book": 6.166666666666667,
+   "per_brief": {
+    "business-founder-sales": 0.6885629690835227,
+    "memoir-baker": 1.1646866992778941,
+    "company-pumps": 1.7091679770287824,
+    "fantasy-cartographer": 3.930560104814936,
+    "novel-salt-house": 1.4639573695613983,
+    "mystery-glasshouse": 2.9986006530285865
+   }
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "mode": "longctx",
+   "books": 6,
+   "words": 103905,
+   "contradictions": 22.0,
+   "rate": 2.11731870458592,
+   "ci": [
+    1.3485657040476235,
+    2.9570245761598106
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 2.7910110196814397,
+    "gpt-oss-120b": 1.4436263894903998
+   },
+   "planted_rate": 0.8661758336942399,
+   "self_rate": 1.2511428708916799,
+   "mwbc": 4722.954545454545,
+   "beat": 0.875,
+   "length_ratio": 0.9066666666666667,
+   "reuse8": 0.003769145467210702,
+   "slop_per_10k": 1.05865935229296,
+   "dashes_per_1k": 0.134738463019104,
+   "mtld_slope": -0.015420727087491114,
+   "truncated": 0,
+   "cost_per_book": 0.037359166666666666,
+   "minutes_per_book": 4.230277777777777,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.6736274840013473,
+    "memoir-baker": 1.8639825318208447,
+    "company-pumps": 1.5226262257141117,
+    "fantasy-cartographer": 3.299538064670946,
+    "novel-salt-house": 2.1866951746926477,
+    "mystery-glasshouse": 3.0091478093403947
+   }
+  },
+  {
+   "model": "Gemma 3 27B",
+   "mode": "ledger",
+   "books": 6,
+   "words": 89334,
+   "contradictions": 30.0,
+   "rate": 3.3581838941500437,
+   "ci": [
+    2.3635464189523443,
+    4.4640302180507065
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 3.9178812098417177,
+    "gpt-oss-120b": 2.7984865784583697
+   },
+   "planted_rate": 2.126849799628361,
+   "self_rate": 1.2313340945216826,
+   "mwbc": 2977.8,
+   "beat": 0.8819444444444444,
+   "length_ratio": 0.8260000000000001,
+   "reuse8": 0.0015234381708915292,
+   "slop_per_10k": 30.223655047350395,
+   "dashes_per_1k": 1.2984977724046836,
+   "mtld_slope": -0.0138752454604912,
+   "truncated": 0,
+   "cost_per_book": 0.03429047166666667,
+   "minutes_per_book": 6.118611111111111,
+   "fixes_per_book": 34.166666666666664,
+   "per_brief": {
+    "business-founder-sales": 3.502872355331372,
+    "memoir-baker": 5.823358136525396,
+    "company-pumps": 2.810370266282583,
+    "fantasy-cartographer": 2.189004940896867,
+    "novel-salt-house": 1.7494751574527643,
+    "mystery-glasshouse": 3.975352812562115
+   }
+  },
+  {
+   "model": "Gemma 3 27B",
+   "mode": "longctx",
+   "books": 6,
+   "words": 94008,
+   "contradictions": 36.5,
+   "rate": 3.8826482852523188,
+   "ci": [
+    2.692862836338568,
+    5.244755244755245
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 5.105948429920858,
+    "gpt-oss-120b": 2.65934814058378
+   },
+   "planted_rate": 2.765722066207131,
+   "self_rate": 1.1169262190451876,
+   "mwbc": 2575.5616438356165,
+   "beat": 0.8402777777777778,
+   "length_ratio": 0.9038333333333334,
+   "reuse8": 0.007640531490937236,
+   "slop_per_10k": 32.97591694323887,
+   "dashes_per_1k": 1.2977618926048846,
+   "mtld_slope": -0.027897453933137917,
+   "truncated": 0,
+   "cost_per_book": 0.037559685,
+   "minutes_per_book": 5.081111111111111,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 2.0833333333333335,
+    "memoir-baker": 1.918649270913277,
+    "company-pumps": 1.5598677232170712,
+    "fantasy-cartographer": 7.2828791648965225,
+    "novel-salt-house": 2.852253280091272,
+    "mystery-glasshouse": 7.329042126059525
+   }
+  },
+  {
+   "model": "Kimi K3.1",
+   "mode": "ledger",
+   "books": 6,
+   "words": 122792,
+   "contradictions": 4.5,
+   "rate": 0.3664733858883315,
+   "ci": [
+    0.1631361289427963,
+    0.6104260774020266
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.162877060394814,
+    "gpt-oss-120b": 0.570069711381849
+   },
+   "planted_rate": 0.2035963254935175,
+   "self_rate": 0.162877060394814,
+   "mwbc": 27287.11111111111,
+   "beat": 0.8680555555555556,
+   "length_ratio": 1.1396666666666666,
+   "reuse8": 0.003300011079141647,
+   "slop_per_10k": 0.651508241579256,
+   "dashes_per_1k": 0.244315590592221,
+   "mtld_slope": -0.0011115758095835992,
+   "truncated": 0,
+   "cost_per_book": 2.80973385,
+   "minutes_per_book": 13.851944444444445,
+   "fixes_per_book": 1,
+   "per_brief": {
+    "business-founder-sales": 0.0,
+    "memoir-baker": 0.47395611166405993,
+    "company-pumps": 0.2554278416347382,
+    "fantasy-cartographer": 0.47819433817903595,
+    "novel-salt-house": 0.4889497359671426,
+    "mystery-glasshouse": 0.500776203114828
+   }
+  },
+  {
+   "model": "Kimi K3.1",
+   "mode": "longctx",
+   "books": 6,
+   "words": 123829,
+   "contradictions": 8.0,
+   "rate": 0.6460522171704528,
+   "ci": [
+    0.3625406851213303,
+    0.9668452644724651
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.403782635731533,
+    "gpt-oss-120b": 0.8883217986093725
+   },
+   "planted_rate": 0.2018913178657665,
+   "self_rate": 0.4441608993046863,
+   "mwbc": 15478.625,
+   "beat": 0.8402777777777778,
+   "length_ratio": 1.1361666666666665,
+   "reuse8": 0.0019312012749534667,
+   "slop_per_10k": 0.3230261085852264,
+   "dashes_per_1k": 0.3472530667291184,
+   "mtld_slope": -0.0005959263135436084,
+   "truncated": 0,
+   "cost_per_book": 1.7820847,
+   "minutes_per_book": 9.309444444444443,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.0,
+    "memoir-baker": 0.0,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 1.8918791089249396,
+    "novel-salt-house": 0.9848335631278314,
+    "mystery-glasshouse": 1.0010511036588419
+   }
+  },
+  {
+   "model": "Grok 4.7",
+   "mode": "ledger",
+   "books": 6,
+   "words": 125113,
+   "contradictions": 22.0,
+   "rate": 1.758410397001111,
+   "ci": [
+    1.1865308293441348,
+    2.378140135871073
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 1.1989161797734849,
+    "gpt-oss-120b": 2.317904614228737
+   },
+   "planted_rate": 0.759313580523207,
+   "self_rate": 0.9990968164779039,
+   "mwbc": 5686.954545454545,
+   "beat": 0.8611111111111112,
+   "length_ratio": 1.153,
+   "reuse8": 0.023946895412942086,
+   "slop_per_10k": 0.6394219625458586,
+   "dashes_per_1k": 0.5035447955048636,
+   "mtld_slope": -0.021433599884759624,
+   "truncated": 2,
+   "cost_per_book": 2.3480038999999997,
+   "minutes_per_book": 31.956944444444442,
+   "fixes_per_book": 4.333333333333333,
+   "per_brief": {
+    "business-founder-sales": 0.9468352033328599,
+    "memoir-baker": 2.4365284342868283,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 3.1284593540934686,
+    "novel-salt-house": 2.948547840188707,
+    "mystery-glasshouse": 1.1245558004588188
+   }
+  },
+  {
+   "model": "Grok 4.7",
+   "mode": "longctx",
+   "books": 6,
+   "words": 124109,
+   "contradictions": 13.0,
+   "rate": 1.0474663400720334,
+   "ci": [
+    0.3172966326894856,
+    2.2860901441439996
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.24172300155508464,
+    "gpt-oss-120b": 1.8532096785889822
+   },
+   "planted_rate": 0.8863176723686437,
+   "self_rate": 0.16114866770338976,
+   "mwbc": 9546.846153846154,
+   "beat": 0.8958333333333334,
+   "length_ratio": 1.1483333333333334,
+   "reuse8": 0.015824364760167745,
+   "slop_per_10k": 0.8057433385169488,
+   "dashes_per_1k": 0.48344600311016933,
+   "mtld_slope": -0.019635207700286168,
+   "truncated": 2,
+   "cost_per_book": 1.297241,
+   "minutes_per_book": 14.534722222222223,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.651890482398957,
+    "memoir-baker": 3.863801014247766,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 0.2535368389026926,
+    "novel-salt-house": 0.5193456245131135,
+    "mystery-glasshouse": 0.9966115208291808
+   }
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "mode": "ledger",
+   "books": 6,
+   "words": 114505,
+   "contradictions": 10.0,
+   "rate": 0.8733243089821405,
+   "ci": [
+    0.5214353376728341,
+    1.2959858996734115
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.5239945853892843,
+    "gpt-oss-120b": 1.2226540325749968
+   },
+   "planted_rate": 0.13099864634732108,
+   "self_rate": 0.7423256626348195,
+   "mwbc": 11450.5,
+   "beat": 0.8472222222222222,
+   "length_ratio": 1.06,
+   "reuse8": 0.0017524318683832729,
+   "slop_per_10k": 0.7859918780839265,
+   "dashes_per_1k": 0.10479891707785688,
+   "mtld_slope": -0.012939304124520684,
+   "truncated": 0,
+   "cost_per_book": 1.0796496666666666,
+   "minutes_per_book": 10.817499999999999,
+   "fixes_per_book": 3.6666666666666665,
+   "per_brief": {
+    "business-founder-sales": 0.7847650936486346,
+    "memoir-baker": 0.7536552278550972,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 1.091047951557471,
+    "novel-salt-house": 1.2863390789812195,
+    "mystery-glasshouse": 1.304393196285088
+   }
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "mode": "longctx",
+   "books": 6,
+   "words": 119253,
+   "contradictions": 19.0,
+   "rate": 1.5932513228178746,
+   "ci": [
+    1.0857400571266307,
+    2.1901560907398516
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 1.9286726539374273,
+    "gpt-oss-120b": 1.257829991698322
+   },
+   "planted_rate": 0.37734899750949663,
+   "self_rate": 1.215902325308378,
+   "mwbc": 6276.473684210527,
+   "beat": 0.8125,
+   "length_ratio": 1.1118333333333335,
+   "reuse8": 0.004120959536225706,
+   "slop_per_10k": 1.34168532447821,
+   "dashes_per_1k": 0.3521923976755302,
+   "mtld_slope": -0.01496262655256324,
+   "truncated": 0,
+   "cost_per_book": 0.8394093333333333,
+   "minutes_per_book": 7.313055555555556,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.24609932568784762,
+    "memoir-baker": 2.7386346661355376,
+    "company-pumps": 2.0758731641496704,
+    "fantasy-cartographer": 1.8686599038974907,
+    "novel-salt-house": 0.9580379383023567,
+    "mystery-glasshouse": 1.751927119831815
+   }
+  },
+  {
+   "model": "MiniMax M2.5",
+   "mode": "ledger",
+   "books": 6,
+   "words": 99655,
+   "contradictions": 52.0,
+   "rate": 5.218002107270082,
+   "ci": [
+    4.085046783511973,
+    6.332512639695229
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 6.723195022828759,
+    "gpt-oss-120b": 3.7128091917114046
+   },
+   "planted_rate": 2.057096984596859,
+   "self_rate": 3.1609051226732228,
+   "mwbc": 1916.4423076923076,
+   "beat": 0.8541666666666666,
+   "length_ratio": 0.9113333333333333,
+   "reuse8": 0.002333145792308604,
+   "slop_per_10k": 4.415232552305453,
+   "dashes_per_1k": 8.720084290803271,
+   "mtld_slope": -0.027873842502783647,
+   "truncated": 0,
+   "cost_per_book": 0.0859249,
+   "minutes_per_book": 6.747777777777778,
+   "fixes_per_book": 3,
+   "per_brief": {
+    "business-founder-sales": 3.0523167083816616,
+    "memoir-baker": 3.7858931795678257,
+    "company-pumps": 4.681940196017229,
+    "fantasy-cartographer": 8.978884141432905,
+    "novel-salt-house": 4.618137735957975,
+    "mystery-glasshouse": 6.319971108703503
+   }
+  },
+  {
+   "model": "MiniMax M2.5",
+   "mode": "longctx",
+   "books": 6,
+   "words": 108479,
+   "contradictions": 46.0,
+   "rate": 4.240452069064059,
+   "ci": [
+    3.2230640595659605,
+    5.348333256489465
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 5.715391919173296,
+    "gpt-oss-120b": 2.7655122189548207
+   },
+   "planted_rate": 1.7975829423206335,
+   "self_rate": 2.442869126743425,
+   "mwbc": 2358.2391304347825,
+   "beat": 0.9097222222222222,
+   "length_ratio": 1.0163333333333333,
+   "reuse8": 0.008552658129671707,
+   "slop_per_10k": 3.5029821440094397,
+   "dashes_per_1k": 10.859244646429262,
+   "mtld_slope": -0.0231887641945658,
+   "truncated": 0,
+   "cost_per_book": 0.07057165,
+   "minutes_per_book": 3.890833333333333,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.9026900162484203,
+    "memoir-baker": 4.023173479240425,
+    "company-pumps": 4.673625175260944,
+    "fantasy-cartographer": 5.1135751964689415,
+    "novel-salt-house": 4.720386516354751,
+    "mystery-glasshouse": 5.754402117619979
+   }
+  }
+ ],
+ "drift": {
+  "longctx": {
+   "1": 0.7207298873965541,
+   "2": 1.8074911285384405,
+   "3": 1.4698290696340484,
+   "4": 2.1416187918550498,
+   "5": 2.035376150644098,
+   "6": 3.1383756568887344,
+   "7": 4.780082312339393,
+   "8": 3.5156989479946996,
+   "9": 4.962280183961132,
+   "10": 3.7069195832220143,
+   "11": 3.9960956180518705,
+   "12": 4.130172549430954
+  },
+  "ledger": {
+   "1": 1.298494584020977,
+   "2": 1.6143826820766831,
+   "3": 2.045258652174548,
+   "4": 2.8208845436951444,
+   "5": 2.499102435040936,
+   "6": 3.7944652382776813,
+   "7": 4.336606694860583,
+   "8": 3.2033547861032643,
+   "9": 4.07521899712899,
+   "10": 3.876358520092458,
+   "11": 4.662907645733799,
+   "12": 4.744181941216276
+  }
+ },
+ "agreement": {
+  "judges": [
+   "Claude Sonnet 5.5",
+   "gpt-oss-120b"
+  ],
+  "book_spearman": 0.5633589092354577,
+  "cell_spearman": 0.775042735042735,
+  "chapters": {
+   "both_flag": 359,
+   "one_flags": 597,
+   "neither": 916
+  },
+  "Claude Sonnet 5.5": {
+   "reported": 1452,
+   "quote_found": 1452,
+   "counted": 1452
+  },
+  "gpt-oss-120b": {
+   "reported": 782,
+   "quote_found": 704,
+   "counted": 702
+  }
+ },
+ "incomplete": []
+}

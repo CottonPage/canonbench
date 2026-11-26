@@ -1,0 +1,1157 @@
+{
+ "brief": "novel-salt-house",
+ "model": "DeepSeek V3.2",
+ "mode": "ledger",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The puppy, whose name was Biscuit for the colour of his paws, pounced, missed, and skidded on the tiles.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3787,
+    "out": 1718,
+    "sec": 11.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "He noticed nothing. To him, the world was still solid: the house was white, the boat was blue, his father was strong, his mother was constant.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4684,
+    "out": 2231,
+    "sec": 16.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "She did not ask what it was. She knew.",
+     "why": "Anne is not supposed to know about the debts until she finds the bank's letters in chapter 9, and Odile hides them from her.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“The sea was too heavy for a small boat, Madame. They searched until dark. They found no one.”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5697,
+    "out": 2378,
+    "sec": 15.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E36",
+     "quote": "The rent on the house to be scraped together from the tin can in the cupboard.",
+     "why": "Odile told Anne in chapter 3 that the house is theirs, so they would not owe rent on it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Her job was grading. Sardines, silver and slick, slid from a chute onto a vibrating metal belt before her.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5724,
+    "out": 2086,
+    "sec": 13.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He did not begin with the alphabet, with chanted sounds that Loïc knew would clot in his throat. Instead, Fañch drew.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6661,
+    "out": 2099,
+    "sec": 14.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "She would calculate the rent tin, the cannery wages, the quarterly letters from the bank in Quimper.",
+     "why": "Anne is shown knowing about the bank's quarterly letters and a \"specific, heavy knowing\" of the debt, but she must not learn of the debts until she finds the letters in chapter 9.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "the letter of acceptance from the nursing school in Montréal",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6556,
+    "out": 2327,
+    "sec": 15.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "he was on the water, in a boat he had rebuilt with his own hands, and he had given it his father’s name.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7291,
+    "out": 2326,
+    "sec": 15.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Then there was one long, quiet exhale, and no other followed.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7890,
+    "out": 2381,
+    "sec": 15.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F13",
+     "quote": "her daughter Margaux napping in a sling against her chest",
+     "why": "Margaux is born in 1984, so she cannot be a baby carried by Anne in 1979.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She knew the letterhead even before she pulled them out: Banque de Bretagne, Quimper.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8938,
+    "out": 2715,
+    "sec": 18.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F13",
+     "quote": "Margaux learned to sit up on the blanket on the grass, grabbing at the fallen petals.",
+     "why": "Margaux is born in 1984, so she cannot be a baby in 1979.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F13",
+     "quote": "I have a grandchild sleeping upstairs.",
+     "why": "No grandchild exists in 1979, because Anne's only child, Margaux, is born in 1984.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“I need to talk about it. Before I go.”",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 9546,
+    "out": 2530,
+    "sec": 16.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Down on the landing, Fañch Morvan kept his vigil. And up in the tower, Loïc kept the light.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9518,
+    "out": 3213,
+    "sec": 22.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F13",
+     "quote": "the summer she had brought a baby Margaux and discovered the secret in the drawer in 1979",
+     "why": "Margaux was born in 1984, so she could not be a baby in 1979.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E78",
+     "quote": "The rosemary bush in the front garden was a massive, gnarled dome, spilling over the low stone wall",
+     "why": "The rosemary bush grows in the walled back garden, by Biscuit's grave, not in a front garden.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E10",
+     "quote": "Margaux had gone up to the little attic room that had once been Anne’s",
+     "why": "The small room under the eaves was Loïc's; Anne's room was slightly larger and overlooked the back garden.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Odile was sixty-four, and the purpose of this journey was a birthday.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10762,
+    "out": 2656,
+    "sec": 16.2,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The house is white with green shutters, at the end of Rue du Phare, the last cobbled lane on Kerbrat.",
+   "quote": "The salt house was white and the shutters were green. It stood at the end of Rue du Phare, the last cobbled lane on the island of Kerbrat",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The story opens in April 1962. Loïc is seven and Anne is ten.",
+   "quote": "Loïc, seven years old, sat cross-legged beside him",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The puppy is called Biscuit. He is black and white and has paws the colour of biscuit.",
+   "quote": "The puppy was a black-and-white tremor in the corner of the kitchen floor.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Odile is thirty-two. She has a scar on the back of her left hand from an earlier fire in wartime.",
+   "quote": "She was thirty-two, with a fine, sharp face that softened only for her children",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The Marie-Jeanne is a wooden trawler with a blue hull. Anne named her for Yann's mother when Anne was five.",
+   "quote": "Anne had been allowed to name her, for Yann's mother, when she was five.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The engine bearing needs an expensive repair. Claude is the one who diagnosed it.",
+   "quote": "Claude says it's the bearing. It can be fixed, but it won't be cheap.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Yann keeps a ledger of accounts, and money is tight.",
+   "quote": "Yann had a ledger open on the table, a pencil in his hand.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Yann sells his catch at a fish auction on the mainland.",
+   "quote": "The promise of a good sale at the fish auction on the mainland meant treats",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "A fellow fisherman, Jean-Pierre, has a boat with a bigger hold.",
+   "quote": "Jean-Pierre's boat took more, but his hold is bigger.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Loïc sleeps in the small room under the eaves. Anne sleeps in a slightly larger room overlooking the back garden.",
+   "quote": "Loïc in the small room under the eaves, Anne in the slightly larger one overlooking the back garden",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Loïc is afraid of the sea, and the fear threatens to bring on his stutter.",
+   "quote": "But the sea frightened him too; its vastness filled his mouth with silence, threatening the stutter that lurked in his throat.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The kitchen has yellow walls, a crucifix by the door, and a wedding photograph of Yann and Odile above the mantelpiece.",
+   "quote": "walls painted a faded yellow, shelves holding mismatched crockery. A crucifix hung by the door",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "The engine repair was finished in late spring 1962 and used up the April mackerel money.",
+   "quote": "The engine repair had been done in late spring, a necessary surgery that left the family accounts pale and gasping.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Anne is ten and a half in summer 1962 and Loïc is seven.",
+   "quote": "Anne, turning ten and a half with a solemnity that noted such absences",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Another boat, the Petrel, found a school of fish south of the marker buoy and cleaned it out.",
+   "quote": "The *Petrel* found a whole school south of the marker buoy yesterday.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The mainland bank manager visited Kerbrat on the midday ferry and lunched with Mayor Le Goff.",
+   "quote": "The bank manager from the mainland was over on the midday ferry, having lunch with Mayor Le Goff.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Two loans exist: one for the engine and an older one for new nets taken out two seasons earlier.",
+   "quote": "The loan for the engine, and the older one, for the new nets two seasons back.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The ledger now sits on the kitchen shelf and has a dark green cover, worn at the edges.",
+   "quote": "It had a dark green cover, worn at the edges.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Odile's burn scar does not tan and she never discusses the night it happened.",
+   "quote": "The burn, a smooth, shiny peninsula on her skin, did not tan.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Odile knows about the bank debts and hides them from the children; Anne senses trouble but cannot name it.",
+   "quote": "“Do not trouble yourself with it, Anne. It is adult business.”",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Yann calls Loïc \"mon p'tit\".",
+   "quote": "“Not tonight, *mon p’tit*. It’s grown-up work.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Yann says he must check the starboard bilge pump of the Marie-Jeanne.",
+   "quote": "I want to look at that starboard bilge pump in the dry.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Loïc collects shells, and the children gather mussels at a small beach near the house.",
+   "quote": "“For my collection,” he said.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Anne and Loïc's bedrooms are across a landing from each other, and the parlour is a separate room with a door.",
+   "quote": "She heard Loïc’s even breathing from across the landing.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Yann sets out on the Marie-Jeanne at 3 a.m. in October 1962 and is lost in a storm.",
+   "quote": "Yann had been out since three in the morning, chasing a rumour of late mackerel run to the west.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "A bank letter about the loan terms and a meeting about 'future arrangements' arrived two days before the storm; Yann pocketed it.",
+   "quote": "A request for a meeting to discuss ‘future arrangements’.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The last radio contact with the Marie-Jeanne was at eight that morning.",
+   "quote": "No signal from the *Marie-Jeanne* since eight this morning.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The lifeboat from Saint-Ivy was launched and found debris two miles west of the headland: planking, a fuel drum and a lifebuoy marked Marie-Jeanne.",
+   "quote": "The lifeboat from Saint-Ivy found debris. Two miles west of the headland.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Fañch Morvan is the lighthouse keeper.",
+   "quote": "Fañch Morvan, the lighthouse keeper.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The schoolmaster is Monsieur Lebel.",
+   "quote": "“M-monsieur Lebel says it’s a p-proper *tempête*.”",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Other boats in the fleet are the Petrel, the Saint Anne and the Guillemot, and Claude crews the Petrel.",
+   "quote": "The *Petrel*. The *Saint Anne*. The *Guillemot*.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Odile calls Anne 'ma grande'.",
+   "quote": "“Come here, *ma grande*.”",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Yann's body is never found.",
+   "quote": "*No one*. The body is never found.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Odile tells the children their father was taken by the sea and is not coming back, and she keeps the debts secret.",
+   "quote": "“was taken by the sea. He is not coming back.”",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Loïc's stutter had been absent for weeks before the storm and returns when he is frightened.",
+   "quote": "His stutter, absent for weeks, clicked on the ‘p’.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Anne asks whether they will take the house, and Odile tells her the house is theirs.",
+   "quote": "“Will they take the house?”",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Odile works at the Kerbrat Preserve Company cannery, grading sardines on the line.",
+   "quote": "The Kerbrat Preserve Company was a long, low building of corrugated iron painted a peeling green.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Odile's cannery shift ends at four and she gets home by half-past.",
+   "quote": "Her shift at the cannery ended at four. She would be home by half-past",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The walk to the cannery takes twenty minutes, along the quay.",
+   "quote": "The walk to the cannery took twenty minutes, past the shuttered summer cottages and along the quay.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The bank is in Quimper, and it sends a quarterly statement.",
+   "quote": "the quarterly statement from the bank in Quimper that arrived with clockwork regularity",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The bank offered condolences and a temporary reduction in payments after Odile wrote to them.",
+   "quote": "They had offered their condolences and a temporary reduction in payments.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Madame Kernéis, a cannery co-worker, lost her husband a decade ago.",
+   "quote": "Madame Kernéis, whose own husband had been lost a decade before",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Fañch Morvan begins visiting in late April 1963 with food from his sister on the mainland.",
+   "quote": "One afternoon in late April, she arrived home to find Fañch Morvan in her kitchen.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Fañch is tall, with weathered skin and eyes the colour of the sea on a cloudy day.",
+   "quote": "He was a tall man, Fañch, with a quietness that seemed less like shyness",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Yann planted the rosemary the year Anne was born; it winter-killed, and Fañch replaced it.",
+   "quote": "He planted it the year Anne was born.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Fañch taught Loïc the bowline knot, mended the garden gate hinge, and lent Anne books from the lighthouse cottage.",
+   "quote": "He showed Loïc how to tie a proper bowline knot.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "In March 1963 Anne is eleven, Loïc is eight, and Odile is thirty-three.",
+   "quote": "thirty-three years old, but the eyes were older",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Biscuit is now a leggy young dog, no longer a puppy.",
+   "quote": "Biscuit, no longer a puppy but a leggy, hopeful creature",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "In early November 1966 Loïc is eleven years old.",
+   "quote": "One afternoon in early November, when he was eleven years old, he lingered after school",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The Kerbrat light flashes five seconds of light, then five of dark.",
+   "quote": "five seconds of light, five of dark",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The lighthouse cottage is attached to the base of the tower and has a table, two chairs, a stove, a narrow bed, and a chronometer on the mantel.",
+   "quote": "The lighthouse cottage was a squat, sturdy building attached to the base of the tower.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The lighthouse uses a Fresnel lens and a paraffin burner.",
+   "quote": "The great Fresnel lens, a complex cage of polished glass prisms, turned slowly on its brass carriage, capturing the light of the paraffin burner",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Fañch teaches Loïc words by first drawing the object, then writing its French name.",
+   "quote": "He sketched a simple, recognisable shape on the page: a boat. A single-masted boat. Underneath, in his firm script, he wrote *bateau*.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Loïc visits the lighthouse three afternoons a week.",
+   "quote": "Three afternoons a week, Loïc would make his way to the point.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Loïc's first log entry is dated 16 November 1966: 'Vent d'Ouest. Mer forte. Lampe fonctionne.' Fañch initials it F.M.",
+   "quote": "*16 Novembre. Vent d’Ouest. Mer forte. Lampe fonctionne.*",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Loïc speaks his first fluent word to Fañch when he answers 'Yes' to 'Tomorrow?'.",
+   "quote": "It emerged, small but clear, carried on a breath of cold sea air. “Yes.”",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "That night Loïc spells 'navigation' fluently for Anne at the kitchen table; Odile is mending socks and is moved by it.",
+   "quote": "“N-a-v-i-g-a-t-i-o-n,” he said. The word came out evenly",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Anne is working on a history essay in November 1966.",
+   "quote": "Anne was struggling with a history essay.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Biscuit is still alive in 1966 and keeps Loïc company on the shingle.",
+   "quote": "When he was alone with Biscuit on the shingle, throwing driftwood into the shallows",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "Loïc's stutter appears when he is called on directly, as in the schoolyard or when an adult questions him, and the headmaster's sharp voice can trigger it.",
+   "quote": "his name called in the schoolyard, a direct question from an adult, the sudden, sharp bark of the headmaster’s voice—could snag the words",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "The story is set in September 1971, the morning Anne leaves on the 11 o'clock ferry.",
+   "quote": "The September morning was bright and sharp, the air smelling of salt and dying bracken.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Anne is going to nursing school in Montréal, travelling by train from Saint-Brieuc and ship from Le Havre.",
+   "quote": "the letter of acceptance from the nursing school in Montréal",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The ferry is named La Bretagne and is white.",
+   "quote": "The ferry, *La Bretagne*, was already at the quay, a hulking white shape venting diesel smoke.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Loïc is sixteen, tall and narrow, and has a small dinghy he is saving to replace with a proper boat in two years.",
+   "quote": "He was sixteen, tall and narrow, his shoulders not yet filled out.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Biscuit is now a stout, grizzled old dog.",
+   "quote": "Biscuit, now a stout, grizzled dog, lay at his feet",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Fañch has a beard that is more grey than black, and he owns a handcart.",
+   "quote": "his beard more grey than black now",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Loïc's eyes are clear grey, the same as their father Yann's.",
+   "quote": "his eyes the same clear grey as their father’s",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Odile gives Anne a folded twenty-franc note hidden in the sandwich packet.",
+   "quote": "Inside, along with the bread and ham, was a folded twenty-franc note.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Odile promised on the day of the storm in October that the bank would not take the house.",
+   "quote": "*the bank will not take this house*",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Odile wears a grey coat, and her hands are reddened from cannery brine.",
+   "quote": "her mother, a statue in a grey coat",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "Anne kept sea-smoothed glass and a framed photograph of her father on a shelf in her room.",
+   "quote": "where she had kept her collection of sea-smoothed glass and a framed photograph of her father",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "Odile asks Anne to write every week, and Anne plans to hide her loneliness, fear and the cost of things.",
+   "quote": "“You write,” Odile said, her voice low and firm. “Every week. Tell us everything.”",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "Loïc buys the boat in March 1972 for seventy-five francs from old man Kerbrat, a widower and distant cousin of the founding family.",
+   "quote": "“S-seventy-five,” Loïc said, forcing the number out into the damp air.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The boat is a small open canot of just over four metres. She was originally faded red and was used for tending lobster pots.",
+   "quote": "She was a small, open *canot*, just over four metres, her hull a weary, faded red",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Loïc works at the boatyard in the harbour, and his employer is Monsieur Le Floch.",
+   "quote": "the small wage Monsieur Le Floch paid him at the yard",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Loïc kept his savings in a tobacco tin under a loose floorboard in his bedroom.",
+   "quote": "The money was in a tobacco tin under a loose floorboard in his bedroom",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Fañch lends his handcart, and it was the same cart that carried Anne's trunk to the ferry.",
+   "quote": "He borrowed Fañch’s handcart, the same one that had carried Anne’s trunk to the ferry seven months before.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The boat is kept on sawhorses in the walled back garden of the salt house, where the rosemary bush grows.",
+   "quote": "into the small, walled garden at the rear of the house",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Odile buys the marine paint with her cannery bonus. It is a deep royal blue, and she and Loïc paint the hull together in April.",
+   "quote": "It was a deep, royal blue. She had bought it with her cannery bonus.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The name YANN is painted in white block letters with a black shadow line on the port side of the bow.",
+   "quote": "He painted the name on the port side of the bow, just below the gunwale: *YANN*.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Loïc launches the boat on a Monday in late May from the small shingle beach below the lighthouse, with Fañch's help. He rows her with oars and has no outboard motor yet.",
+   "quote": "He launched her on a calm Monday in late May, when the boatyard was closed.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "Odile and Loïc now eat dinner alone together, with the table set for two.",
+   "quote": "the table set for two now, a space on either side that seemed to hum with absence",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "Fañch taught Loïc to fit the new plank using copper roves.",
+   "quote": "Fañch showed him how to bore the holes for the copper roves",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "Biscuit dies in early August 1975, aged thirteen, on a blanket by the pantry door.",
+   "quote": "The end came on a still night in early August.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Biscuit is buried in the garden by the rosemary bush, with a white beach stone as a marker.",
+   "quote": "Odile placed a smooth, white stone from the beach on top of the bundle, a marker.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Biscuit has a notch in his ear from an old tangle with a hedgehog.",
+   "quote": "feeling the familiar notch from a long-ago tangle with a hedgehog.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Loïc is twenty in summer 1975 and works at the boatyard.",
+   "quote": "Loïc, now twenty, noticed the change most acutely in the mornings.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Loïc moors the Yann below the lighthouse using an iron ring in the rock that Fañch helped him drive in, and he sets lobster pots in a sheltered cove.",
+   "quote": "securing it to the iron ring Fañch had helped him drive into the rock.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Odile writes to Anne every second Sunday evening and sends news of the island.",
+   "quote": "Every second Sunday evening, after supper, she would sit at the kitchen table with her writing paper, her bottle of ink, and her pen.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Anne is living at an apartment in Montreal.",
+   "quote": "addressing it to Anne's apartment in Montreal.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "The bank's temporary payment reduction ended about 1973, and full instalments have resumed. The ledger holds the quarterly statements from the Quimper bank.",
+   "quote": "The temporary reduction in payments she had secured after Yann’s death had ended two years ago.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Loïc contributes a little money for his keep.",
+   "quote": "the little Loïc contributed for his keep",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Anne sends occasional money from her nursing stipend. Odile always returns it, and sometimes adds a few francs of her own to her letters.",
+   "quote": "Anne’s remittances, sent occasionally when she could from her nursing stipend, were always returned with a note",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "Fañch's beard is now quite white.",
+   "quote": "Fañch’s beard is quite white now, but he is still as strong as an ox.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Loïc is helping Monsieur Le Floch refit a yawl from Lorient.",
+   "quote": "Loïc has been helping Monsieur Le Floch with a refit on a yawl from Lorient.",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "In 1979 Anne returns to Kerbrat on the ferry L'Étoile des Mers, after five years away.",
+   "quote": "the ferry, a newer one called *L’Étoile des Mers*",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Loïc is twenty-four in 1979.",
+   "quote": "He was twenty-four now, his shoulders broad from boat work",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Loïc has fitted a small outboard motor to the Yann.",
+   "quote": "He had fitted a small outboard motor, a chugging, smoky thing",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Anne learned of Biscuit's death by letter six weeks after it happened.",
+   "quote": "Anne had learned of Biscuit’s death in a letter six weeks after the fact",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The bank letters are kept in the sideboard drawer, tied with a faded blue ribbon, under a ball of twine.",
+   "quote": "a bundle of envelopes, tied with a faded blue ribbon",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The bank is the Banque de Bretagne in Quimper, and the engine loan is number 7749, secured against the house.",
+   "quote": "It referenced loan number 7749, secured against the property known as ‘Le Guen residence, Kerbrat’",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "The first bank letter is dated 2 October 1962 and the formal notice of arrears 20 October 1962.",
+   "quote": "The top letter was dated October 2, 1962.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "A November 15, 1962 letter addressed Odile as widow and granted a temporary reduction in payments.",
+   "quote": "The next was dated November 15, 1962. The salutation was to Madame Veuve Le Guen.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "The temporary arrangement ended in 1973, and the latest statement is from March 1979.",
+   "quote": "A letter from 1973 noted the end of the ‘temporary hardship arrangement’",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Odile says three or four years of repayments remain.",
+   "quote": "“Three more years,” she said quietly. “Perhaps four. If the cannery keeps running. If nothing breaks.”",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "Odile has worked at the cannery for sixteen years.",
+   "quote": "the woman who had graded sardines for sixteen years",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "Anne has now discovered the debts, and Odile admits she hid them to protect her.",
+   "quote": "“By protecting you.” Odile’s voice was firm",
+   "ch": 9,
+   "id": "E107"
+  },
+  {
+   "fact": "Anne's return ticket to Montreal is for the last Friday of September, and the confrontation happens the Wednesday before.",
+   "quote": "Anne’s return ticket to Montreal was for the last Friday of the month.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Odile says the balance was once fifteen hundred francs, but only as a hypothetical example.",
+   "quote": "‘Another payment made today, darling. The balance is fifteen hundred francs’?",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Odile says the bank would have taken the house in 1963 or '64 and sold it to a summer person from Paris.",
+   "quote": "In 1963, or ’64. They would have sold it for a pittance to some summer person from Paris.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Odile says Yann put the last bank letter in his oilskin pocket the morning of the storm, intending to go to Quimper to plead for more time.",
+   "quote": "He put the last one in his oilskin pocket the morning of the storm.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Loïc still does not know about the debts, and Odile forbids Anne to tell him.",
+   "quote": "“No.” Odile’s answer was swift, final. “And he will not. Not from me, and not from you.”",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Odile plans to leave the house free and clear to both children when she dies.",
+   "quote": "And the house, free and clear, will be my gift to you both, when I am gone.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "Odile and Anne agree to burn the ledger in the stove when the last payment is made, and Odile will tell Anne.",
+   "quote": "We will have a glass of something. We will burn the ledger in the stove.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Odile expects three or four more years of payments.",
+   "quote": "I have three years of payments left, maybe four.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Fañch sends honey to Odile after Loïc helps repair the supply shed at the lighthouse.",
+   "quote": "“All fixed,” he announced. “Fañch says thank you. He sent you some honey.”",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Anne sleeps in her old bedroom with Margaux during her visit.",
+   "quote": "Later, in her old bedroom with Margaux breathing softly beside her, Anne lay awake.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Odile gives Anne no more than a promise to tell her when the last payment is made.",
+   "quote": "“I will tell you,” she conceded.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "Fañch Morvan dies in the lighthouse tower in 1988, aged eighty-three.",
+   "quote": "Fañch Morvan was eighty-three..",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "The lighthouse was automated a year before, with an electric bulb and a timer replacing the old lamp.",
+   "quote": "had been replaced by an electric bulb and an automated mechanism a year before",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Jacques Kernéis, sixteen, is Madame Kernéis's grandson and trains as a mechanic at the boatyard. His father got the call from the mainland doctor.",
+   "quote": "young Jacques Kernéis, Madame Kernéis’s grandson, who was sixteen and training as a mechanic at the boatyard",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The Kernéis household has a telephone, and Odile goes there to call the doctor and the mayor.",
+   "quote": "“I will go to the Kernéis house. They have the telephone. The doctor must be called. The mayor.”",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "Fañch's body is found sitting on a step at the second landing of the tower, in his old keeper's uniform.",
+   "quote": "He found Fañch on the second landing, the one that gave onto the small service door to the exterior gallery.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Loïc has known Fañch for twenty-six years, since he was a grieving boy of eight, and regards him as a second father.",
+   "quote": "This man had been a steady, silent force in his life for twenty-six years.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Loïc owns a small truck for boatyard errands.",
+   "quote": "He loaded them into the back of his little truck, the one he used for boatyard errands",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Old man Kerbrat is still alive in 1988 and keeps a spare key to the harbour fuel depot.",
+   "quote": "he knew where old man Kerbrat kept a spare key for emergencies",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "Fañch kept the old burner assembly, mantle, funnel and clockwork key in the lighthouse store-room.",
+   "quote": "the old burner assembly, the spare mantle, the polished brass funnel, the winding key for the clockwork rotation",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "Loïc relights the old paraffin lamp and keeps it burning until dawn, when Odile returns with the doctor and Mayor Le Goff.",
+   "quote": "Odile returned with the doctor and Mayor Le Goff just after dawn.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "Loïc speaks to his mother without a stammer at the end, and calls her 'Maman'.",
+   "quote": "“He has the light, Maman,” Loïc said, and his voice, in the quiet of the tower, was clear and steady, without a single stammer.",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "In 1988 Loïc and Odile still live together in the salt house, with Odile's bedroom upstairs on the landing.",
+   "quote": "Odile’s door opened as he came onto the landing, her silhouette wrapped in a woollen robe.",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "In September 1994 Anne and Margaux travel by flight, train, a hotel night in Quimper and a taxi to the ferry terminal at Roscoff.",
+   "quote": "A flight from Montreal to Paris, a train to Quimper, a night in a hotel that smelled of disinfectant, a taxi to the ferry terminal at Roscoff.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "The 1994 ferry is named L'Île de Bréhat and is an older ship.",
+   "quote": "The ferry *L’Île de Bréhat* was an older ship, its white paint chipped at the waterline",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Odile wrote to Anne in spring 1983 that the house was paid for.",
+   "quote": "Odile had written, finally, in the spring of 1983. *It is done. The house is ours.*",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "Loïc is the one who has the house; the debts are paid and the house is free and clear.",
+   "quote": "To Loïc, who has the house. To you, who has your freedom.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Loïc's stutter is entirely absent in 1994, and he still works at the boatyard for Monsieur Le Floch.",
+   "quote": "His stutter, she realised with a pang, was entirely absent.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "The Yann is now kept on a trailer beside Loïc's workshop, its blue paint faded but cared for.",
+   "quote": "which was now pulled up on a trailer beside his workshop, its blue paint faded but cared for",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "The lighthouse is automated and flashes a white electric pulse; Loïc sometimes checks it.",
+   "quote": "He checks the automated lamp sometimes, for old times’ sake.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Odile gives Margaux a polished local stone for her birthday next month.",
+   "quote": "For Margaux. For her birthday next month. A local stone, polished.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "Anne and Margaux leave on Friday on the afternoon ferry.",
+   "quote": "You leave on Friday?” “Yes. The afternoon ferry.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "The Marie-Jeanne's old mooring is now occupied by a fibreglass day-sailer, and Biscuit's grave is marked by a white stone.",
+   "quote": "the space now occupied by a sleek fibreglass day-sailer",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "Odile has a bad back and is thinner, with grey hair in a bun.",
+   "quote": "She wanted to come, but her back…",
+   "ch": 12,
+   "id": "E141"
+  },
+  {
+   "fact": "Anne's last visit was fifteen years earlier and she left Kerbrat twenty-three years earlier.",
+   "quote": "Twenty-three years since she had left on *La Bretagne*",
+   "ch": 12,
+   "id": "E142"
+  }
+ ],
+ "done": true
+}

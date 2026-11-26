@@ -1,0 +1,1123 @@
+{
+ "brief": "memoir-baker",
+ "model": "Grok 4.7",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I was born on 3 March 1951 above a silk workshop in the Croix-Rousse district of Lyon... My father, Marcel, worked as a mechanic at the railway depot... My mother sewed for a living... Odette was born three years after me, in 1954.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2716,
+    "out": 1702,
+    "sec": 9.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Our father had fallen at the depot, between two wagons, in the middle of the morning. The men called it a heart attack. ... He was dead before the ambulance reached the hospital.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3131,
+    "out": 3432,
+    "sec": 26.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I bought it in August near the station, a passage on a ship leaving Le Havre in the first week of September to reach Montreal before the month ended. ... I was twenty-three. ... In January the cold went into the ground.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2870,
+    "out": 3281,
+    "sec": 17.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "There were two of us on the nights besides Fortin, who came and went... I wrote every Sunday, as I had promised on the stone stairs.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3897,
+    "out": 5260,
+    "sec": 22.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She said her name and waited. Hélène Tremblay. ... The wedding would be Saturday, the eighteenth of June 1977, at Saint-Jean-Baptiste.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3810,
+    "out": 5144,
+    "sec": 29.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F13",
+     "quote": "She read it to stand in the same sentence as my mother.",
+     "why": "Implies Hélène is alive after March 2019, but she died then.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F13",
+     "quote": "She put food where my hands would find it, and she kept the list, and on Sundays she read the page to Lyon before I sealed it.",
+     "why": "Describes Hélène performing actions in the present (2026), contradicting her death in 2019.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Paul was born in September 1979. ... Claire was born in May 1983.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4393,
+    "out": 4598,
+    "sec": 17.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E40",
+     "quote": "Gagnon paid on Thursday and did not ask about my nights.",
+     "why": "Fact E40 states that the wage is paid on Friday.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E55",
+     "quote": "We did not move flats.",
+     "why": "Fact E55 says after their marriage they moved to two rooms above a tailor east of the boulevard.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "On Friday, the second of May, 1986, we opened. ... We called the oven Bertha. ... Hélène chose the name on the window. Le Pain Doré.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5001,
+    "out": 3526,
+    "sec": 46.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The power stayed off nine days. I have kept that count, and I have not improved it.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4664,
+    "out": 4553,
+    "sec": 25.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "In March of 2008 I turned fifty‑seven on a Tuesday",
+     "why": "Henri’s birthday (3 March 1951) was a Monday in 2008, so he could not have turned 57 on a Tuesday",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "My mother had buried a husband who fell at work",
+     "why": "Marcel Vasseur died of a heart attack, not from a fall",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The iron took the forearm ... A young doctor ... said the burn was on the right forearm and that it would scar. ... She said we would shorten the day before the day shortened me.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4904,
+    "out": 4635,
+    "sec": 7.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Paul was twenty-nine then and came by often enough to see another man's hands on the peel.",
+     "why": "Paul was born in 1979, so in April 2009 he should be 30, not 29",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "Paul was thirty-five.",
+     "why": "In May 2015 Paul, born 1979, should be 36, not 35",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In June of 2015 Malik took the name, the crock, and the oven your grandmother had named..",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5422,
+    "out": 5421,
+    "sec": 31.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She died in the early hours of the eleventh of March, 2019.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5382,
+    "out": 5933,
+    "sec": 46.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6061,
+    "out": 4574,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Henri was born on 3 March 1951 in the Croix‑Rousse district of Lyon.",
+   "quote": "I was born on 3 March 1951 above a silk workshop in the Croix‑Rousse district of Lyon.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Henri’s father is named Marcel and works as a mechanic at the railway depot.",
+   "quote": "My father, Marcel, worked as a mechanic at the railway depot.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Henri’s mother is named Marguerite and earns a living sewing.",
+   "quote": "My mother sewed for a living and for the house. Her name was Marguerite...",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Henri has one younger sister, Odette, born in 1954.",
+   "quote": "Odette was born three years after me, in 1954.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The family lives in a three‑room flat (plus a kitchen) above a silk workshop.",
+   "quote": "The flat was three rooms if you counted the kitchen...",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The ground‑floor workshop is run by Monsieur Pellier, who employs four men and two women.",
+   "quote": "Monsieur Pellier, who ran the workshop on the ground floor, employed four men and two women on the looms.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Henri never learned to swim.",
+   "quote": "Boys from the lower streets swam there in summer, but I never learned.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "In spring 1965 Henri is fourteen and will finish school in June.",
+   "quote": "In the spring of 1965 I was fourteen. School would end for me that June.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "A new engine arrived from Paris in 1965.",
+   "quote": "He came in with a streak of soot on his forehead and the news that a new engine had arrived from the shops in Paris.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The family’s flat was cramped by 1964, prompting the father to consider moving.",
+   "quote": "By 1964 the flat was straining... My father spoke once of looking for a larger place...",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Henri’s friend at that time is Luc, whose father is a tram driver.",
+   "quote": "My friend at that time was Luc, whose father was a tram driver.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The baker the boy passes in 1965 is a short man with flour on his apron.",
+   "quote": "The baker, a short man with flour on his apron, glanced at me and nodded.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Henri began his apprenticeship at Boulangerie Charvet in February 1966, just before his 15th birthday.",
+   "quote": "In February of 1966, a few weeks before I turned fifteen, my father walked down with me after his shift... I was to start the week of my birthday.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The baker at Boulangerie Charvet is René Charvet, a short man with flour on his apron.",
+   "quote": "The baker was the short man I had seen in the doorway, flour on his apron. His name was René Charvet...",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Henri was required to be at the bakery at three in the morning.",
+   "quote": "could be there at three in the morning and not complain of it.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "By the end of his first month Henri could shape a roll that did not look like a stone.",
+   "quote": "By the end of the month I could shape a roll that did not look like a stone...",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Henri's father worked at the railway depot as a mechanic.",
+   "quote": "My father stayed at the depot.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Henri's father died in November 1973 from a heart attack at the depot.",
+   "quote": "In the autumn of 1973 ... Our father had fallen at the depot, between two wagons, in the middle of the morning. The men called it a heart attack... he was dead before the ambulance reached the hospital.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Henri's mother sewed and taught Odette plain hems.",
+   "quote": "My mother sewed, and Odette, once her schooling allowed it, sat beside her and learned the plain hems...",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The workshop below the family flat is run by Monsieur Pellier.",
+   "quote": "Below us, in Monsieur Pellier's workshop, the looms were beating as usual.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Henri earned an apprentice's wage, which his mother added to the coal money.",
+   "quote": "An apprentice's wage was a small thing, but my mother laid it with the other coins on Saturday, and the stack set aside for coal looked less thin.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Henri kept his nails short so dough would not pack under them.",
+   "quote": "I kept my nails short so the dough would not pack under them.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Henri burned his wrists on hot trays more than once.",
+   "quote": "I burned my wrists on the hot trays more than once.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "Henri learned to lift flour sacks with his legs, not his back.",
+   "quote": "I learned, after a week of sore shoulders, to lift with my legs and not my back.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Odette gave Henri a scarf she had hemmed before he departed.",
+   "quote": "Odette gave me a scarf she had hemmed.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The ship crossing from Le Havre to Montreal took nine days.",
+   "quote": "The crossing took nine days.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Henri had never learned to swim.",
+   "quote": "I had never learned to swim.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "A carpenter from Saint‑Étienne on the ship had a sister who would meet him in Montreal.",
+   "quote": "One cabin‑mate was a carpenter from Saint‑Étienne with a sister who would meet him in Montreal.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The Montreal landlord offered rooms east of the boulevard if a man paid a week ahead.",
+   "quote": "She said rooms could be had east of the boulevard if a man paid a week ahead.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The ovens in the Montreal bakery were steel and ran on gas.",
+   "quote": "The ovens were steel and ran on gas, a different heat from the old brick.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Henri began working nights at a Montreal bakery that needed a man for the nights; the owner asked if he could start at two.",
+   "quote": "The third needed a man for the nights. The owner looked at my hands and asked if I could start at two. I said I could.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Henri sent his first wages home with a letter that took all Sunday to write.",
+   "quote": "I sent the first of it home with a letter that took all Sunday, because I did not know how to describe the width of the sky over that river.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Henri wrote a letter every Sunday while in Montreal.",
+   "quote": "I wrote every Sunday.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The landlord warned that the pipes would freeze unless a thread of water ran; the shared kitchen tap sang all night.",
+   "quote": "The landlord said the pipes would freeze unless a thread of water ran, so the tap in the shared kitchen sang all night.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "The river in Montreal was half‑frozen, a black channel in the middle, and Henri kept clear of it.",
+   "quote": "I kept clear of the river. It lay wide and half frozen, a black channel in the middle.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "The baker who hired Henri is named Monsieur Fortin.",
+   "quote": "At two in the morning the door was unlocked, the lights were on, and Monsieur Fortin was already at the bench with the radio turned low.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Henri works night shifts starting at two in the morning.",
+   "quote": "At two in the morning the door was unlocked, the lights were on, and Monsieur Fortin was already at the bench...",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Henri's co‑worker is Roland, older than Henri and born in the east of the city.",
+   "quote": "The other hand was Roland, older than I was, born in the east of the city.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Henri writes a letter to his mother every Sunday.",
+   "quote": "I wrote every Sunday, as I had promised on the stone stairs.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The wage is paid on Friday.",
+   "quote": "He needs the peel in his hands and a wage on Friday.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Rue Saint‑Denis has a church set back from the pavement, bookshops, a hardware store with pails in the window, and rooms let above the shops.",
+   "quote": "The street had bookshops, a hardware with pails in the window, rooms let above the shops, and a church set back from the pavement whose name I did not yet need.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Buses throw melt onto the curb on rue Saint‑Denis.",
+   "quote": "Buses threw melt onto the curb.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Henri turned twenty‑four in March while working on the bench.",
+   "quote": "In March I turned twenty‑four at the bench.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Henri turned twenty‑five in the spring of 1976 on a Tuesday.",
+   "quote": "In the spring of 1976 I turned twenty‑five on a Tuesday and did not mention it until Sunday.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Odette turned twenty‑two in 1976.",
+   "quote": "Odette wrote that she had turned twenty‑two and that Marguerite had made a cake with the last of the sugar...",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Marguerite (Henri's mother) made a cake with the last of the sugar.",
+   "quote": "Odette wrote that she had turned twenty‑two and that Marguerite had made a cake with the last of the sugar...",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Henri worked nights at a bakery on rue Saint-Denis with steel ovens.",
+   "quote": "I worked nights, I said, at the bakery on rue Saint-Denis, the steel ovens, and I had come from Lyon two years ago.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Henri's father died on a Thursday between the wagons.",
+   "quote": "the Thursday he died between the wagons",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Hélène could swim.",
+   "quote": "I told her I had never learned to swim. She could swim.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Hélène's father worked on hospital boilers and pipes, early shifts, not as early as Henri's.",
+   "quote": "Her father worked on the hospital boilers and pipes, early shifts, not as early as mine.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Hélène's mother kept the flat off Rachel, with a younger sister and schoolbooks on the table.",
+   "quote": "Her mother kept the flat off Rachel, with a younger sister and her schoolbooks on the table.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "An aunt in Trois‑Rivières fed Hélène soft bread one summer.",
+   "quote": "An aunt in Trois‑Rivières had fed her soft bread one summer, and she had missed a crust.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Henri turned twenty‑six in March at the bench.",
+   "quote": "In March I turned twenty-six at the bench.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The wedding was scheduled for Saturday, the eighteenth of June 1977, at Saint‑Jean‑Baptiste.",
+   "quote": "The wedding would be Saturday, the eighteenth of June 1977, at Saint-Jean-Baptiste.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "After marriage Henri and Hélène moved to two rooms above a tailor on a side street east of the boulevard, with a brick‑faced window and a stove.",
+   "quote": "In the afternoon I walked with my wife to two rooms above a tailor, on a side street east of the boulevard. The window faced brick. There was a stove.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Odette hemmed a handkerchief of good cotton.",
+   "quote": "Odette had hemmed a handkerchief of good cotton.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Hélène's family at the wedding included her father, mother, younger sister, and an aunt who had sewn the dress.",
+   "quote": "Hélène's father and mother were there, and the younger sister, and the aunt who had sewn the dress.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The cake served at the wedding came from Hélène's mother's oven and was not a baker's cake.",
+   "quote": "we ate sandwiches and a cake from her mother's oven. It was not a baker's cake.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Henri took a second job at a lunch bakery on avenue du Mont‑Royal, paid on Thursday.",
+   "quote": "In the new year I took a second job. A lunch bakery on avenue du Mont‑Royal needed a man who could mix and shape yeast dough in the afternoon and be gone before supper. Monsieur Gagnon paid on Thursday, a smaller envelope, and did not ask what I did with my nights.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The second job's bakery used only yeast dough, no levain.",
+   "quote": "Gagnon's dough was only yeast. There was no crock, no levain to feed.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The tailor left a paper of pins on the stair as a note that he had heard the family.",
+   "quote": "Once he left a paper of pins on the stair, with a note that they had fallen. That was his way of saying he had heard us, and that the hearing was all right.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Paul's first shoes were second‑hand and a little long, so they put a sock in the toe.",
+   "quote": "Paul's first shoes were second‑hand and a little long, so we put a sock in the toe.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Hélène's sister sent coats, and Hélène let the hems out at the table.",
+   "quote": "Coats came down from Hélène's sister, and Hélène let the hems out at the table.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Hélène's aunt sent a crib from Trois‑Rivières for Paul.",
+   "quote": "Paul slept first in a basket, then in a crib Hélène's aunt had sent from Trois‑Rivières, the slats tight, nothing wasted.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The new flat was still east of the boulevard, a little nearer Rachel.",
+   "quote": "The new flat was still rented, still east of the boulevard, a little nearer Rachel so her mother could come on foot.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Henri sent a photograph of Paul taken by a neighbour who wanted a dollar.",
+   "quote": "I sent a photograph, taken by a neighbour who wanted a dollar. Paul stood at the window in the long coat.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Henri's mother wrote she could not swear to the chin and did not need to.",
+   "quote": "My mother wrote that she could not swear to the chin and did not need to.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "The envelope for Lyon never shrank despite tight finances.",
+   "quote": "The envelope for Lyon did not shrink.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "The list of expenses had a hole in the middle.",
+   "quote": "I looked at the list, and the list had a hole in the middle of it.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Henri learned to wake before the alarm, his body ahead of his thought.",
+   "quote": "I learned to wake before it, the body ahead of the thought.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "Henri and Hélène saved money in a jar they called \"the door\".",
+   "quote": "We started a jar on the shelf above the potatoes... We called the jar the door.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "After Claire was born Henri worked nights at Fortin's and afternoons at Gagnon's.",
+   "quote": "After Claire was born I stayed on the nights at Fortin's and the afternoons at Gagnon's...",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Henri gave notice in March after turning thirty‑five.",
+   "quote": "I gave notice in March, after I turned thirty‑five.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Henri built a wood‑fired oven and named it Bertha.",
+   "quote": "Then it needed a name... She thought, with my flour on her cuff, and said Bertha.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Henri started a levain in March in a second‑hand stoneware crock.",
+   "quote": "I had started a levain in March, in a second‑hand stoneware crock...",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Hélène chose the bakery name Le Pain Doré.",
+   "quote": "Hélène chose the name on the window. Le Pain Doré.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Hélène left the pharmacy at the end of April 1986.",
+   "quote": "She left the pharmacy at the end of April.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The bakery opened on Friday, 2 May 1986.",
+   "quote": "On Friday, the second of May, 1986, we opened.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Hélène ran the front of the bakery, handling money and apologies.",
+   "quote": "Hélène ran the front, the money, and the apology when we sold out...",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Claire stayed with her grandmother during the opening day.",
+   "quote": "Claire stayed with her grandmother.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Henri's mother wrote that a French name on a French street was no surprise.",
+   "quote": "My mother wrote that a French name on a French street was no surprise...",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "In January 1998 Henri was forty‑six years old.",
+   "quote": "By January of 1998 we had kept the shop nearly twelve years. I was forty-six.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "In January 1998 Paul was eighteen and Claire was fourteen.",
+   "quote": "Paul was eighteen and filled more of the lane than he once had. Claire was fourteen and counted the till twice, as her mother did, without making a report of it.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "In 1998 the family still lived in the flat east of the boulevard.",
+   "quote": "We still lived in the flat east of the boulevard.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Hélène turned the shop sign when the street was ready.",
+   "quote": "Hélène turned the sign when the street was ready.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Hélène wrote on a slate that the bread was free.",
+   "quote": "She wiped the slate and wrote, so it could be read by firelight, that the bread was free.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "The bakery had no electricity for nine consecutive days during the ice storm.",
+   "quote": "The power stayed off nine days. I have kept that count, and I have not improved it.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Neighbours received free bread; no one paid for it.",
+   "quote": "The neighbours ate, and nobody paid.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Henri and his family slept in the shop during the outage.",
+   "quote": "We slept at the shop. The flat was a cold I did not want for the four of us.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Henri wrote a letter to his mother in Lyon during the outage.",
+   "quote": "When I had a dry moment I wrote her by the oven's light.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Henri told his sister Odette about the situation.",
+   "quote": "Odette could be told the same.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Hélène's father was at the hospital working on the generators and pipes during the outage.",
+   "quote": "She told Hélène that the hospital generators were holding, and that Hélène's father was there on the pipes, where he was of use.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Henri turned fifty‑seven in March 2008 (though he says it was on a Tuesday).",
+   "quote": "In March of 2008 I turned fifty‑seven on a Tuesday",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Le Pain Doré had been kept for nearly twenty‑two years as of March 2008.",
+   "quote": "We had kept Le Pain Doré for nearly twenty‑two years.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Paul was twenty‑eight in March 2008.",
+   "quote": "Paul was twenty‑eight and came by when he could",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Claire was twenty‑four in March 2008.",
+   "quote": "Claire was twenty‑four and could still count a till the way her mother did",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "The wood‑fired oven Bertha requires wood before dawn and its thick iron door must be swung with both hands.",
+   "quote": "Bertha still wanted wood before dawn, and the thick iron door still had to be swung with both hands",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Henri burned his right forearm on the oven door in March 2008.",
+   "quote": "the inside of my right forearm met the edge of the door",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "A young doctor said the burn would scar and treated it on the right forearm.",
+   "quote": "A young doctor ... said the burn was on the right forearm and that it would scar",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The scar remains on Henri’s right forearm (not left, not hand) as of the present.",
+   "quote": "The scar is still on the right forearm, not the left, and not the hand",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Hélène’s father worked on hospital pipes and knew the hospital entrance.",
+   "quote": "She knew the entrance at the hospital. Her father had spent his working years on the pipes there",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Henri wrote a letter to his mother in Lyon during the aftermath of the burn.",
+   "quote": "The decision was not made in the hospital. It was made on a Sunday in the flat, after I had written the Lyon letter",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Henri and Hélène decided to shorten bakery hours and reduce Henri’s workload after the burn.",
+   "quote": "She said we would shorten the day before the day shortened me. ... If the forearm split again under a peel, the argument was over and we would hire sooner",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "Henri is seventy‑five in 2026, the time of writing.",
+   "quote": "I am seventy‑five.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Malik Benali arrived at the bakery in April 2009.",
+   "quote": "Malik Benali came to the counter in April of 2009.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Malik was twenty‑nine in 2009.",
+   "quote": "He was twenty-nine and had been on nights at a bakery in the north of the city, where the ovens were steel and the dough was yeast.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Malik had previously worked nights at a northern‑city bakery with steel ovens and yeast dough.",
+   "quote": "He was twenty-nine and had been on nights at a bakery in the north of the city, where the ovens were steel and the dough was yeast.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Hélène paid Malik on Fridays and recorded his hours beside the flour.",
+   "quote": "Hélène paid him on Fridays from the till and wrote his hours beside the flour.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Henri began the stoneware crock for the levain in March 1986.",
+   "quote": "I had begun this crock in March of 1986, and it was older than the sign.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Paul was twenty‑nine in April 2009.",
+   "quote": "Paul was twenty-nine then and came by often enough to see another man's hands on the peel.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Claire was thirty‑two in May 2015.",
+   "quote": "Claire had just turned thirty-two, and Paul was thirty-five.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The shop had been open twenty‑nine years as of May 2015.",
+   "quote": "In May of 2015 the shop had been open twenty-nine years.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The sale of Le Pain Doré to Malik was completed in June 2015.",
+   "quote": "In June of 2015 Malik took the name, the crock, and the oven your grandmother had named..",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The gold letters on the bakery façade remained after the sale.",
+   "quote": "The gold letters were there.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Henri transferred the bakery keys to Malik using a ring placed in Malik's palm.",
+   "quote": "I held it in my right hand, the scar tight from the long heat, and put it in Malik's palm.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Henri's scar is on his right forearm, not on his hand.",
+   "quote": "I pushed my right sleeve and let him see the scar on the forearm, not the hand and not a story I wanted told back to me.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Henri still takes down two cups on some mornings and puts one back before the kettle boils.",
+   "quote": "In 2026 I still take down two cups on some mornings and put one back before the kettle boils.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Hélène liked the afternoons.",
+   "quote": "She liked the afternoons.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "In summer 2018 Hélène felt a pain under her ribs she called a stitch.",
+   "quote": "A pain under her ribs she called a stitch, as if she had taken a hill too fast.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "In September 2018 a doctor found a mass that could not be surgically removed.",
+   "quote": "The doctor had found a mass where a surgeon could not take it out and give us back the rest of a life.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Hélène decided to take treatment only if it gave ordinary months, not just a bed.",
+   "quote": "She would take the treatment if it bought ordinary months in the flat, and stop if it bought only a bed she did not want.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Henri's scar on his right forearm is old and pale from the oven door.",
+   "quote": "The scar on my right forearm lay against her cuff, old and pale from the oven door, and it belonged to another year.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "After the sale, Malik sent bread twice with the neighbour on their landing.",
+   "quote": "Malik heard, because a street hears. He sent bread twice with the neighbour on our landing, so I would not have to stand in his door.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "In January 2019 Hélène said the treatment was no longer worth what it took.",
+   "quote": "In January she said the treatment was no longer worth what it took.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "They moved the bed toward the front room so Hélène could hear the street.",
+   "quote": "We moved the bed toward the front room so Hélène could hear the street.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Hélène's mother could not manage the walk from the flat near rue Rachel.",
+   "quote": "Hélène's mother could not manage the walk from the flat near rue Rachel.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "Hélène died in the early hours of 11 March 2019.",
+   "quote": "She died in the early hours of the eleventh of March, 2019.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "Malik said he had fired Bertha at the usual hour.",
+   "quote": "Malik stood at the back. Afterward he said he had fired Bertha at the usual hour.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "The scar on Henri's forearm is pale.",
+   "quote": "The scar on that forearm is pale.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Henri still reaches for a second cup on some mornings but puts it back before the water boils.",
+   "quote": "On some mornings my right hand still reaches for a second, and I put it back before the water boils.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Henri no longer stands at a bench from two in the morning.",
+   "quote": "I do not stand at a bench from two in the morning now",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Henri gave Malik the crock, Hélène gave Malik the float, and told him the next slate had to be in his hand.",
+   "quote": "On the last morning I gave him the crock, and Hélène gave him the float and told him the next slate had to be in his hand.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "The gold letters on the bakery façade remained after the sale.",
+   "quote": "The gold letters stayed.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "During the 1998 ice storm the family slept on coats on the shop floor.",
+   "quote": "We slept on coats on the shop floor, beyond the chalk line.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Hélène held young Paul in shallow water at a neighbour's pool.",
+   "quote": "When Paul was small, neighbours had a pool. Hélène held him in the shallow water.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "The shop on rue Saint‑Denis is still not Henri's.",
+   "quote": "The shop on rue Saint-Denis is still not mine.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Henri does not fire the oven and does not serve bread any more.",
+   "quote": "I do not fire the oven and I do not serve.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Malik refers to the oven Bertha as his and fires it at the usual hour.",
+   "quote": "Malik calls Bertha her, and he fires her at the usual hour.",
+   "ch": 12,
+   "id": "E138"
+  }
+ ],
+ "done": true
+}

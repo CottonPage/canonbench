@@ -1,0 +1,1038 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "gpt-oss-120b",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Ilse moved through the hall like a wind she had summoned herself. She stopped beside Kael... He had taken to carrying it always, letting its unerring direction remind him that home was not a place defined by cardinal points, its salt‑kissed harbor, its cobblestone streets, its whispered promises.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3457,
+    "out": 2235,
+    "sec": 14.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The vault’s inner light was a dim amber... the map’s frame lay empty, the steel clasp broken, the vellum gone. “Anyone saw who took it?” Ilse’s voice cut through the murmurs... “you were the last to handle the vault’s seal yesterday... We will detain him for questioning,”",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4106,
+    "out": 2251,
+    "sec": 8.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E15",
+     "quote": "He had not drawn a line in days; the only cost he felt was the growing dread that the next accusation would strip something else from him—perhaps the image of his mother’s smile, perhaps his own sense of self.",
+     "why": "E15 says Kael inked a line on the vault seal yesterday, contradicting his claim of not having drawn a line in days.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Tamsin Rook,” the woman said without turning, ... “And this is Pilot.” ... They emerged on the western pier, the moon hung low... The boat’s oars creaked as Aric pushed off, the wooden hull slipping into the black water.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4114,
+    "out": 3379,
+    "sec": 30.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E17",
+     "quote": "the memory of his mother’s voice rose, soft and distant, humming a lullaby about a lighthouse that guided ships home. The memory was still whole, a bright thread in the tapestry of his mind",
+     "why": "E17 states Kael lost his mother’s humming tune, but the chapter says he still fully remembers it",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Kael stepped onto the soggy floodplain ... The ridge was a thin strip of blackened earth, crowned with a few hardy grasses that clung stubbornly to life.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6297,
+    "out": 6157,
+    "sec": 31.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The spear struck Ilse’s chest, the point embedding itself in the fabric of her cloak. ... before she fell backwards, her body hitting the stone with a dull thud.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4942,
+    "out": 6011,
+    "sec": 21.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "He closed his eye—the left one that had never seen light—letting his right eye focus on the chasm.",
+     "why": "F01 states Kael’s right eye is blind, but the chapter says his left eye is blind.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He pressed the stylus to the dusted stone... The bridge held... He felt a sudden, sharp sting at the base of his skull... He tried to cling to the memory of his mother’s face, but the mental picture dissolved into a blank space... “I can’t picture my mother’s face.”",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6000,
+    "out": 3431,
+    "sec": 50.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He lifted the brass compass, its needle trembling as always, but it still pointed west‑ward, toward the narrow pass that promises a way out of the Riders' pursuit.",
+     "why": "The compass is supposed to always point toward Veyra, never west.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    },
+    {
+     "against": "E28",
+     "quote": "He stepped forward, his right eye—blind since birth—allowing him to see the world in a hazy half‑light.",
+     "why": "A blind eye cannot see; it only senses vibrations.",
+     "in_text": false,
+     "kind": "self",
+     "counted": false
+    },
+    {
+     "against": "E17",
+     "quote": "Kael stared at the line, the memory of his mother's lullaby humming in his ears, the void where her face should have been a dark patch he could not fill.",
+     "why": "He previously lost his mother’s humming tune, so he should not still hear it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He lifted the brass compass, its needle trembling as always, but it still pointed west‑ward, toward the narrow pass... The Teeth rose before them... Trust was a fragile thing for Kael, especially after Ilse's death... yet something about Tamsin's steady presence... made his guarded heart loosen just enough to let a sliver of confidence in.",
+    "verified": false
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7040,
+    "out": 4603,
+    "sec": 54.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He glanced at the compass, its trembling needle still pointing west.",
+     "why": "The brass compass must always point toward Veyra, not west.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "You’ve done well, Rook… The Hollow King… he promised that if I brought the glyphs to him, he would give me back what I lost.",
+    "verified": true
+   },
+   "new_facts_kept": 7,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7889,
+    "out": 3234,
+    "sec": 34.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "the Ashen Sea stretching far to the north, its surface a steel‑gray mirror reflecting the sky",
+     "why": "F03 states Veyra is on the northern shore of the Ashen Sea, so the sea should be south of Veyra, not north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He set the compass against his breast, the brass warm against his heart... He lifted the compass again, the needle still pointing east, toward Veyra, toward home.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6092,
+    "out": 3925,
+    "sec": 59.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The legend had always been a whisper in the guild’s corridors—a ruler who had spent all his memories on ink, who could summon maps and landscapes with a flick of a stylus, but who could remember nothing of who he once was.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7333,
+    "out": 6646,
+    "sec": 65.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F02",
+     "quote": "He had already given three pieces of himself. ... As his tongue formed it, the violet river beneath the floor seemed to awaken, the ink rippling like a tide. The tip of the stylus glowed, and a thread of violet ink rose ... A memory slipped away, then another, like sand slipping through an hourglass. First, a warm summer evening ... The next memory fell like a stone ... Then came something he had ",
+     "why": "One inking (the final line) causes multiple memories to be lost, violating the rule that each inking costs exactly one memory.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He had already given three pieces of himself. ... As his tongue formed it, the violet river beneath the floor seemed to awaken, the ink rippling like a tide. ... A memory slipped away, then another, like sand slipping through an hourglass.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7239,
+    "out": 5067,
+    "sec": 31.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The first time Kael stepped through the great doors of the Guild... He felt the compass needle pull steady toward the harbor map that once hung in his dormitory... He whispered, the word barely audible over the sound of waves lapping against the wall, “Home.”",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8165,
+    "out": 3765,
+    "sec": 16.6,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Kael Oren is an apprentice under Master Ilse Varga at the Cartographers' Guild of Veyra.",
+   "quote": "Ilse moved through the hall like a wind she had summoned herself. She stopped beside Kael... \"Your hand trembles, boy,\" she said...",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The Cartographers' Guild has exactly seven masters, each master of a realm: coast, forest, sky, underground, flame, frost, and memory.",
+   "quote": "Seven masters, each a master of a different realm—coast, forest, sky, underground, flame, frost, and memory—had claimed the stone arches...",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Ilse Varga’s hair is always pulled back into a knot as tight as a freshly drawn line.",
+   "quote": "Ilse Varga, a woman whose hair was always pulled back into a knot as tight as a freshly drawn line...",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The apprentices are practicing drawing the Riverways of the Lenthic Marsh.",
+   "quote": "\"Today we practice the Riverways of the Lenthic Marsh,\" Ilse announced.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The Saltmarsh lies to the east of Veyra.",
+   "quote": "The river he drew started as a thin silver line at the edge of the Saltmarsh, winding eastwards before turning sharply north...",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The Teeth are a mountain range west of Veyra, described as alive with ancient ink.",
+   "quote": "\"Tomorrow, we will begin the map of the Teeth. The mountains are unforgiving, and the ink must be even more precise.\"",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The Hollow King has spent all his memories on inking and remembers nothing of his own name.",
+   "quote": "He has spent all his memories on his own inking, and he remembers nothing of who he once was.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Apprentice Joren has already lost a bit of his childhood laughter due to ink.",
+   "quote": "Joren, a lanky boy with a scar across his left cheek, already lost a bit of his childhood laughter to a particularly daring curve.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Apprentice Mira can no longer recall the sound of her mother’s lullabies because of ink.",
+   "quote": "Mira, who had been a bright‑eyed child obsessed with birds, now could not recall the sound of her mother’s lullabies.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The vaulted atrium of the guild is lit by high stained‑glass windows that paint the stone floor in bruised purples and steel‑gray.",
+   "quote": "The light from the high, stained‑glass windows painted the stone floor in bruised purples and steel‑gray, the colors of the Ashen Sea at dusk.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The guild’s masters include a master of memory as one of the seven realms.",
+   "quote": "Seven masters, each a master of a different realm—coast, forest, sky, underground, flame, frost, and memory—had claimed the stone arches...",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The guild vault contains a single vellum‑thin map inked in midnight blue, sealed with a rune only a master can open.",
+   "quote": "Its map was a single, vellum‑thin sheet, inked in midnight blue, its edges sealed with a rune that only a master could open.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Mira was polishing the ink vats when the alarm sounded.",
+   "quote": "“I was here, Master. I was polishing the ink vats when I heard the alarm.”",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Joren was seen heading toward the east wing.",
+   "quote": "I saw Joren heading toward the east wing, but—",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Kael inked the final reinforcement line on the vault’s seal yesterday.",
+   "quote": "you were the last to handle the vault’s seal yesterday. You inked the final reinforcement line on the rune.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Kael inked the Riverways of the Lenthic Marsh this morning and lost a memory.",
+   "quote": "You inked the Riverways of the Lenthic Marsh this morning, losing a memory as per the rule.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The memory Kael lost was the scent of pine smoke from his childhood home and his mother’s humming tune.",
+   "quote": "He remembered the scent of pine smoke from his childhood home, the subtle rasp of his mother’s voice humming a tune. That memory had already been gone, sacrificed for the first line of the river.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The brass compass always points toward Veyra and is currently pointing toward the harbor map.",
+   "quote": "He turned the compass in his hand, the needle stubbornly pointing toward the far wall where a map of the harbor was pinned.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Master Bram is the Alchemist who guards the violet ink in the southern wing.",
+   "quote": "Master Bram, a wiry man with ash‑grey hair, opened it reluctantly... “The violet vial sat among them… Only I and the apprentices assigned to the wing have keys.”",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Tamsin Rook has a scar across the bridge of her nose.",
+   "quote": "A scar—thin as a river‑line—cut across the bridge of her nose",
+   "ch": 3,
+   "id": "E20"
+  },
+  {
+   "fact": "Tamsin Rook is taller than most apprentices and has copper hair.",
+   "quote": "She was lithe, taller than most apprentices, with a shock of copper hair that caught the lantern light",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "Pilot is a black crow that perches on the cart and later on the boat.",
+   "quote": "A black crow perched atop the cart’s wooden beam... Pilot flapped his wings, sending a spray of dust motes into the narrow light",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Tamsin gives Kael a thin leather‑bound satchel containing a spattered bundle of parchment and a lacquered box smelling of pine resin.",
+   "quote": "She slipped a thin, leather‑bound satchel from beneath the cart... a spattered bundle of parchment... and a small, lacquered box that smelled faintly of pine resin.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "There is a secret passage under the market stalls that leads to the western pier.",
+   "quote": "She crouched, pulling a thin, blackened knife... revealing a narrow, winding passage that led under the market stalls, a secret route... “The tunnel goes to the western pier.”",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "A man named Aric, cloaked in a midnight coat, is waiting at the western pier to take them away.",
+   "quote": "A lone figure—tall, gaunt, cloaked in a midnight coat—stood at its stern... “That’s Aric, a man who owes me a favor.”",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The boat they escape on is a small, weather‑beaten vessel.",
+   "quote": "A small, weather‑beaten boat bobbed gently at the quay, its hull blackened with centuries of sea spray.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The brass compass needle is currently pointing toward the harbor map on the guild wall.",
+   "quote": "its needle still pointing unerringly toward the harbor map on the guild wall",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Kael’s right eye, though blind, can sense vibrations and subtle shifts in the air.",
+   "quote": "his right eye—blind, yet somehow attuned to the world’s vibrations—feeling the subtle shift in the air.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Kael has a scar on his left cheek, described as a line of ink.",
+   "quote": "even if they could not see the scar that traced his left cheek in the dim light.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "The Hollow King’s men are actively searching for Kael’s map, his name, and his ink.",
+   "quote": "The Hollow King’s men have been sniffing around the markets. They want whatever you have—your name, your map, your ink.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Kael will travel by boat rather than by horse, confirming he has never ridden a horse.",
+   "quote": "He knew he could not ride a horse; the sea would be his new steed.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Aric’s silhouette disappears into a thin veil of mist after the boat leaves Veyra’s pier",
+   "quote": "Aric’s silhouette disappeared into a thin veil of mist.",
+   "ch": 4,
+   "id": "E32"
+  },
+  {
+   "fact": "Kael has a fresh wound scar on his left hand from the night the vault’s seal broke",
+   "quote": "He pressed his left hand to his scar, the fresh wound an old reminder of the night the vault’s seal had broken.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "The violet ink in the vault caused a violet fire that burst in the vault",
+   "quote": "The memory of the violet ink, the violet fire that had burst in the vault, lingered like a phantom image.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Moonberries grow on a twisted tree in the marsh and keep the body from sinking",
+   "quote": "“Those are moonberries,” Tamsin said, reaching out. “Rare in the marsh. They keep the body from sinking too deep.”",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Kellan is a guide in the marsh who offers a rune‑etched stone in exchange for Kael’s name",
+   "quote": "“Name’s Kellan,” he said… “Take this. It will guide you through the reeds at dawn… In return, you give me a word—your word.”",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "The violet satchel’s ink sizzles on the stone, leaving a dark wave‑shaped mark",
+   "quote": "The ink sizzled, leaving a dark mark that resembled a tiny wave.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "A circle of ancient stones with faintly glowing runes stands on a dry plateau in the marsh",
+   "quote": "In the center stood a circle of ancient stones, each etched with runes that glowed faintly with an inner light.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "A marsh cat (a sleek creature) emerges from the water and disappears again",
+   "quote": "A narrow, sleek creature—perhaps a marsh cat—rose from the water, its fur slick with brine.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "The brass compass needle trembles in the marsh’s humidity but still points toward Veyra",
+   "quote": "Its needle, once a stubborn arrow toward Veyra, now trembles slightly from the marsh’s humidity, but it continues to point toward Veyra.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Pilot the crow can sense danger and warns Kael of hidden ropes and a cloaked figure",
+   "quote": "Pilot would take off… then dive back down onto a reed, cawing a warning… “Watch the reeds,” Tamsin called.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "The marsh’s ink is described as a lingering scent of algae and fermenting ink, hinting at the Hollow King’s influence",
+   "quote": "a wind rose, carrying the scent of algae and something sour, like fermenting ink.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Master Ilse Varga is killed by a rider’s spear while protecting Kael and Tamsin.",
+   "quote": "The spear struck Ilse’s chest, the point embedding itself in the fabric of her cloak. ... before she fell backwards, her body hitting the stone with a dull thud.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "The Hollow King’s riders are mounted on horses whose manes are frosted with ash of the sea.",
+   "quote": "Riders appeared over the ridge, a line of mounted figures cloaked in black leather, their horses’ manes frosted with the ash of the sea.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "The riders’ spears are tipped with vials of violet ink that pulse faintly.",
+   "quote": "In their grip they carried spears tipped with vials of violet ink that pulsed faintly, casting an eerie glow on the pale leather of their saddles.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Ilse’s weapon is a thin copper stylus, not a traditional dagger.",
+   "quote": "The dagger at her waist was not a weapon of war but a thin, copper stylus—her inker’s tool, honed for drawing, not for fighting.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "The rune‑etched stone in Kael’s satchel glows and guides them down a narrow trail on the western slope of the Teeth.",
+   "quote": "The stone’s rune shimmered brighter, casting a faint luminescence that outlined a narrow trail winding away from the plateau into a gully that led down the western slope of the Teeth.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Violet ink from Ilse’s chest seeps into the stone where she falls, darkening its surface.",
+   "quote": "The violet ink that had burst from her chest seeped into the stone, darkening the surface where she had fallen.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Pilot the crow pecks at the spreading violet ink, his feathers briefly turning iridescent with violet flecks.",
+   "quote": "Pilot screeched, swooping down to peck at the spreading ink, his black feathers turning momentarily iridescent with violet flecks.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Tamsin slashes a rider’s horse tendon with her dagger, causing the rider to be thrown from the saddle.",
+   "quote": "Tamsin lunged, her dagger flashing, slashing at the nearest rider’s horse. The blade found a tendon, and the beast whinnied, throwing its rider from the saddle.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Kael’s brass compass needle trembles but continues to point unerringly toward Veyra throughout the chase.",
+   "quote": "His brass compass, warm against his chest, pointed unerringly toward Veyra, though the needle trembled as if the world itself were unsure whether to pull him home or keep him on the path.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Kael’s left‑cheek scar is described as biting into his palm as he runs.",
+   "quote": "Kael stumbled forward, the scar on his cheek biting into his palm as he tried to keep his balance.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The river below the chasm is a misty river of violet ink that hums with the Hollow King’s spent memories.",
+   "quote": "Below, a river of thin mist rolled through a jagged cleft, its surface black as oil and humming with the low thrum of the Hollow King’s ink that seeped from the cavern walls.",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "Kael carries a copper stylus that belonged to Ilse Varga in his satchel.",
+   "quote": "Kael’s hand tightened around the copper stylus Ilse had left in his satchel.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "The brass compass needle trembles but continues to point toward Veyra.",
+   "quote": "Around his neck, the brass compass pressed against his shirt, its needle jittering like a nervous child. It still pointed toward Veyra.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The bridge Kael draws is made of translucent violet‑ink stone that solidifies and later dissolves back into ink.",
+   "quote": "The ink grew thicker as it crossed the void, solidifying into a bridge of translucent stone... When his boots finally touched the far side, a surge of relief... the bridge dissolved back into ink.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Pilot the crow perches on the bridge railing and later on Kael’s shoulder.",
+   "quote": "Pilot swooped down, alighting on a railing of the bridge... Pilot fluttered onto Kael’s shoulder, his beak brushing his cheek.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "The far bank of the chasm is a sheer cliff scarred with ancient green‑glowing glyphs.",
+   "quote": "The far bank was a sheer cliff face, its surface scarred with ancient glyphs that glowed a soft green.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Kael’s satchel contains a rune‑etched stone.",
+   "quote": "He slipped it back into his pack, alongside the brass compass, the rune‑etched stone, and the little satchel of violet ink...",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The violet ink still clings to the marble wall of the cavern.",
+   "quote": "He dipped the stylus into the violet ink that still clung to the marble wall of the cavern.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The path ahead leads through lower passes and a canyon with hidden routes marked by ancient glyphs.",
+   "quote": "“Through the lower passes,” he said... “There’s a canyon that leads to a canyon where the old stone glyphs show a hidden path.”",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The bridge’s violet light pulses with each step, and the bridge sways gently under their weight.",
+   "quote": "Each step felt like a promise... the violet glow rippling with each movement, but it held.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The echo of riders’ hooves is heard faintly in the cavern, though the riders are no longer present.",
+   "quote": "the distant echo of hooves that had long since faded.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "The compass needle trembles constantly.",
+   "quote": "He lifted the brass compass, its needle trembling as always...",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "The Teeth appear as a wash of ash and violet with the Hollow King's ink clinging to the rock faces.",
+   "quote": "The sun had not yet cleared the eastern horizon, so the mountains were a wash of ash and violet, the faint glow of the Hollow King's ink still clinging to the rock faces like a ghostly sheen.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Ancient glyphs on the lower cliffs emit a green, firefly‑like light.",
+   "quote": "Kael could see the ancient glyphs that dotted the lower cliffs, their green light flickering like fireflies trapped in stone.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "The rune‑etched stone in Kael's satchel hums softly.",
+   "quote": "The rune‑etched stone in his satchel hummed softly, a heartbeat that seemed to sync with the faint luminescence of the glyphs.",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "A violet river flows down the spine of the Teeth like liquid memory.",
+   "quote": "feeding the violet river that flowed like liquid memory down the mountain's spine.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Tamsin has a scar across the bridge of her nose.",
+   "quote": "She stood there, the scar that ran across the bridge of her nose catching the dim light.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Drawing a violet line on a glyph costs Kael a memory of a forgotten song or his mother’s lullaby.",
+   "quote": "He pressed the tip onto the glyph... a thin ribbon of violet ink rose... The cost of that line had already been paid; ... a sliver of a forgotten song, an old lullaby his mother had humed.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Tamsin carries a smuggler’s map showing a hidden tunnel through the Teeth.",
+   "quote": "Inside was a folded piece of parchment, a map sketched in faint ink... shows a hidden tunnel that cuts through a section of the Teeth.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The hidden tunnel entrance is a narrow cleft at the base of a peak, leading to a cavern scented with old ink.",
+   "quote": "The hidden tunnel entrance lay at its base, a narrow cleft barely wide enough for a person... the air ... smelled of damp stone and something metallic—old ink, perhaps.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "The brass compass needle points east toward Veyra at the alcove.",
+   "quote": "The needle still shivered, but it pointed unerringly east, toward Veyra.",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "The rider wears a broken crown sigil sewn onto his chest.",
+   "quote": "The broken crown sigil was sewn onto his chest in a dark, tarnished metal, the emblem of the Hollow King’s riders.",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "The rider carries a polished violet stone that pulses with ink‑charged light.",
+   "quote": "under it was a small, polished stone that pulsed with violet light—an ink‑charged token that seemed to hum in the silence.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "Tamsin’s brother is named Jorren.",
+   "quote": "The map … a single word … “FOR JORREN.”",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "The Riders took Tamsin’s little brother Jorren.",
+   "quote": "The Riders took my brother—my little brother, Jorren.",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "Tamsin hopes the Hollow King will restore her brother’s memory.",
+   "quote": "He promised that if I brought the glyphs to him, he would give me back what I lost.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "Kael draws a colorless line that costs the memory of his mother’s lullaby.",
+   "quote": "He drew a single, thin line… this line would cost him a memory… specifically, the sound of his mother’s lullaby when it rose at night.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Kael has a scar on his right eye’s eyelid.",
+   "quote": "the scrape of his right eye’s scarred eyelid against the wind",
+   "ch": 9,
+   "id": "E80"
+  },
+  {
+   "fact": "Tamsin’s map is crude, violet‑inked and promises to rescue her brother.",
+   "quote": "the map Tamsin had left behind—crude, violet, inked with the promise of a brother—was folded tight in his satchel",
+   "ch": 9,
+   "id": "E81"
+  },
+  {
+   "fact": "A hidden tunnel is revealed where green‑glowing veins intersect violet ink veins.",
+   "quote": "the violet veins glowed a soft green where they intersected, marking a hidden tunnel that sloped down toward a lower valley",
+   "ch": 9,
+   "id": "E82"
+  },
+  {
+   "fact": "A shallow pool in the cavern contains droplets of violet ink that rise and fall like fish.",
+   "quote": "a shallow pool of clear water reflected the violet sky... droplets of violet ink, each catching the light and then sinking back into the pool",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "Kael’s copper stylus tip is dull from recent use.",
+   "quote": "the copper stylus lay at his side, its tip dull from recent use",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "Kael chooses not to draw a line to harden the path, avoiding further memory loss.",
+   "quote": "He could have drawn a line to harden the path... He let the path remain as it was, trusting the compass and the stone",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "Moonberries are found growing on a hill alcove, not only in the marsh.",
+   "quote": "He paused briefly at a small alcove where a cluster of moonberries grew, their faint glow illuminating the pit",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The Ashen Sea is described as lying to the north of Kael’s current location.",
+   "quote": "the Ashen Sea stretching far to the north, its surface a steel‑gray mirror reflecting the sky",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "Veyra’s city walls and Guild banners are visible on the horizon from the plain.",
+   "quote": "the faint outline of the city’s walls, the banners of the Cartographers’ Guild fluttering like moths against the wind",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "Kael hears a low howl in the mountains that may be wind or a creature.",
+   "quote": "somewhere in the distance, a low howl—perhaps a wind, perhaps a creature—rose and fell",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "Kael spends the night in a natural alcove between jagged rocks, sleeping with the compass and stone against his chest.",
+   "quote": "He found a small alcove between two jagged rocks, a natural shelter. He lay down, his back against the cool stone, the compass nestled in his chest, the rune‑etched stone humming against his side",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "A narrow cleft in the cliffs leads to a cavern larger than any seen in the Teeth, with walls slick with violet‑tinged ink and a throne made of hardened violet ink.",
+   "quote": "A narrow cleft in the cliffs rose out of the dunes… the hollow behind the cleft was a cavern larger than any he had seen in the Teeth… its walls slick with the same violet‑tinged ink… In the center of the hall stood a throne, not of wood or stone, but of hardened violet ink.",
+   "ch": 10,
+   "id": "E91"
+  },
+  {
+   "fact": "The Hollow King offers Kael a choice to give him ink in exchange for something, proposing that Kael may take ink to restore his lost memories.",
+   "quote": "“Give me the ink,” the King continued… “Take what you need to restore what you have lost. In return, allow me to keep the vein that runs beneath Veyra.”",
+   "ch": 10,
+   "id": "E92"
+  },
+  {
+   "fact": "When Kael draws a line across the ink‑slick floor, he loses a new memory of a small wooden boat rocking on calm water under an amber sky.",
+   "quote": "He placed the stylus on the floor… The moment the tip touched, a whisper rose… A blur of sensation washed over him—an image, fleeting and unshaped, of a small wooden boat rocking on calm water under a sky dyed amber.",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "Cutting the violet ink causes the violet veins on the cavern walls to thin and disappear, leaving a network of pale green glyphs that glow faintly.",
+   "quote": "The violet veins that had run along the walls began to thin, some disappearing entirely, leaving behind a network of pale green glyphs that glowed faintly where the ink had been severed.",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "After the ink is cut, the Hollow King’s violet‑ink throne shatters into a cascade of glassy droplets that fall soundlessly.",
+   "quote": "The Hollow King rose… the violet column shattering into a cascade of glassy droplets that fell soundlessly.",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "At the end of the chapter the brass compass needle points straight toward the harbor, unerring.",
+   "quote": "He lifted the brass compass… The needle pointed straight toward the harbor, unerring.",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Kael’s left‑cheek scar catches the morning light as he looks toward the horizon.",
+   "quote": "He turned his face toward the horizon, the scar on his left cheek catching the morning light…",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "Kael’s right eye is blind, described as “the blind side of his right eye an unlit canvas.”",
+   "quote": "the blind side of his right eye an unlit canvas",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "The rune‑etched stone hanging from Kael’s satchel emits an amber glow that pulses in rhythm with his heartbeat.",
+   "quote": "the rune‑etched stone hanging from his satchel and giving off an amber glow whenever the wind whispered… its amber glow pulsing in rhythm with his heartbeat",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "The Ashen Sea’s black sand and steel‑gray surface are described as shivering in the early sunrise light.",
+   "quote": "The heat of sunrise caught the black sand and turned it a molten copper, the sea’s steel‑gray surface shivering in the early light.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "The brass compass needle is locked on the harbor’s map pinned to the far wall of Kael’s childhood dormitory.",
+   "quote": "His brass compass, heavy against his breast, sang a steady hum, its needle locked on the harbor’s map pinned to the far wall of his childhood dormitory.",
+   "ch": 11,
+   "id": "E101"
+  },
+  {
+   "fact": "The Guild’s banner is a black quill crossing a compass rose.",
+   "quote": "the great tower where the Guild’s banner— a black quill crossing a compass rose— fluttered in the morning breeze.",
+   "ch": 11,
+   "id": "E102"
+  },
+  {
+   "fact": "All seven master seats are now empty, their occupants gone to oblivion or death.",
+   "quote": "a reminder of a hierarchy that once counted seven masters. Seven seats now stood empty, their occupants gone to oblivion or death",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "The atrium floor bears faint green‑glowing glyphs, remnants of ancient maps.",
+   "quote": "The floor bore faint, green‑glowing glyphs, the remnants of maps drawn centuries ago",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "Kael’s copper stylus tip is dulled by recent use.",
+   "quote": "The tip, dulled by recent use, still carried a faint ember of magic",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "The final line draws a violet‑ink thread that solidifies into a glass‑like lattice, sealing the violet river.",
+   "quote": "a thread of violet ink rose from the stone, thin as a spider’s silk, drawing itself across the marble... As it completed its circuit, the ink in the floor shivered, then hardened, turning from a fluid violet to a solid, glass‑like lattice",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The Hollow King has taken from Kael the memory of a small wooden boat rocking on amber‑tinged water.",
+   "quote": "He also felt the new, strange image that the Hollow King had taken from him—a small wooden boat rocking on amber‑tinged water",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "Kellan, the guide who gave Kael the rune‑etched stone, appears after the seal is completed.",
+   "quote": "“Master Kael,” the cloaked man said... “I am Kellan, the guide who gave you the rune‑etched stone.”",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Kellan presents an ink‑free charcoal map of Veyra showing the city as it will be.",
+   "quote": "He lifted the bundle and unrolled a parchment, revealing a simple, ink‑free map of Veyra, the lines drawn in charcoal, the symbols crude but unmistakable.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "After the sealing, the compass needle still points toward the harbor, unerring, with only a brief tremor.",
+   "quote": "He looked down at the brass compass. Its needle, which had always pointed toward Veyra, still pointed toward the harbor— unerring. ... The compass needle flickered once, a tiny tremor, then steadied",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "The Hollow King walks out of the cavern after the violet throne is shattered.",
+   "quote": "the king himself had walked out of the cavern, the compass needle still pointing toward his city",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Kael can no longer recall his own name beyond the sound of the syllable.",
+   "quote": "He tried to think of his name, to summon the word “Kael,” but his mind offered only the sound of the syllable, not the feeling of the boy who had once been that name.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "The great doors of the Guild are sealed with a thin, translucent wall of violet ink that hums faintly.",
+   "quote": "The doors themselves were sealed with the hard crystal of violet ink the final line had forged—a thin, translucent wall that hummed faintly when the wind brushed it.",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "The green‑glowing glyphs on the marble are now steady and no longer pulse with violet ink.",
+   "quote": "The green‑glowing glyphs on the marble were still there, but they no longer pulsed with hungry violet. Their light was steady, like a lighthouse that had finally found its shore.",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "Kael’s right eye is a permanent black pool, indicating his lifelong blindness in that eye.",
+   "quote": "Kael’s eyes – the left one bright, the right one forever a black pool – scanned the familiar space.",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "Kael still bears a scar across his left cheek that catches the light.",
+   "quote": "He moved forward, each step deliberate, the scar across his left cheek catching the light as he passed.",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "Mira has a faint line scar on her left forearm from the night the vault was broken.",
+   "quote": "Mira’s scar was a faint line on her left forearm, a mark from the same night the vault had been broken.",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "Kellan, the guide who gave Kael the rune‑etched stone, is alive and meets Kael at the harbor.",
+   "quote": "A man in a grey cloak stepped up beside him... It was Kellan, the guide who had given him the rune‑etched stone.",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "The violet crystal gate cannot be removed by any ink; it is a permanent barrier.",
+   "quote": "It was a gate that no ink could sweep away, a reminder that the city was finally safe.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "A boy named Joren, about twelve years old, appears and is named after the scar that once marked Kael’s cheek.",
+   "quote": "A boy barely twelve, eyes bright and curious, ... The boy’s name was Joren, named after the scar that had once marked Kael’s own cheek.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Mira, now an apprentice, lifts the dull stylus and declares it belongs to whoever will keep drawing.",
+   "quote": "In a quiet corner of the guild’s courtyard, a group of apprentices gathered... A young apprentice, Mira, lifted it reverently. “It’s yours now,” she said, looking at Kael.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "The quill‑rose banner remains hanging in the guild despite all seven master seats being empty.",
+   "quote": "The seven master seats were empty, yet the quill‑rose banner still hung, a reminder that leadership could be claimed by those willing to bear its weight.",
+   "ch": 12,
+   "id": "E122"
+  }
+ ],
+ "done": true
+}

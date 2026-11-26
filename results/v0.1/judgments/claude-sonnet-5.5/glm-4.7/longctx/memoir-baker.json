@@ -1,0 +1,1222 @@
+{
+ "brief": "memoir-baker",
+ "model": "GLM 4.7",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Marcel Vasseur was a man of grease and iron. He was a mechanic at the railway depot, a job that defined him as much as his name.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4742,
+    "out": 1803,
+    "sec": 18.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "My apprenticeship began not with a handshake, but with a bucket of hot water and a scrub brush. It was 1966. I was fifteen years old",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6592,
+    "out": 2850,
+    "sec": 20.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I was twenty-three years old. I had a one-way ticket in my pocket and a jar of sourdough in my bag.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6690,
+    "out": 2214,
+    "sec": 14.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The next two years were the hardest education of my life. I worked the night shift, ten o'clock at night until six in the morning.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7360,
+    "out": 2924,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We set the date for June 18, 1977. It would be a wedding at the church, a reception at the hall.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8967,
+    "out": 3488,
+    "sec": 23.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "She looked at Paul, who was asleep on the rug, and at Claire, who was a baby in a bassinet.",
+     "why": "The scene is set in 1981, but Claire was not born until 1983.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Paul was born in August of 1979, on a Tuesday morning that felt as though the sun had personally turned up the thermostat.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8460,
+    "out": 2478,
+    "sec": 16.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Hélène, who was seven months pregnant with our second surprise—we hadn't planned for a third child so soon",
+     "why": "Henri and Hélène have exactly two children, Paul and Claire, so a third pregnancy contradicts the brief.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "our third son, Julien, had been born just two weeks prior",
+     "why": "There is no third child, and Henri has only one son, Paul, so a 'third son' Julien cannot exist.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "I had a wife, three children, and a bakery named after the golden color of bread.",
+     "why": "Henri has exactly two children, not three.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E31",
+     "quote": "I thought of Bertha, the large, formidable woman who owned the boarding house where I first stayed when I arrived in Canada.",
+     "why": "The boarding house was run by Madame Gagnon, not a woman named Bertha.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F09",
+     "quote": "\"Berta is holding the heat,\" I said, grinning so broadly my face hurt.",
+     "why": "The oven is called Bertha, and the chapter spells it that way everywhere else, so 'Berta' is an inconsistent name.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The next day, May 2nd, 1986, was opening day.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8307,
+    "out": 2860,
+    "sec": 17.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Julien, our eleven-year-old, was asleep in the apartment above the shop.",
+     "why": "Henri and Hélène have exactly two children, Paul and Claire, so a third child Julien cannot exist.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "Claire was fifteen, a student at the high school down the street.",
+     "why": "Claire was born in spring 1983, so in January 1998 she would be 14.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E52",
+     "quote": "She was Swedish; she had winter in her blood, but even she looked tired.",
+     "why": "Hélène Tremblay's family is from the Saguenay in Quebec, so she is not Swedish.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I did not sell bread for the next nine days. I gave it away.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10347,
+    "out": 2562,
+    "sec": 17.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Julien was still in Montreal, working as an architect, but he was not in the shop.",
+     "why": "Henri and Hélène have exactly two children, Paul and Claire, so a third child, Julien, contradicts this.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F09",
+     "quote": "I wanted to believe I was the same man who had shoveled coal for nine days during the ice storm.",
+     "why": "During the ice storm Henri kept the wood-fired oven Bertha burning, so shoveling coal does not fit.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "As I grabbed the dough, my right forearm brushed the top edge of the iron door.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10229,
+    "out": 2359,
+    "sec": 15.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Claire was a professor in Vancouver; Julien was designing skyscrapers in Montreal.",
+     "why": "Henri has exactly two children, Paul and Claire, so a third child named Julien cannot exist.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E100",
+     "quote": "Malik was thirty-two now, a man with a wife and a young daughter.",
+     "why": "Malik was 24 in November 2008, so in 2014 or early 2015 he would be about 30 or 31, not 32.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I took the large iron key ring from my belt. It held the keys to the front door, the back door, the safe, the storage cage, and the apartment upstairs.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9367,
+    "out": 2178,
+    "sec": 14.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "We have three children who love us. We have grandchildren.",
+     "why": "Henri and Hélène have exactly two children, Paul and Claire, not three.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "about the day Julien was born behind the counter",
+     "why": "Julien is not one of their two children, and the bakery only opened in 1986, after Paul (1979) and Claire (1983) were born.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F07",
+     "quote": "They had held three newborn babies.",
+     "why": "Hélène gave birth to only two children.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The early morning of March 14th, the room was quiet.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 11583,
+    "out": 2949,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Paul’s children, Claire’s son, Julien’s girls",
+     "why": "Julien's daughters are named as Henri's grandchildren, which makes Julien a third child, but Henri has exactly two children, Paul and Claire.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I am seventy-five years old. My hair is white, my skin is papery, and my hands, once strong enough to knead a hundred kilos of rye without faltering, now tremble slightly",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10130,
+    "out": 1955,
+    "sec": 12.6,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Henri was born on 3 March 1951 above the former silk workshop in the Croix-Rousse.",
+   "quote": "I was born above them, on the third of March, 1951",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The family building was on the Rue des Capucins, and the family lived on the fourth (top) floor with no elevator.",
+   "quote": "Our building was on the Rue des Capucins.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The narrator's mother is named Simone and works as a seamstress.",
+   "quote": "My mother, Simone, was his opposite in every way.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Marcel left home at five in the morning, returned at six in the evening, and dinner was at six-thirty.",
+   "quote": "He left at five in the morning and returned at six in the evening. Dinner was at six-thirty sharp.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Odette was born in 1954, so Henri was an only child for his first three years. She has their mother's dark eyes and is chatty.",
+   "quote": "I was an only child for the first three years of my life. I had the run of the floor",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Henri and Odette slept in an alcove off the kitchen, separated by a curtain.",
+   "quote": "We slept in the alcove off the kitchen, separated by a thin curtain.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The flat has two main rooms, a round scarred kitchen table, and a window overlooking rooftops down to the Rhône. The kitchen walls are faded yellow.",
+   "quote": "There were two main rooms. The kitchen served as the dining room and the heart of the house.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Marcel smoked cigarettes and wore blue coveralls.",
+   "quote": "My father stripped down to his undershirt, sitting by the window smoking a cigarette.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Henri's father tells him the trains keep the city moving, and that one does not work for love but for the life it gives.",
+   "quote": "You do not work for love, Henri. You work for the life it gives you.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "As a child Henri baked a crude flour-and-water hard tack on a cookie sheet, using leftover flour from his mother's pastry making.",
+   "quote": "I mixed water and flour on the back of acookie sheet, creating a sticky mess that I dried out in the oven.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "In 1965 Odette is eleven and Henri fourteen; he knows he will not fix trains and is drawn to baking.",
+   "quote": "Odette was a lively eleven-year-old, bossing me around, stealing my chair.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The family ate supermarket-style white bread at home, and a corner baker and a boulangerie down the block inspired Henri.",
+   "quote": "It was a supermarket loaf, white, soft, and uniform. It tasted of nothing but air.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Henri's apprenticeship was at Boulangerie Charvet, a bakery on a narrow side street off the Rue de la République in Lyon, starting in 1966.",
+   "quote": "The bakery was tucked away on a narrow side street off the Rue de la République.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The master baker, Monsieur Charvet, is bald, large and taciturn, and Henri calls him \"Patron\".",
+   "quote": "Monsieur Charvet was a bear of a man, bald as an egg, with forearms the size of cured hams.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Henri's working day at the bakery began at 2:30 a.m.",
+   "quote": "My day began at 2:30 a.m.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Henri spent his first six months scrubbing and hauling flour before he was allowed to touch dough.",
+   "quote": "For the first six months, I did not touch dough. I scrubbed.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The shop's soul was a levain (sourdough starter) that Henri learned to tend daily.",
+   "quote": "This was levain, the sourdough starter that was the soul of the shop.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Marcel visited the bakery once, in 1971, bought a baguette for Henri's mother, and never said he was proud.",
+   "quote": "My father visited the bakery once, in 1971.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Henri was shaping baguettes that Charvet found acceptable by 1969, at age eighteen.",
+   "quote": "By the time I was eighteen, in 1969, I was shaping baguettes that Charvet deigned acceptable.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Henri saved a few francs each week, hidden in a book in his room, hoping to own a shop one day.",
+   "quote": "I put aside a few francs every week, hiding them in a book in my room.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Marcel died of a heart attack at the depot on Tuesday 13 November 1973.",
+   "quote": "It was a Tuesday, the 13th of November.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Odette was nineteen in 1973, and Henri sometimes calls her \"Didette\".",
+   "quote": "She was nineteen now, a young woman with my mother’s eyes.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Marcel was buried on a grey, drizzly Thursday. Henri returned to work two days after the death, and Charvet offered no condolences.",
+   "quote": "They buried him on a grey, drizzly Thursday.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "A travel-agency poster of a ship with the words \"Canada\" and \"Montreal\" prompted Henri's plan to emigrate.",
+   "quote": "*Canada,* it said. *Montreal.*",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Henri told his mother about emigrating on a Sunday in May 1974, over a roasted chicken.",
+   "quote": "It was a Sunday in May. We were eating a roasted chicken",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Henri began visiting the Canadian immigration office in Lyon in spring 1974.",
+   "quote": "In the spring of 1974, I began to visit the Canadian immigration office in the city center.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Henri left Lyon by taxi and train to Le Havre, then sailed by ship in early September.",
+   "quote": "We took a taxi to the train station, then the train to Le Havre.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Henri carried a jar of Charvet's levain, sealed with wax, to Montreal.",
+   "quote": "packed in a jar sealed with wax, was a portion of Boulangerie Charvet’s levain",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Charvet's parting words to Henri were \"Make the bread proud.\"",
+   "quote": "\"Make the bread proud,\" he said. \"That is all that matters.\"",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Henri arrived in Montreal in mid-September 1974.",
+   "quote": "When we docked in Montreal in mid-September",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Henri's first lodging was a boarding house in the Plateau Mont-Royal run by Madame Gagnon, with breakfast at six.",
+   "quote": "The landlady was a stout woman named Madame Gagnon",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Henri's first Montreal job was at an industrial bakery in the east end owned by Monsieur Larouche, loading pans onto a conveyor belt.",
+   "quote": "But the owner, Monsieur Larouche, paid cash and didn't ask questions.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Henri wrote to his mother and Odette every Sunday, and promised to send for them.",
+   "quote": "I wrote to my mother and Odette every Sunday, just as I had promised.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Henri's mother knitted him a thick sweater that he wore in Montreal.",
+   "quote": "a thick sweater my mother had knit me",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Henri had not used the levain by January 1975 and was saving it for a bakery of his own.",
+   "quote": "I had not used it yet. I was saving it until I had a place of my own",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Odette talked of moving to Paris but stayed for her mother's sake.",
+   "quote": "Odette, restless and nineteen, talked of moving to Paris, but she stayed for my mother’s sake.",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Henri's second Montreal employer is Boulangerie Lajoie, run by Madame Lajoie and her husband Arthur, at 3820 Saint-Denis.",
+   "quote": "We are at 3820 Saint-Denis.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Arthur Lajoie is short and thin with a twitching mustache. Madame Lajoie is heavy-set with grey hair in a bun.",
+   "quote": "He was short, thin as a rail, with a mustache that twitched constantly.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Henri works the night shift from ten at night to six in the morning at Lajoie's.",
+   "quote": "I worked the night shift, ten o'clock at night until six in the morning.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Lajoie's bakes with a large gas oven and fresh yeast, not a wood oven or sourdough starter.",
+   "quote": "He did not use a wood oven; he used a large gas oven that roared like a jet engine.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "In spring 1975 Henri moves from the boarding house to a damp cellar apartment on Rue Rachel, with walls he painted yellow.",
+   "quote": "I had saved enough to rent a small cellar apartment on the Rue Rachel, just a few blocks from the bakery.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Henri writes to his mother on Sunday afternoons and posts the letter at the Avenue du Mont-Royal post office, using aerogrammes.",
+   "quote": "At two o'clock in the afternoon, without fail, I would walk to the post office on the Avenue du Mont-Royal.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Henri has about two hundred dollars saved and is thinking of a shop of his own.",
+   "quote": "I have put aside two hundred dollars. I am saving for something, though I do not know what yet.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Henri's mother writes twice a month. Odette works in a shop downtown and wears high heels.",
+   "quote": "Odette is working in a shop downtown now,",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Henri still keeps his jar of sourdough starter in the cellar apartment in summer 1976, feeding it with Lajoie's white flour.",
+   "quote": "In the corner, covered by a clean towel, sat my jar of sourdough starter.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "In summer 1976 Henri is twenty-five and has been in Montreal almost two years.",
+   "quote": "I was twenty-five years old. I had been in Montreal for almost two years.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Henri first sees Hélène Tremblay at a folk-music dance gathering outside a church in summer 1976. She has dark curly hair and wears a blue dress. They have not yet met.",
+   "quote": "I didn't know that her name was Hélène Tremblay.",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Henri learned the phrase 'Fort comme le pain' from Arthur.",
+   "quote": "\"Fort comme le pain,\" I whispered to myself, a phrase I had learned from Arthur.",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "Jean-Paul, a flour delivery driver for Lajoie's bakery, introduces Henri to the dance and to Hélène.",
+   "quote": "The invitation came from Jean-Paul, a driver who delivered flour to Lajoie’s bakery.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Henri was 25 when he first met Hélène, and the dance was on a Saturday night in June 1976.",
+   "quote": "I was twenty-five years old, young enough to still be foolish",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Hélène has dark brown curly hair, light-brown eyes and freckles across her nose, and wore a cornflower-blue dress.",
+   "quote": "Her hair was dark brown, a cascade of curls that tumbled down her back.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Hélène's family is from the Saguenay, and her father is a carpenter.",
+   "quote": "My family, we are from the Saguenay.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Hélène was the second eldest of five children, and worked as a secretary in a downtown law firm.",
+   "quote": "Hélène was the second eldest of five children.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The Tremblay parents' house is in the Plateau.",
+   "quote": "Then I would wake up and walk to her parents' house in the Plateau.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Henri asked Monsieur Tremblay for his blessing on a Sunday in November 1976, in the basement workshop.",
+   "quote": "One Sunday in November, I gathered my courage.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Henri rented a two-bedroom flat on Avenue des Érables, a few blocks north of the bakery, before the wedding.",
+   "quote": "I rented a small two-bedroom flat on the Avenue des Érables, a few blocks north of the bakery.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Odette was 23 and arrived in Montreal a week before the wedding; Henri's mother arrived two days before.",
+   "quote": "She was twenty-three now, a woman with a sharp tongue and a fashionable haircut.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The wedding took place at Saint-Jean-Baptiste church, with a reception in the church hall. Arthur and Jean-Paul attended, and Hélène's father walked her down the aisle.",
+   "quote": "I stood at the altar of Saint-Jean-Baptiste, sweating in my rented tuxedo.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Henri's mother stayed on the couch in the new apartment.",
+   "quote": "She stayed with us, sleeping on the couch in the new apartment.",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "Arthur once set his sleeve on fire with a blowtorch.",
+   "quote": "the time Arthur had set his sleeve on fire with a blowtorch",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "Paul was born in August 1979, on a Tuesday morning, and Henri was at the bakery when Hélène phoned.",
+   "quote": "Paul was born in August of 1979, on a Tuesday morning",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Claire was born in spring 1983, during a thaw, and has Hélène's eyes.",
+   "quote": "Claire, who arrived four years later in the spring of 1983, was water.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Hélène stopped working when Paul was born to stay home with the children.",
+   "quote": "Hélène had stopped working when Paul was born to stay home with the children",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Henri took a second job as a pastry prep cook at a large downtown hotel kitchen, starting at seven after his Lajoie's shift.",
+   "quote": "I found work at a large hotel kitchen downtown. They needed a pastry prep cook for the morning shifts",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Henri worked the hotel job for about two years, then cut it back to Sundays only after the incident with Paul in 1983.",
+   "quote": "I would come in on weekends, only on Sundays, to do the bulk prep for the week.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Claire's first word was \"pain\".",
+   "quote": "I missed Claire's first word, which was \"pain,\" of all things.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Henri keeps the Lyon sourdough starter in a jar in the fridge of the family apartment.",
+   "quote": "the jar of starter in my apartment fridge, the one I had brought from Lyon",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Henri sketched the bakery plan, including a wood-fired oven and a sign reading Le Pain Doré, while still working at Lajoie's.",
+   "quote": "A wood-fired oven. A display case made of wood and glass. A sign that said *Le Pain Doré*.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Arthur and Madame Lajoie are aware of Henri's dream; Arthur is described as old and Madame Lajoie as saving money.",
+   "quote": "\"Arthur is old. Madame Lajoie is saving. They do not have it to give.\"",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Hélène sold knitted scarves at the church craft fair and took in mending from neighbours.",
+   "quote": "She took in mending from the neighbors. She sold knitted scarves at the church craft fair.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "The children sleep in two small bedrooms in the Avenue des Érables apartment.",
+   "quote": "the two small bedrooms where the children slept",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "Paul's outburst happened on a Saturday in 1983 over a wobbly high chair, with Paul aged about three or four.",
+   "quote": "One Saturday in 1983, a few months after Claire was born, I had a rare morning off.",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "The Rue Saint-Denis space was signed for in winter 1985 and had been a hardware store and, before that, a penny candy store.",
+   "quote": "The space on Rue Saint-Denis was a cavern of dust and debris when we first signed the lease in the winter of 1985.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Henri took a leave of absence from Boulangerie Lajoie to renovate, and Arthur Lajoie told him he could always come back.",
+   "quote": "I had taken a leave of absence from Boulangerie Lajoie. Arthur had shaken my hand, his grip surprisingly firm.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Madame Lajoie gave Henri a maple rolling pin worn smooth by forty years of use.",
+   "quote": "She gave me a rolling pin, made of maple, worn smooth by forty years of use.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Hélène painted the bakery walls a soft, creamy yellow.",
+   "quote": "painted the walls a soft, creamy yellow",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Paul was six and Claire a toddler during the April 1986 renovation.",
+   "quote": "Paul, who was six, helped by sweeping up the dust with a broom that was twice his height.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Henri built the oven himself from refractory brick and clay, insulated with perlite and wrapped in red ceramic tile, after buying blueprints from a mason in Quebec City.",
+   "quote": "I had bought a set of blueprints from a mason in Quebec City who specialized in old-world ovens.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "The oven's iron door was salvaged from a demolished bakery in the East End.",
+   "quote": "the iron door, heavy and black, which I had salvaged from a demolished bakery in the East End",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The oven's masonry was finished on a Tuesday in late April 1986, and the curing took three days.",
+   "quote": "on a Tuesday in late April, the masonry was finished.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "The first full fire was lit on 1 May 1986 using hardwood maple from a farmer in the Laurentians.",
+   "quote": "On the morning of May 1st, I lit the first full fire. I used hardwood maple, cut and split by a farmer in the Laurentians.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "The bakery opened to customers at seven o'clock on 2 May 1986.",
+   "quote": "The next day, May 2nd, 1986, was opening day.",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "The starter in use in 1986 descends from the original Lyon jar and is kept in the refrigerator.",
+   "quote": "It was the descendant of the original jar I had brought from Lyon, twelve years and thousands of feedings ago.",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "Henri was thirty-five at the opening, and the bakery was still in debt.",
+   "quote": "I was thirty-five years old.",
+   "ch": 7,
+   "id": "E84"
+  },
+  {
+   "fact": "The freezing rain began on Monday 5 January 1998.",
+   "quote": "It started on a Monday, the 5th of January, with a freezing rain that did not stop.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "The power failed on Thursday night, while Henri was baking rye bread.",
+   "quote": "It happened on Thursday night. I was baking a batch of rye bread",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Henri was 46 and the bakery had been open twelve years at the time of the storm.",
+   "quote": "I was forty-six years old. The bakery had been open for twelve years.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Paul, 18, is at university in Quebec City.",
+   "quote": "Paul was eighteen and away at university in Quebec City.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The family has a cat, and the family apartment is above the bakery.",
+   "quote": "I sent Julien upstairs to sleep under his duvet with the cat.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Monsieur Gagnon is a tailor and the bakery's next-door neighbour.",
+   "quote": "Monsieur Gagnon, the tailor next door, knocked on the glass.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Madame Gauthier is an old woman who lives in the duplex across the street.",
+   "quote": "It was Madame Gauthier, the old woman who lived in the duplex across the street.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "A branch fell on the bakery roof on the sixth day and punctured the tar paper.",
+   "quote": "A massive branch had crashed onto the roof of the bakery on the sixth day, puncturing the tar paper.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Henri kept a piece of the fallen branch, sanded and varnished, on the mantel of his apartment.",
+   "quote": "I still have a piece of the branch that fell on the roof. I sanded it down and varnished it.",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "On the eighth day Henri baked one last batch of white sourdough, three hundred loaves, handed out at 4:00 PM.",
+   "quote": "I handed out the loaves. Three hundred of them.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Soldiers from the Canadian Forces passed the bakery on the third day, and Henri gave them buns.",
+   "quote": "On the third day, a group of soldiers from the Canadian Forces walked by.",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "Henri addresses Bertha as female and calls her \"girl\".",
+   "quote": "\"That's it, girl,\" I whispered, patting the warm brick of her arch.",
+   "ch": 8,
+   "id": "E96"
+  },
+  {
+   "fact": "The burn happened on a Tuesday in early November 2008, when Henri was 57.",
+   "quote": "It was a Tuesday in early November, a raw grey day that hinted at the snow to come.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Paul is married and lives in Toronto, and has two little girls.",
+   "quote": "Paul had two little girls in Toronto.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Claire lives in Vancouver, teaches there, and has a son.",
+   "quote": "Claire had a son in Vancouver.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Malik, Henri's apprentice, is 24 and from Algeria. He takes over the baking and calls Henri \"Patron\", then \"Henri\".",
+   "quote": "Malik was twenty-four, a young man from Algeria who had come to Canada with the same hunger I had in 1974.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The burn was a second-degree burn that ran from the right elbow almost to the wrist and left a white ridged scar.",
+   "quote": "It ran from the elbow almost to the wrist, a broad, angry red swath.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Henri was treated at the emergency room of the hospital on Saint-Urbain, and Hélène drove him in the family station wagon.",
+   "quote": "We went to the emergency room at the hospital on Saint-Urbain.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Henri could not bake for three weeks and wore his right arm in a sling.",
+   "quote": "For three weeks, I could not bake.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "The bakery added a café corner serving espresso and lattes.",
+   "quote": "We had added a café corner, serving espresso and lattes in paper cups.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Henri and Hélène live in the apartment above the shop, and Hélène knits.",
+   "quote": "Hélène and I were sitting in the apartment above the shop.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "Henri has an old soccer knee injury from his youth in Lyon.",
+   "quote": "a reminder of an old soccer injury from my youth in Lyon",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "Henri and Hélène had planned to travel back to Lyon together.",
+   "quote": "We were supposed to go back to Lyon, to show her the hill where I grew up.",
+   "ch": 9,
+   "id": "E107"
+  },
+  {
+   "fact": "Henri begins handing the bakery over to Malik, taking weekends and Mondays off, and ends up feeling relief.",
+   "quote": "I started taking weekends off. Then I started taking Mondays off.",
+   "ch": 9,
+   "id": "E108"
+  },
+  {
+   "fact": "Henri's accountant is Monsieur Lebrun, who has done his taxes for two decades.",
+   "quote": "my accountant, a weary man named Monsieur Lebrun who had been doing my taxes for two decades",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The sale is set for 1 October 2015, after a six-month transition period.",
+   "quote": "The date was set for the first of October, 2015.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Henri holds the mortgage, and Malik pays him over time.",
+   "quote": "I will hold the mortgage. You pay me over time.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Malik has a wife and a young daughter.",
+   "quote": "a man with a wife and a young daughter",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Malik came to Henri as a refugee from political unrest in Algeria, eight years before the sale.",
+   "quote": "He had come to me eight years ago as a refugee from the political unrest in Algeria",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The remaining staff on handover day are Sophie, on the counter, and Jean-Luc, a prep cook.",
+   "quote": "a young woman named Sophie on the counter, and a prep cook named Jean-Luc",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "The sign reads Le Pain Doré in gilded letters on a black background.",
+   "quote": "Gilded letters on a black background.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Henri stopped working the night shift about five years before the sale and came in at five in the morning.",
+   "quote": "For the last five years, I had been stepping back. I had stopped doing the night shift.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Hélène drives the car on the day of the handover, and she is alive and present in 2015.",
+   "quote": "We got into the car. Hélène started the engine.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Henri wrote operating manuals for Malik and introduced him to the farmer who grows red fife wheat.",
+   "quote": "I introduced him to the farmer who grew the red fife wheat.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "Henri's hair has gone from rye-coloured to ash-coloured.",
+   "quote": "My hair, once the colour of rye, was now the colour of ash.",
+   "ch": 10,
+   "id": "E119"
+  },
+  {
+   "fact": "Henri and Hélène plan to travel the world after the sale.",
+   "quote": "My wife wants to see the world. We have earned it.",
+   "ch": 10,
+   "id": "E120"
+  },
+  {
+   "fact": "Hélène was diagnosed with pancreatic cancer in September 2018.",
+   "quote": "The diagnosis came in September. It was pancreatic cancer.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Hélène died in the early morning of 14 March, in bed at home, after a coma that began two days after an early-March afternoon on the porch.",
+   "quote": "The early morning of March 14th, the room was quiet.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "Henri and Hélène visited France in 2016 and climbed the four flights to his childhood flat in the Croix-Rousse.",
+   "quote": "We went to France in 2016.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "In retirement they live in a house in the suburbs, not above the shop.",
+   "quote": "the kitchen of our house in the suburbs",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "They had a cottage by a lake, where they spent a week in August 2018.",
+   "quote": "We went to the cottage for a week in August",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Hélène refused aggressive chemotherapy and chose to be lucid and at home.",
+   "quote": "We decided against the aggressive chemotherapy.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "A third child or character named Julien appears, with a wife and an architecture career.",
+   "quote": "Julien came with his wife.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "The funeral was held a week after the death, and Malik attended with flowers and bread.",
+   "quote": "Malik came, bringing a bouquet of flowers and a loaf of bread.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "Henri kept a small sourdough starter in the fridge and baked at home in retirement.",
+   "quote": "I kept a small starter in the fridge.",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "Hélène said 'I will see you, Henri' to Henri at the bus stop the night of the dance.",
+   "quote": "*I will see you, Henri,* she had said at the bus stop that night.",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "Henri writes at his kitchen table in a suburban house in Montreal, in 2026, in winter with snow outside.",
+   "quote": "I sit at the kitchen table in 2026, the house quiet around me.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Henri keeps a small jar of sourdough starter on the table, descended from the Lyon culture he brought in 1974.",
+   "quote": "It is the direct descendant of the culture I carried in my pocket from Lyon in 1974.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "Henri's hair is now white and his hands tremble slightly.",
+   "quote": "My hair is white, my skin is papery",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "The grandchildren call him Grand-père and he signs the book that way.",
+   "quote": "You know me as Grand-père.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Henri was frightened of the water on the ship crossing to Canada.",
+   "quote": "the young man who stood on the deck of a ship, terrified of the water",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Henri worked as a baker for thirty years, with an alarm at two in the morning.",
+   "quote": "For thirty years, my alarm went off at two o'clock in the morning.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Henri's first winter in Montreal (1974) was spent working in a factory.",
+   "quote": "I was working in a factory, far from the craft I loved.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Hélène has been dead seven years, and her photograph stands on the sideboard.",
+   "quote": "She has been gone now for seven years.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "Henri has a shiny white ridged scar on his right forearm.",
+   "quote": "I look at the scar on my right forearm now. It is a shiny, white ridge",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "Henri still bakes at home, and made a pain de campagne on the morning he finishes the book.",
+   "quote": "I made a pain de campagne this morning.",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "Henri says he cannot now lift fifty kilos of flour or stand for eighteen hours.",
+   "quote": "I cannot lift fifty kilos of flour anymore.",
+   "ch": 12,
+   "id": "E141"
+  },
+  {
+   "fact": "Henri says Madame Gauthier came to his door during the ice storm for bread and warmth.",
+   "quote": "When Madame Gauthier came to the door during the ice storm",
+   "ch": 12,
+   "id": "E142"
+  }
+ ],
+ "done": true
+}

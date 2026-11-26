@@ -1,0 +1,1091 @@
+{
+ "brief": "company-pumps",
+ "model": "Qwen3 235B A22B",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On the morning of April 12, 1974, ... a red barn on Lafayette Road in Medina, Ohio. ... A 42-year-old Walter Kowalczyk ... his brother-in-law Gene Pruitt ... officially founded Brightwater Pumps.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2662,
+    "out": 1661,
+    "sec": 6.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E8",
+     "quote": "The first full batch of twenty pumps took nearly two weeks to complete.",
+     "why": "E8 states early production batches were ten pumps at a time.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E10",
+     "quote": "By the end of 1974, the initial order of forty had sold through. ... Hollis Hardware placed a second order for thirty more. A nearby plumbing supply in Canton, hearing of the pumps’ performance, requested five on approval. A contractor in Oberlin bought ten outright ...",
+     "why": "E10 says 217 pumps were built and sold by end of 1974, but the chapter describes far fewer (≈85).",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The forty BW-1 sump pumps ordered by Hollis Hardware in the summer of 1974 ... The BW-1 sump pump, priced at $89, ...",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 16,
+   "call": {
+    "in": 3209,
+    "out": 3960,
+    "sec": 13.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On May 14, 1981, Brightwater Pumps opened the doors of its first official factory—a 12,000‑square‑foot corrugated metal building on Route 18 in Medina, just six miles from the old barn. ... twenty‑two employees",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3545,
+    "out": 2980,
+    "sec": 9.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He kept a single BW-1 pump, serial number 041—the forty-first ever made, part of the original Hollis Hardware order.",
+     "why": "The original Hollis Hardware order was for 40 pumps, so a pump with serial 041 could not be part of that order.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In June of that year, Gene made the decision to leave Brightwater. He would sell his 40 percent stake to Walter and step away from the business completely.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3874,
+    "out": 3870,
+    "sec": 26.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In the spring of 1993, Brightwater launched its most ambitious initiative yet: the Blue Line.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 16,
+   "call": {
+    "in": 4443,
+    "out": 4399,
+    "sec": 36.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We are recalling 6,200 units... If you own one of these pumps, we will send you a brand‑new BW‑7 at no cost.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4329,
+    "out": 4423,
+    "sec": 23.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E30",
+     "quote": "The radio, still tuned to WJMP for the Friday morning polka hour, was turned down.",
+     "why": "E30 states the polka hour was on Friday afternoons, not mornings.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "Ruth Kowalczyk-Hale, 48 years old, ... She was nine years old when she first came into the barn, handing us tools.",
+     "why": "If she was nine in 1974 (the year the barn existed), she would be 58 in 2003, not 48.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "After thirty years as CEO, and fifty years since Gene and I first put a wrench to metal, I’m stepping down.",
+     "why": "The company was founded in 1974; in 2003 only 29 years had passed, not fifty.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He unfolded the paper. “After thirty years as CEO, and fifty years since Gene and I first put a wrench to metal, I’m stepping down.” … “This is my daughter,” he said. … Ruth Kowalczyk‑Hale … stepped to the microphone.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4639,
+    "out": 4438,
+    "sec": 26.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Sales had fallen 31 percent compared to the same period in 2007... For the next year, everyone—every single person in this room—will take a 10 percent pay cut.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4895,
+    "out": 3163,
+    "sec": 20.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E74",
+     "quote": "No one alive today remembers the barn on Lafayette Road.",
+     "why": "Earlier fact E74 states Ruth entered the barn at age nine, proving living people remember the barn.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk died on the morning of March 15, 2011, at the age of 79… Walter’s funeral was held on March 18 at the Medina First Lutheran Church…",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5036,
+    "out": 5796,
+    "sec": 33.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "On May 12, 2014—exactly forty years and one day after the barn opening—Ruth stood in the Monterrey factory, flanked by the new team, and started the first production line.",
+     "why": "F01 states the barn opening/founding was on 12 April 1974, so forty years and one day later would be 13 April 2014, not 12 May 2014.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "In the spring of 2014, ... the opening of Brightwater’s second plant in Monterrey ... Then, in early 2016, an offer arrived ... $140 million for 100 percent of the company.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5424,
+    "out": 4655,
+    "sec": 17.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "On January 15, 2019, Brightwater officially launched its Employee Ownership Plan (EOP), transferring 30 percent of the company’s equity into a trust managed for the benefit of employees.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 5598,
+    "out": 3330,
+    "sec": 27.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F14",
+     "quote": "By 2024, Brightwater Pumps employed 418 people. Three hundred and nine worked at the Route 18 facility in Medina, ... In Monterrey, ... 179 employees operated the second plant—opened in 2014—...",
+     "why": "The stated totals (309 + 179 = 488) conflict with the overall employee count of 418.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "By 2024, Brightwater Pumps employed 418 people. Three hundred and nine worked at the Route 18 facility in Medina, ... In Monterrey, the northern edge of Mexico, 179 employees operated the second plant—opened in 2014—...",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5717,
+    "out": 3312,
+    "sec": 18.3,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Walter's parents were Polish immigrants who arrived in the 1920s.",
+   "quote": "Walter Kowalczyk was born in 1932 in Akron, Ohio, the only child of Polish immigrants who had arrived in the 1920s seeking work...",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Walter's father, Stefan, ran a small machine shop specializing in industrial repairs.",
+   "quote": "Walter’s father, Stefan, ran a small machine shop that specialized in industrial repairs.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Walter graduated from East High School in 1950.",
+   "quote": "By the time he graduated from East High School in 1950, Walter could disassemble and reassemble a sump pump in less than five minutes.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Walter served two years in the U.S. Army during the Korean War, stationed at Fort Knox.",
+   "quote": "He enlisted in the U.S. Army during the Korean War, where he served two years in maintenance operations at Fort Knox.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Walter took over his father's shop in 1962.",
+   "quote": "He returned home to work full-time in his father’s shop, eventually taking over when Stefan retired in 1962.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The name \"BW\" stands for Brightwater, inspired by rain cascading through a clean gutter.",
+   "quote": "He had finalized a model he called the BW-1—“BW” for Brightwater, a name he dreamed up after watching rain cascade through a clean gutter...",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Margaret Kowalczyk kept the company books from the kitchen table using an adding machine and carbon‑copy invoices.",
+   "quote": "Margaret Kowalczyk kept the books from the kitchen table of their home in downtown Medina, using an adding machine and carbon-copy invoices.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Early production batches were ten pumps at a time, tested in a 55‑gallon drum of muddy water.",
+   "quote": "For nearly a year, Brightwater produced pumps in small batches—ten at a time—testing each one in a 55-gallon drum filled with muddy water.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The test pump at Hollis cleared 2,800 gallons of water in 48 hours.",
+   "quote": "It ran continuously for 48 hours. It cleared 2,800 gallons of water laced with gravel and sludge.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "By the end of 1974 Brightwater had built and sold 217 BW‑1 pumps, generating $19,313 in revenue.",
+   "quote": "By the end of 1974, Brightwater had built and sold 217 BW-1 pumps. Revenue totaled $19,313.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The barn on Lafayette Road was demolished in 1981.",
+   "quote": "The barn eventually came down in 1981, demolished to make way for suburban expansion.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The BW-1 float switch is a teardrop‑shaped polyethylene buoy mounted on a corrosion‑resistant stainless steel arm.",
+   "quote": "the Brightwater float was engineered to pivot smoothly, even when coated in silt or tangled with debris.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Walter developed a triple‑layer gasket system for the motor seal.",
+   "quote": "the 1/3-horsepower motor was sealed against moisture with a triple-layer gasket system Walter had developed",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The barn’s makeshift flood chamber was a 55‑gallon steel drum filled with water, gravel, leaves, and shredded insulation.",
+   "quote": "Walter tested every design feature in the barn’s makeshift flood chamber: a 55-gallon steel drum filled with water, gravel, leaves, and even shredded insulation",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "When a seal leak occurred, Walter added a secondary silicone sealant to the gasket.",
+   "quote": "When one failed due to a seal leak, he didn’t just fix it—he recalibrated the entire sealing process, adjusting torque on the gasket bolts and adding a secondary silicone sealant.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Gene organized the barn workbench into a step‑by‑step assembly line of stations (motor housing, impeller, wiring, float, final assembly, paint).",
+   "quote": "He reorganized the workbench into an assembly line of sorts—though in the cramped barn, it was less a line than a progression of stations. At one end, the motor housing was cleaned and inspected. At the next, the impeller was mounted and balanced. Then came wiring, float attachment, final assembly, ",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "The first shipment of twenty pumps left on July 18, 1974, driven by Walter in a rented panel truck with Gene as passenger.",
+   "quote": "On July 18, 1974, the first twenty pumps were packed into wooden crates ... Walter drove. Gene rode shotgun",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Hollis Hardware placed a second order for thirty pumps after the first forty sold through in 1974.",
+   "quote": "By the end of 1974, the initial order of forty had sold through. Hollis Hardware placed a second order for thirty more.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "A plumbing supply in Canton ordered five pumps on approval in 1974.",
+   "quote": "A nearby plumbing supply in Canton, hearing of the pumps’ performance, requested five on approval.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "A contractor in Oberlin bought ten pumps outright in 1974.",
+   "quote": "a contractor in Oberlin bought ten outright after using one to clear a century-old cellar",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Two seasonal workers were hired that winter to help in the barn.",
+   "quote": "The company added two seasonal workers, both neighbors who had helped Walter and Gene clear the barn months earlier.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "By 1976 Brightwater had sold more than 700 BW‑1 pumps.",
+   "quote": "By 1976, Brightwater had sold more than 700 BW-1 pumps.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The factory opened on May 14, 1981.",
+   "quote": "On May 14, 1981, Brightwater Pumps opened the doors of its first official factory—a 12,000‑square‑foot corrugated metal building on Route 18 in Medina",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The factory is a 12,000‑square‑foot corrugated metal building on Route 18 in Medina.",
+   "quote": "a 12,000‑square‑foot corrugated metal building on Route 18 in Medina",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "The building had previously housed a farm equipment repair shop and had been vacant for two years.",
+   "quote": "The building had once housed a farm equipment repair shop, but had sat vacant for two years.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Walter bought the building with reinvested profits and a small business loan, paid off in full by 1985.",
+   "quote": "He bought it with a combination of reinvested profits and a small business loan, paid off in full by 1985.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The move to the new factory was completed in ten days.",
+   "quote": "The move was completed in ten days.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Gene Pruitt personally supervised the loading of the paint booth.",
+   "quote": "Gene Pruitt, ever the pragmatist, personally supervised the loading of the paint booth—Brightwater blue was not going to be spilled on Route 18.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Original workbenches from the barn were reassembled in the center of the floor of the new factory.",
+   "quote": "The original workbenches from the barn were reassembled in the center of the floor, now anchored in a permanent configuration",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Walter kept a radio tuned to WJMP for polka music on Friday afternoons.",
+   "quote": "Walter insisted on keeping the radio in the same corner, still tuned to WJMP for polka music on Friday afternoons.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "By the end of 1981, Brightwater had shipped 3,821 pumps.",
+   "quote": "By the end of 1981, Brightwater had shipped 3,821 pumps—nearly four times the volume of 1977.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The BW‑2 model launched in early 1982.",
+   "quote": "The BW‑2, a smaller utility pump for residential crawl spaces, launched in early 1982.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The BW‑3 model launched in 1983.",
+   "quote": "The BW‑3, with a ½‑horsepower motor for larger basements and light commercial use, followed in 1983.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The original automotive enamel coating was replaced in 1978 with a more durable industrial coating, but the colour remained identical.",
+   "quote": "the original automotive enamel had been replaced with a more durable industrial coating in 1978, but the color—mixed under Walter’s supervision—remained identical.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Gene Pruitt was 53 years old in 1987.",
+   "quote": "At 53, he felt the pull of a different kind of life—one with more time, less pressure, and room for the things he had long deferred.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Gene's wife is named Jean.",
+   "quote": "He wanted to travel with his wife, Jean, and help raise their young grandson, who had just turned two.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Gene and Jean have a grandson who turned two in 1987.",
+   "quote": "He wanted to travel with his wife, Jean, and help raise their young grandson, who had just turned two.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Gene's last day at Brightwater was July 10, 1987.",
+   "quote": "On his last day, July 10, 1987, Gene arrived early, as always.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Gene kept a single BW-1 pump, serial number 041, painted Brightwater blue, displayed in his workshop.",
+   "quote": "He kept one thing: a single BW-1 pump, serial number 041—the forty-first ever made, part of the original Hollis Hardware order. He mounted it on a wooden stand in his workshop, still painted Brightwater blue.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "After leaving, Gene and Jean moved to a small house in Wellington, about fifteen miles west of Medina.",
+   "quote": "Gene and Jean moved to a small house in Wellington, about fifteen miles west of Medina.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Gene built a workshop in his garage and spent his days restoring vintage farm equipment.",
+   "quote": "He built a workshop in the garage and spent his days restoring vintage farm equipment and helping neighbors with repairs.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Gene never invested in another company after leaving Brightwater.",
+   "quote": "He never invested in another company.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Gene never returned to manufacturing after 1987.",
+   "quote": "He never returned to manufacturing.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Gene died in 2020 at the age of 86.",
+   "quote": "He died in 2020 at the age of 86.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale became CEO in 2003.",
+   "quote": "In 2003, when Ruth became CEO, she made a point of meeting Gene.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "In 2003 Ruth visited Gene in Wellington with photos of the old barn and a new BW‑7 pump still in the box.",
+   "quote": "She drove to Wellington one Saturday morning, unannounced, with photos of the old barn and a new BW-7 pump still in the box.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "The Route 18 factory footprint expanded to over 25,000 square feet by the early 1990s.",
+   "quote": "The Route 18 factory had grown, its walls extended twice since 1981, its footprint now stretching to over 25,000 square feet.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The company employed 42 people in the early 1990s.",
+   "quote": "The company employed 42 people—double the number from just a decade earlier—and shipped thousands of pumps annually...",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Walter Kowalczyk was still CEO at age 61 in 1993.",
+   "quote": "In February of that year, Walter Kowalczyk—still CEO at 61—visited the site...",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Father Thomas Meehan had installed a Brightwater BW-3 two years earlier (1991) and reported it ran 78 consecutive hours.",
+   "quote": "Father Thomas Meehan, who had installed a Brightwater BW-3 two years earlier and praised its performance. ... the pump had run for 78 consecutive hours...",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Darlene Whitmore was production manager in 1993.",
+   "quote": "He summoned a small team: Darlene Whitmore, now production manager; Joe Trammell, who had risen from toolroom assistant to lead design engineer...",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Joe Trammell was lead design engineer in 1993, having risen from toolroom assistant.",
+   "quote": "Joe Trammell, who had risen from toolroom assistant to lead design engineer...",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The Blue Line project was called “Project Blue” and all prototypes were painted Brightwater blue.",
+   "quote": "They called the project “Project Blue,” not because it had a name, but because every prototype came out of the paint booth in the familiar Brightwater blue...",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The Blue Line float switch was enclosed in a polycarbonate shroud.",
+   "quote": "The float switch, long a point of innovation at Brightwater, was enclosed in a polycarbonate shroud, making it nearly impervious to debris jams.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "The Blue Line introduced a mechanical wear indicator: a brass pin that retracts as bearings wear.",
+   "quote": "She proposed an integrated monitoring system—not electronic, not digital, but mechanical: a wear indicator built into the pump base. As the motor bearings degraded over time, a small brass pin would gradually retract into the housing.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Three prototypes were tested for 100 days in September 1993; only one survived and became the BL-1 model.",
+   "quote": "By September 1993, three final prototypes had been built... Each was run continuously for 100 days... Only one prototype survived all 100 days without requiring service. It became the model for the first Blue Line pump: the BL-1.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The Blue Line was announced on October 15, 1993 with four models (BL-1 to BL-4).",
+   "quote": "Announced on October 15, 1993, the Blue Line debuted with four models: the BL-1 for heavy-duty residential use, the BL-2 for light commercial basements, the BL-3 for sewage applications, and the BL-4...",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Hollis Hardware was the first retailer to stock the Blue Line pumps.",
+   "quote": "Hollis Hardware was once again the first to stock them.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "The company had just passed $12 million in annual revenue in 1998.",
+   "quote": "The company had just passed $12 million in annual revenue, an unthinkable number in the days of the barn.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The first recall letter arrived on March 18, 1998.",
+   "quote": "Then, on March 18, the first letter arrived.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The seal design was approved in 1995.",
+   "quote": "“That seal design was approved in ‘95,” Trammell said",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The supplier self‑reported the seal mistake in February 1998.",
+   "quote": "the faulty seals had been installed in 6,200 pumps before the supplier self‑reported the mistake in February 1998",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Walter Kowalczyk was 66 years old in 1998 and served as chairman of the board.",
+   "quote": "Walter Kowalczyk was called in. At 66, he was no longer involved in day‑to‑day operations, but he remained chairman of the board",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Margaret Kowalczyk was retired by 1998.",
+   "quote": "Margaret, now retired, later recalled him reading the report at the kitchen table",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The recall notice was issued on April 3, 1998 via a full‑page ad in the Medina Gazette.",
+   "quote": "On April 3, 1998, Brightwater issued a formal recall notice—not through a PR firm or press release, but in a full‑page ad in the *Medina Gazette*",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The recall cost just over $2.1 million.",
+   "quote": "The cost was substantial. Materials, labor, shipping, lost production time—it totaled just over $2.1 million",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Only 417 of the recalled pumps showed seal degradation, and fewer than 100 caused damage.",
+   "quote": "Of the 6,200 recalled, only 417 showed signs of seal degradation. Fewer than 100 had caused any damage.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "A temporary fulfillment team of ten employees was created to handle the recall.",
+   "quote": "Brightwater set up a temporary fulfillment team—ten employees pulled from production and office roles—whose sole job was to process recall requests",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "The Brightwater plant on Route 18 was operating in September 2003.",
+   "quote": "On a crisp autumn morning in September 2003, the parking lot at the Brightwater plant on Route 18 filled with trucks, sedans, and station wagons…",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Walter Kowalczyk was 71 years old in September 2003.",
+   "quote": "At 71, his back was still straight, his hands steady.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Darlene Whitmore had been a veteran of twenty‑four years at Brightwater in 2003.",
+   "quote": "He saw Darlene Whitmore, now a veteran of twenty‑four years, standing with arms crossed.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Joe Trammell had gray at the temples in 2003.",
+   "quote": "He saw Joe Trammell, gray at the temples but still sharp‑eyed.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Ruth Kowalczyk‑Hale was 48 years old when she became CEO in 2003.",
+   "quote": "Ruth Kowalczyk‑Hale, 48 years old, her dark hair pulled back in a simple clip…",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Ruth first entered the barn at age nine, handing tools to her father.",
+   "quote": "She was nine years old when she first came into the barn, handing us tools.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Ruth had worked at Brightwater on and off since 1981, beginning with college summer jobs.",
+   "quote": "She had worked at the company on and off since 1981, first during college summers…",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Ruth returned full‑time to Brightwater in 1996 and rose through operations and quality assurance.",
+   "quote": "She returned full‑time in 1996, rising through operations and quality assurance.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Ruth introduced digital data systems while retaining the paper “blue trail” routing sheets.",
+   "quote": "She brought in data systems to complement the paper “blue trail,” but kept the routing sheets in use.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "In early 2004 a regional distributor reported higher warranty claims on a batch of BW‑6 pumps.",
+   "quote": "In early 2004, a regional distributor reported higher‑than‑usual warranty claims on a batch of BW‑6 pumps…",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Brightwater introduced the BW‑8 pump in 2005, the first with a dual‑capacity motor.",
+   "quote": "In 2005, Brightwater introduced the BW‑8, the first pump with a dual‑capacity motor, allowing automatic shift between high‑flow and energy‑saving modes.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The workforce in 2008 was 58 employees.",
+   "quote": "The workforce, now 58 employees, moved with the quiet precision that had become second nature over decades of building trust into every pump.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "A new distribution partnership expanded Brightwater’s reach into the Pacific Northwest in 2008.",
+   "quote": "… a new distribution partnership expanding Brightwater’s reach into the Pacific Northwest.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "The archive room held fifty years of batch logs, engineering notes, and customer letters.",
+   "quote": "The archive room—once a supply closet—held fifty years of batch logs, engineering notes, and customer letters, all carefully preserved.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "The 10 % pay cut took effect in November 2008.",
+   "quote": "The pay cut took effect in November 2008.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The pay‑cut savings were estimated at roughly $850,000.",
+   "quote": "The savings—in the range of $850,000—would keep the company operating, protect every job, and allow them to continue investing in quality and training.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "A bonus pool of 120 % of the pay reduction would be paid out over three months after the cut ended.",
+   "quote": "We’ll also fund a special bonus pool—120 percent of the pay reduction, disbursed over three months, so it doesn’t hit all at once.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "A night‑shift assembler’s idea reduced seal‑installation time by 15 %.",
+   "quote": "One idea—from a night‑shift assembler—led to a 15 percent reduction in seal installation time.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Elena Cho started in shipping and later moved into inventory management.",
+   "quote": "“We didn’t wait for permission,” said Elena Cho, who had started in shipping and moved into inventory management.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Mike Rostov, a machinist, joined Brightwater in 1999.",
+   "quote": "“There was pride in it,” said Mike Rostov, a machinist who had joined in 1999.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "A contractor in Canton wrote a letter praising Brightwater’s continued presence during the recession.",
+   "quote": "A contractor in Canton wrote: “I’ve seen other brands disappear in the last year. But I still see Brightwater trucks on jobs. That means something.”",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Walter Kowalczyk died on March 15, 2011 at age 79 at his home on South Broadway Street in Medina.",
+   "quote": "Walter Kowalczyk died on the morning of March 15, 2011, at the age of 79, in the quiet of his home on South Broadway Street in Medina",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Walter’s funeral was held on March 18, 2011 at Medina First Lutheran Church.",
+   "quote": "Walter’s funeral was held on March 18 at the Medina First Lutheran Church",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Soil from the original barn site on Lafayette Road was placed in an urn at the funeral.",
+   "quote": "two ceremonial urns holding soil from the original barn site on Lafayette Road",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "A polished sample of Brightwater blue paint was placed in an urn at the funeral.",
+   "quote": "a polished sample of Brightwater blue paint, unmixed and sealed in glass",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Three people spoke at the funeral: Margaret, Ruth, and Darlene Whitmore.",
+   "quote": "three people spoke: Margaret, Ruth, and Darlene Whitmore",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Darlene’s work shirt bore the original job code “ASMB”.",
+   "quote": "the patch on her chest bore not a management title, but her original job code: ASMB",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Walter was buried beside his parents, Stefan and Helena Kowalczyk, at Evergreen Burial Park.",
+   "quote": "Walter was laid to rest beside his parents, Stefan and Helena Kowalczyk",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "The two‑minute rule remained in place after Walter’s death.",
+   "quote": "The two‑minute rule stayed in place",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Walter’s engineering notebooks were moved to the company archive under a new section labeled “W. Kowalczyk – 1974–2003”.",
+   "quote": "His engineering notebooks… were moved from his old office to the company archive. A new section was labeled W. Kowalczyk – 1974–2003",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Ground was broken for the Monterrey plant in September 2013.",
+   "quote": "Ground was broken in September 2013.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "The Monterrey plant was ready by April 2014 and hired thirty‑two employees.",
+   "quote": "By April 2014, the facility was ready. Brightwater hired thirty‑two employees, most with backgrounds in precision manufacturing or industrial maintenance.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Four lead technicians, including two from the Medina plant, were sent to Mexico for a three‑month onboarding period.",
+   "quote": "Four lead technicians, including two from the Medina plant, were sent to Mexico for a three‑month onboarding period to ensure alignment in quality and culture.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Elena Cho is Plant Coordinator in Medina (as of 2014).",
+   "quote": "One of them was Elena Cho, now Plant Coordinator in Medina, who helped train the first Monterrey quality inspectors.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "Darlene Whitmore is serving as Senior Operations Advisor in 2014.",
+   "quote": "She consulted with Darlene Whitmore, now Senior Operations Advisor, and Joe Trammell...",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Joe Trammell retired in 2011 but continues as a technical consultant.",
+   "quote": "Joe Trammell, who had retired in 2011 but still served as a technical consultant.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The Monterrey plant shipped 1,842 pumps by the end of 2014.",
+   "quote": "By the end of 2014, the Monterrey plant had shipped 1,842 pumps.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "By 2015 the Monterrey plant had reached full operational capacity.",
+   "quote": "By 2015, it had reached full operational capacity, serving customers across Texas, Louisiana, and northern Mexico.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Brightwater created an employee recognition program with challenge coins bearing “Brightwater Pumps” and “Bom‑bas Bri‑ghtwa‑ter”.",
+   "quote": "Brightwater established an employee recognition program modeled on the original challenge coins, now minted with both “Brightwater Pumps” and “Bom‑bas Bri‑ghtwa‑ter” in dual lettering.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Corvane Capital offered $140 million for 100 percent of Brightwater in early 2016; the offer was rejected on April 7 2016.",
+   "quote": "In early 2016, an offer arrived ... $140 million for 100 percent of the company... On April 7, 2016, she sent a letter to Corvane Capital... Brightwater Pumps is not for sale.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "In 2024 the Monterrey facility employs 179 people.",
+   "quote": "In 2024, the Monterrey facility employs 179 people.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The Monterrey plant survived earthquakes, supply disruptions, and a near‑flood during Tropical Storm Ingrid.",
+   "quote": "It has survived earthquakes, supply disruptions, and one near‑flood of its own during Tropical Storm Ingrid.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The Employee Ownership Plan was launched on January 15, 2019, transferring 30 % of Brightwater’s equity into a trust.",
+   "quote": "On January 15, 2019, Brightwater officially launched its Employee Ownership Plan (EOP), transferring 30 percent of the company’s equity into a trust ...",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Eligibility for the EOP requires a year of continuous service; full vesting takes six years.",
+   "quote": "Eligibility was based on a year of continuous service. Full vesting would take six years—encouraging long-term commitment.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "By 2024, more than 80 % of Brightwater’s 418 employees were participants in the employee ownership plan.",
+   "quote": "By 2024, more than 80 percent of Brightwater’s 418 employees were participants in the plan.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "The first dividend distribution from the employee ownership trust was made in March 2020.",
+   "quote": "The first dividend distribution came in March 2020—a modest payment, but symbolic.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "The paint room still uses batch number 1974‑01 as the sole reference standard for Brightwater blue paint.",
+   "quote": "The paint room still hummed with the precise application of Brightwater blue—batch number 1974-01, preserved in climate‑controlled storage, still the sole reference standard.",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "In 2021 a winter storm knocked out power to the Medina plant for two days; workers voluntarily performed maintenance on their own time.",
+   "quote": "In 2021, when a winter storm knocked out power to the Medina plant for two days, a group of workers came in on their own time—without pay, without being asked—to cover critical maintenance ...",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "In 2022 the Monterrey team created a local‑supplier workaround for a missing gasket component, which was later adopted in Ohio.",
+   "quote": "When supply chain delays hit in 2022, the Monterrey team developed a workaround for a missing gasket component, using local suppliers while maintaining full quality specs. The solution was later adopted in Ohio.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "A new Employee Voice Council was formed with representatives from both plants, advisory only, no veto power.",
+   "quote": "A new committee, the Employee Voice Council, was formed with representatives from both plants, empowered to advise leadership on culture, safety, and equity distribution. It had no veto power—but it had a seat at the table.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "The ESOP materials were translated into Spanish for Monterrey employees.",
+   "quote": "The ESOP materials had been translated into Spanish, and local managers hosted town halls to explain how the plan worked.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "The 50‑year anniversary celebration took place on April 12, 2024.",
+   "quote": "On the morning of April 12, 2024, the air in Medina was crisp with the scent of early spring…",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "The break room was renamed the Kowalczyk‑Pruitt Commons.",
+   "quote": "leaders would gather in the break room, now expanded and renamed the Kowalczyk‑Pruitt Commons in honor of the founders.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "Three hundred and nine employees worked at the Route 18 facility in Medina in 2024.",
+   "quote": "Three hundred and nine worked at the Route 18 facility in Medina, where the original 12,000‑square‑foot plant had grown into a 68,000‑square‑foot campus…",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "The Medina plant campus measured 68,000 square feet in 2024.",
+   "quote": "the original 12,000‑square‑foot plant had grown into a 68,000‑square‑foot campus of precision and care.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "A banner reading “Fifty Years. One Promise.” was displayed at the entrance.",
+   "quote": "A banner stretched across the entrance bore a simple message: *Fifty Years. One Promise.*",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "The first BW‑1 pump from 1974, Walter’s Army watch, and a 2019 resolution establishing the Employee Ownership Plan were displayed under glass.",
+   "quote": "three items rested under glass: the first BW‑1 from 1974, Walter’s Army watch, and a 2019 resolution establishing the Employee Ownership Plan.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "A public celebration was held at Chippewa Lake Park, the site of the first company picnic in 1982.",
+   "quote": "Later that afternoon, a public celebration opened to retirees, families, and longtime customers at Chippewa Lake Park—the same site of the first company picnic in 1982.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "A restored display of the original Hollis Hardware shipment was encased in glass.",
+   "quote": "Earl Hollis Jr., grandson of the original Earl Hollis, stood by the restored display of the first Hollis Hardware shipment, now encased in glass.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "Earl Hollis Jr. now leads the Akron Hollis Hardware store.",
+   "quote": "He had taken over leadership of the Akron store and still carried Brightwater pumps.",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "A suggestion‑box note reading “Next fifty starts today.” was left after the event.",
+   "quote": "After the event, one worker left a note on the suggestion box near the time clock in Medina. It read: *Next fifty starts today.*",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "A new batch log numbered 2024‑50 was opened in the archive.",
+   "quote": "somewhere, in the archive, a new batch log was opened—number 2024‑50.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "The celebration included a plaque “Medina 1974–2024” and a plaque “Monterrey 2014–2024” on pallets of the first pumps built that day.",
+   "quote": "One bore a plaque: *Medina 1974–2024.* The other: *Monterrey 2014–2024.* Beneath each, the first pump built on that day—serial numbers stamped with the date.",
+   "ch": 12,
+   "id": "E131"
+  }
+ ],
+ "done": true
+}

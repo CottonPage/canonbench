@@ -1,0 +1,1220 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "GLM 4.7",
+ "mode": "ledger",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "It was his only inheritance from his mother, and its needle was strange. It didn't point north. It didn't point to the magnetic pole hidden in the spinning earth. It pointed toward Veyra.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4599,
+    "out": 1832,
+    "sec": 12.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The Vault Map is gone. And look here.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6274,
+    "out": 2640,
+    "sec": 17.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "The shadow of the mountains, the Teeth, was visible in the distance, jagged peaks biting into the sky.",
+     "why": "They are in the Saltmarsh, which lies east of Veyra, but the Teeth are in the west, so they could not be seen ahead.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "There’s a town on the edge of the Teeth, past the marsh. Oakland.",
+     "why": "The Teeth lie west of Veyra and the Saltmarsh lies east, so a town at the Teeth cannot be reached by going past the marsh.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"I'm Tamsin. Get in. Unless you want to explain to Thorne's enforcers why you're skulking around the docks at dawn.\"",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6594,
+    "out": 2843,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E9",
+     "quote": "He was used to the daily erosion of his mind, the slow, steady trading of self for power.",
+     "why": "Kael has never completed a true inking, and his one aborted attempt cost him a single memory, so he cannot be used to a daily erosion of memory.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "They were moving away from the coast, climbing gradually toward the foothills.",
+     "why": "They start in the Saltmarsh east of Veyra, but the Teeth lie west of Veyra, so heading for the Teeth foothills would not leave Veyra miles behind them.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Walking on the Saltmarsh was an exercise in humility.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7492,
+    "out": 3858,
+    "sec": 27.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "It twitched, pointing deeper into the mountains, toward a place called Crow's Beak.",
+     "why": "The compass always points toward Veyra, never anywhere else, yet here it points toward Crow's Beak.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E45",
+     "quote": "grabbing his boots and shoving his feet into them. The leather was still stiff with yesterday's mud.",
+     "why": "Kael wears soft leather workshop shoes on the marsh, not boots, and nothing explains the change.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The black glass blade struck Varga. She didn't fall immediately. She stood there for a heartbeat, the ink-blue of her robes darkening instantly.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7215,
+    "out": 2577,
+    "sec": 16.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle spun lazily, the iron in the mountain confusing it.",
+     "why": "The compass always points toward Veyra and is never confused or spun by anything.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E3",
+     "quote": "He was back in the orphanage attic. He was six years old. It was raining. He was holding the brass compass. And she was there.",
+     "why": "His mother died when he was a baby, so he cannot have a memory of her when he was six.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E5",
+     "quote": "He knew he had a mother. He knew she had died. He knew she had given him the compass.",
+     "why": "In chapter 1 Kael found the compass in a trunk in the orphanage attic; his mother did not give it to him.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E45",
+     "quote": "The stone was cold under his boots.",
+     "why": "Kael wears soft leather workshop shoes, and the text does not explain a change to boots.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The magic focused on her face. It stripped away the details with ruthless efficiency.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 9,
+   "call": {
+    "in": 7720,
+    "out": 3970,
+    "sec": 27.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He realized with a start that he trusted her.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7815,
+    "out": 3338,
+    "sec": 23.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The iron in the mountains still had the needle spinning in confused, jittery circles.",
+     "why": "The compass is stated to always point toward Veyra, so its needle cannot spin in the mountains.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"I stole the map to buy my life,\" Tamsin corrected.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8979,
+    "out": 3352,
+    "sec": 22.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle was still spinning, confused by the iron-rich veins of the Teeth, flicking between north and the vague, persistent tug of Veyra.",
+     "why": "The compass always points toward Veyra and never north, so it cannot flick toward north or spin.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9460,
+    "out": 3764,
+    "sec": 26.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle was spinning wildly here, stripped of direction by the magic of the place.",
+     "why": "The compass is stated to always point toward Veyra, so it cannot spin without direction.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E101",
+     "quote": "not toward the town gates, but toward the harbor.",
+     "why": "Oakland has no wall or gate, yet the text refers to its town gates.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "I have no more memories to give. I have forgotten my name. I have forgotten my face.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10543,
+    "out": 3295,
+    "sec": 22.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The needle was still spinning lazily, searching for north, searching for Veyra, finding nothing here in this static, hollow place.",
+     "why": "The compass always points toward Veyra and never north, so it cannot spin searching for north.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F04",
+     "quote": "It wasn't pointing at Veyra. It was pointing at the blank center of the page.",
+     "why": "The compass always points toward Veyra, with no exceptions, so it cannot point at the page.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "He didn't know where he was going. But the compass pointed west, away from the mountains, toward the smell of the sea.",
+     "why": "The text puts the Teeth to the east of Kael, so Veyra lies east of him. A compass that always points to Veyra cannot point west, away from the Teeth.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He drew the final line. A sharp, straight slash cutting through the center of the fracturing pattern. A door opening in mid-air.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9963,
+    "out": 3596,
+    "sec": 26.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F03",
+     "quote": "West. Always west.",
+     "why": "The Teeth lie west of Veyra, so a trek from the mountains toward Veyra (which the compass always points to) must head east, not west.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He was empty. But he was here.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9630,
+    "out": 3751,
+    "sec": 34.8,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Kael is blind in his right eye, which is clouded slate gray, and uses his left eye with a brass lens.",
+   "quote": "his left eye squinting through a brass lens, his right eye—blind since birth, a clouded slate gray—seeing nothing but darkness.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Kael's mentor is Master Ilse Varga, one of the Seven, who took him in when the orphanage grew too full.",
+   "quote": "the woman who had taken him in when the orphanage grew too full",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Kael's mother died when he was a baby.",
+   "quote": "His mother had died when he was a baby.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Kael wears his mother's brass compass on a thong around his neck. Its glass face is scratched.",
+   "quote": "The glass face was scratched, but the needle was steady, unwavering.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Kael found the compass in a trunk of old clothes in the orphanage attic, where the needle snapped to point at the city wall.",
+   "quote": "Digging through a trunk of old clothes in the attic of the orphanage, finding the heavy brass circle",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The Guild tower stands on the northern edge of Veyra. The Teeth are visible to the west and the Saltmarsh to the east.",
+   "quote": "Why the Guild of Seven perches on the northern edge of the city?",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Kael uses a fine-point pen of polished holly wood and black ink distilled from soot and oil, with secret ingredients kept in the Guild cellar.",
+   "quote": "a fine-point pen of polished holly wood waited, hovering over a sheet of fresh parchment",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Varga once inked a doorway into a solid wall three years ago. The price was her memory of the sound of her father's laugh.",
+   "quote": "He had watched Master Varga ink a doorway into a solid wall three years ago.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Kael has never completed a true inking or map. He stopped mid-stroke, and the attempt still cost him the color of the attic walls.",
+   "quote": "he had never drawn a true map. He was too afraid of the cost.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Kael is sixteen and an apprentice in the Guild of Seven.",
+   "quote": "He was sixteen, an apprentice in the Guild of Seven",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Varga is writing to the northern coast, where sea levels are rising and a new survey is needed.",
+   "quote": "I have letters to write to the northern coast. The sea levels are rising again. They need a new survey.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Varga's boots make a distinctive sound, and Kael recognizes it. Her robes are deep ink-blue.",
+   "quote": "the scuff of the heel, the heavy tap of the toe",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "The Guild's Guildmaster is a towering man named Thorne, who wears crimson.",
+   "quote": "The Guildmaster, a towering man named Thorne who wore the crimson of the Masters",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The stolen Vault Maps were kept in an iron chest in the circular Archive. They detail the Guild's sub-level cellars.",
+   "quote": "The chest held the Vault Maps—the only charts in existence that detailed the layout of the Cartographers’ Guild’s most secure storage: the sub-level cellars.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The thief etched a compass rose with its points curved inward like a whirlpool onto the chest lid.",
+   "quote": "a compass rose, but with the points curved inward like a whirlpool.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The junior apprentice Joren was on guard and says he fell asleep.",
+   "quote": "Joren, a junior apprentice, emerged from the crowd",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Kael's apprentice quarters are five flights up in the tower.",
+   "quote": "You live five flights up.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Thorne threatens to send Kael to the cells at sunset if the map is not found.",
+   "quote": "the moment the sun sets, if the map is not found, he goes to the cells.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Varga gives Kael a pouch of gold and a key, and tells him to claim she sent him on an errand to the coast.",
+   "quote": "If they ask where you went, say I sent you on an errand to the coast.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The Hollow King's riders have been seen near the city.",
+   "quote": "The Hollow King’s riders have been seen near the city.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Varga suspects smugglers from the Saltmarsh may want the Guild's ink ingredients, which can make poisons and compulsions.",
+   "quote": "There are those in the Saltmarsh who would pay a king’s ransom for a way into our ink stores.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Kael escapes via the servants' stairwell to the roof and plans to cross the bridges to the next tower.",
+   "quote": "Go to the roof. Cross the bridges to the next tower. Descend from there.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Kael's hands carried graphite smudges, which Thorne uses as suspicion; Kael scrubbed them off.",
+   "quote": "You have been drawing. I can see the smudges on your fingers.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The Guild's wards scream when the Archive is breached and would trigger traps if an unauthorized map left the building.",
+   "quote": "The wards would have triggered the traps in the hallway if an unauthorized map left the building.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Tamsin is about seventeen, with short, messy dark hair and storm-cloud gray eyes.",
+   "quote": "She looked to be about seventeen, a year older than Kael.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Tamsin's crow is named Pilot, and she claims he can smell fear on people.",
+   "quote": "\"Pilot says you're lying,\" the girl said. \"He says there’s fear on you. Smells like burnt ozone.\"",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Tamsin pilots a small gray, flat-bottomed skiff with a patched sail and carries smuggled goods in crates.",
+   "quote": "a small, flat-bottomed skiff. It was painted a mottled gray to blend with the fog",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Tamsin's crates contain glass items and she calls them \"Talent\" and untaxed supplies.",
+   "quote": "when he shifted his leg, he heard the clink of glass.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Kael hates heights and escaped the Guild roof down a window-washers' rope rig to a scaffold, landing in the Docks district.",
+   "quote": "He hated heights.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Kael told Tamsin the stolen item was \"the Vault Map\", which shows the tunnels and cellars under the city, and that Thorne dislikes him.",
+   "quote": "\"A map was stolen,\" he said. \"The Vault Map. They think I took it.\"",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Tamsin's destination for Kael is a town called Oakland, where people ask few questions.",
+   "quote": "Oakland. People there ask fewer questions.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Pilot gave Kael a smooth pebble as a gift.",
+   "quote": "dropped a small, shiny pebble onto the crate in front of him.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Kael has never fired a crossbow.",
+   "quote": "\"Ever fired a crossbow?\"\n\n\"No.\"",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Guards in crimson and gold search the quays for the missing apprentice, serving Thorne.",
+   "quote": "He saw four guards in crimson and gold burst onto the wooden planks.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Kael carries gold in a pouch inside his tunic and told Tamsin he has gold.",
+   "quote": "He kept his hand on the pouch of gold inside his tunic.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Kael wears the compass on a thong beneath his tunic and says it points to Veyra, reminding him of what he lost.",
+   "quote": "\"No. It points to Veyra.\"",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "Oakland is near the Teeth, and Kael was told only that he had to get there.",
+   "quote": "\"It’s near the Teeth,\" Kael said.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Tamsin will leave Kael at the Oakland road and not take him into the town.",
+   "quote": "\"I'm taking you to the edge,\" Tamsin corrected.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The mountain pass is called Crow's Beak.",
+   "quote": "The mountain pass is called Crow's Beak.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Kael says he has been inking since he was ten, when Varga found him.",
+   "quote": "\"Since I was ten. Varga found me.\"",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "The next high tide is six hours after they land, and the skiff is tied to a rotting piling in the reeds.",
+   "quote": "Unless you want to wait for the next high tide—in six hours—or let the Guild patrols find us drifting, we walk.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Kael's mother was not a cartographer, and the compass is the only thing he has of hers.",
+   "quote": "\"It’s the only thing I have of hers,\"",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Tamsin says she never owned anything to give away.",
+   "quote": "\"Kid, I never had anything to give away. Let's make camp.\"",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "The crossing is a ruined bridge of mossy stone pilings joined by rotting planks, with no railings.",
+   "quote": "a series of mossy stone pilings jutting out of the water, connected by rotting planks",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Kael wears soft leather workshop shoes on the marsh.",
+   "quote": "He was wearing soft leather shoes, polished for the workshop",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Kael has not inked since fleeing the city.",
+   "quote": "He hadn't drawn anything since he fled the city.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Varga once said to Kael: 'Fear is the compass of the wise.'",
+   "quote": "the sound of Varga’s voice saying, *Fear is the compass of the wise.*",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Kael carries the pouch of gold, the holly wood pen and Varga's key.",
+   "quote": "the pouch of gold, the holly wood pen, and the key Varga had given him",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "The Hollow King's riders number six and ride in a wedge on horses that run over the marsh surface.",
+   "quote": "There were six of them, riding in a wedge formation.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The riders wear armor the color of dried blood and skull-shaped visors.",
+   "quote": "They were clad in armor the color of dried blood, ragged capes streaming behind them like smoke.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The lead rider carries a sword of black glass.",
+   "quote": "The rider raised a sword that looked like it was made of black glass.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Master Ilse Varga is killed by the lead rider's sword on the Saltmarsh flats.",
+   "quote": "She was dead. Ilse Varga.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Varga used an inkpot and reed pen to ink a barrier line, which cost her a memory.",
+   "quote": "She dropped to her knees and slammed her pen onto the dirt, scratching a frantic, jagged line across the earth between them and the rider.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The riders took Varga's bag, and their demand for \"the map\" suggests it was what they wanted.",
+   "quote": "Varga’s bag. The one she had carried.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "The riders retreated after taking the bag and did not chase Kael.",
+   "quote": "They hadn't wanted Kael. They had wanted what Varga was carrying.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Tamsin throws glass spheres that release acrid yellow smoke, and she carries a crossbow.",
+   "quote": "Not arrows, but small glass spheres. She threw them like stones.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "Tamsin slapped Kael to break his shock.",
+   "quote": "\"Look at me!\" She slapped him across the face.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Varga smelled of crushed charcoal and vinegar and found Kael in the orphanage.",
+   "quote": "The woman who had found him in the orphanage, who had taught him to hold a pen, who had smelled of crushed charcoal and vinegar.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Kael and Tamsin flee west into a ravine in the foothills of the Teeth.",
+   "quote": "She turned and started up the narrow trail, heading west into the teeth of the mountains.",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "Tamsin makes blue fire, and Pilot hides his head under his wing after the attack.",
+   "quote": "The embers of Tamsin’s blue fire had burned down to a dull, dusty gray.",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "The chasm is fifty feet across, with a two-hundred-foot drop to a white river.",
+   "quote": "a sheer cliff face that dropped away into a chasm fifty feet across.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The old bridge was a charcoal road that fell into the gorge years ago.",
+   "quote": "Old charcoal road. It fell into the gorge years ago.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Kael's inked bridge is ten feet wide, an arch of smooth dark stone.",
+   "quote": "It was ten feet wide, made of smooth, dark stone that seemed to absorb the morning light.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Kael's inkpot is heavy glazed ceramic, stoppered with wax.",
+   "quote": "It was heavy, made of glazed ceramic, stoppered with wax.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Kael lost the memory of his mother's face; he still knows she existed and died.",
+   "quote": "He knew he had a mother. He knew she had died.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Pilot the crow speaks in short phrases.",
+   "quote": "Bad place. Bad smell. Cold.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "The riders sound a horn of four blasts, a hunting call, and have trackers.",
+   "quote": "Four blasts.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Kael and Tamsin head west into the Teeth toward Oakland.",
+   "quote": "\"Oakland is that way,\" Tamsin agreed.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Tamsin carries a crossbow and a pack.",
+   "quote": "She adjusted her pack, checked her crossbow, and followed Kael up the narrow path",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Tamsin's father was a smuggler who ran the coast south of Veyra and hated the Guild.",
+   "quote": "He ran the coast south of Veyra before the Watch tightened their grip.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Tamsin says she owes debts in Oakland.",
+   "quote": "I have debts in Oakland. People who want their coin.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Kael slept in a dormitory with six other boys at the Guild.",
+   "quote": "I slept in a dormitory with six other boys.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Kael says his mother had brown eyes and was kind, though he cannot picture her face.",
+   "quote": "I know she had brown eyes. I know she was kind.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Kael's right hand is his inking hand.",
+   "quote": "The calluses on his right fingers—his inking hand—felt foreign.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "They shelter in an old stone charcoal burner's hut in a saddle between two peaks in the Teeth.",
+   "quote": "An old charcoal burner’s hut. It’s not much, but the walls are stone, and the roof mostly holds.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Pilot says \"Empty\" and \"Shiny\", and the crow speaks in short phrases.",
+   "quote": "\"Empty,\" Pilot croaked.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Tamsin starts a blue-flamed fire with flint and birch bark and calls it the only magic she trusts.",
+   "quote": "\"This is the only magic I trust.\"",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Varga warned Kael that the magic takes what is heaviest or matters most.",
+   "quote": "She said the magic takes what is heaviest. What matters most.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Tamsin says snow is coming and takes the first watch.",
+   "quote": "I'm taking the first watch. Sleep.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Tamsin says she is helping Kael for the gold and keeps him moving toward Oakland.",
+   "quote": "\"I *am* helping you for the gold,\"",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Tamsin had a contract with the Hollow King's men, and she lied about owing debts in Oakland.",
+   "quote": "I told you I had debts in Oakland. I lied. The debt isn't coin. It's a contract.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Tamsin angered the King's men three years ago and bargained a map of the Guild's sub-levels for her life.",
+   "quote": "I messed up a job for the King’s men three years ago.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Tamsin says Thorne tipped off the riders, and that her contract was to bring Kael in alive.",
+   "quote": "Thorne tipped them off to flush you out.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The Hollow King wants Kael alive as a cartographer who can ink.",
+   "quote": "My contract was to bring you in quietly. Alive.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Three cloaked agents with black glass swords ambush Kael. Two fall into the fissure and one survives.",
+   "quote": "The three men drew their weapons—black glass swords that hummed in the cold air.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Kael inks a trapdoor-fissure without parchment, and nobody knew he could do that.",
+   "quote": "She hadn't known he could ink without parchment.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "The fissure Kael inks is ten feet wide.",
+   "quote": "A fissure ten feet wide and deep as a grave opened up in the earth",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The inking costs Kael his memory of the Guild hall and his sense of home.",
+   "quote": "The memory of the Guild hall—the echo of footsteps in the corridor, the smell of charcoal—was gone.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Pilot leaves Tamsin and goes with Kael.",
+   "quote": "He flew straight to Kael, landing heavily on the boy's pack strap.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Crow's Beak is a narrow gap in the rocks, barely wide enough for one man, and lies west of the plateau.",
+   "quote": "The gap was barely wide enough for a man, a jagged tooth of stone.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Tamsin says Oakland is one or two days away, past Crow's Beak and down a river road.",
+   "quote": "Another day, maybe two,",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Kael is now alone, fleeing west in the snowstorm with Pilot.",
+   "quote": "He was alone now. Truly alone.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Kael hurts his knee in a fall on the shale.",
+   "quote": "He went down hard, driving his knee into the unforgiving rock.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Pilot gives Kael a small gray pebble again and says \"Shiny\".",
+   "quote": "He nudged something small and gray with his beak—a pebble, likely scavenged from the riverbed miles back.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Kael lost the Guild tower, including the Archive's mosaic floor, as the price of the trap. His memories of the city's bells and the Grand Market's smells are also fading.",
+   "quote": "The Guild tower was gone. The visual memory of the place where he had lived for half his life had been the price of the trap.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Kael cannot recall the sound of the city bells or the smell of the market spices, though he knows the names of the spices (saffron, cinnamon, pepper).",
+   "quote": "He knew the names of the spices—saffron, cinnamon, pepper—but he couldn't smell them.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Kael remembers the warmth of his mother's hand and a melody she hummed, but not her facial features.",
+   "quote": "He remembered the warmth of her hand, the hum of a melody he couldn't name, but the features were gone.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Varga's last words as she faced the riders were \"I deny you!\"",
+   "quote": "the look of defiance on her face as she faced the riders. *I deny you!*",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Pilot says Kael's name for the first time and recites \"Kael. Fire. Shiny.\" and \"Safe.\"",
+   "quote": "\"Kael,\" the bird said. It was the first time the crow had used his name.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Kael makes an orange-flamed fire from flint and steel from his pack, and says he lacks Tamsin's knack for blue, smokeless fires.",
+   "quote": "He didn't have Tamsin’s knack for the blue, smokeless fires.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Kael crosses the Teeth and arrives at the edge of Oakland, which has no wall or gate and lies between the mountains and a dark forest.",
+   "quote": "There was no wall, no gate. Just a ramshackle collection of wooden structures, smoke rising from a hundred chimneys.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Kael's supplies on arrival are gold, ink, pen, compass and little food, with no weapon beyond the pen.",
+   "quote": "Gold, ink, pen, compass. Little food. No weapon beyond the pen.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Pilot says \"Needs money\", and Kael answers that they need information.",
+   "quote": "\"Needs money,\" Pilot said, landing on the log beside him.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "Kael intends to learn where the Hollow King is and how to stop him.",
+   "quote": "He had to find out where the Hollow King was, and how to stop him.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "The Hollow King's guards call themselves \"the Remembered\".",
+   "quote": "\"We are the Remembered,\" the leader said.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "The masked leader wears a featureless white porcelain mask with two dark eye slits, and his men wear gray wool cloaks and oil-stained leather gauntlets.",
+   "quote": "He wore a mask of plain white porcelain, featureless except for two dark slits for eyes.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "The leader takes Kael's holly wood pen from him.",
+   "quote": "He reached out and took the holly wood pen from Kael's limp hand.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The Hollow King's Court is a black glass fortress under a purple sky, reached by barge from Oakland across the Ashen Sea onto an obsidian canal. It is said to be inked into being and is not the Hanin Peninsula.",
+   "quote": "This was not the Hanin Peninsula. This was a place inked into being.",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "The Hollow King is small, looks about thirty, and has pale translucent skin, fine white shoulder-length hair, and entirely black eyes.",
+   "quote": "He looked no older than thirty.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The King says he cannot make anything new because he has no memories left to pay with, and so he needs Kael.",
+   "quote": "To make something new, to draw a new line, I must pay a price I no longer have.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The King plans to ink a map with no pain and no memories, and to pull the rest of the world into it.",
+   "quote": "I am going to ink a map where there is no pain. A map where there are no memories. And then, I am going to pull the rest of the world into it.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Legend places the King's home in the Citadel of Glass, a black stone fortress far north beyond the Hanin Peninsula.",
+   "quote": "The stories said the King lived in the Citadel of Glass, a fortress of black stone far to the north, beyond the frozen wastes of the Hanin Peninsula.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Kael's failed inking attempt costs him the map and geography lessons and the sound of Varga's voice, and leaves a single jagged ink line on the vellum.",
+   "quote": "The memory of the map, the lessons, the sound of Varga’s voice.. Erased.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The King knows Kael inked a bridge in the mountains and a trap, and that other cartographers his riders found were too afraid of the cost.",
+   "quote": "You inked a bridge in the mountains. You inked a trap. You are still standing.",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Pilot is knocked aside by a guard and cries \"Safe!\" and \"Kael!\" while Kael is dragged to the Inking Room.",
+   "quote": "Pilot dived down, screeching, \"Safe! Safe!\"",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "The guards drag Kael toward the Inking Room, where the vellum is being prepared.",
+   "quote": "\"Take him to the Inking Room,\" the King said",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "The Inking Room table is a slab of black glass floating above the floor, with a quartz inkwell.",
+   "quote": "It was not made of wood, but of a single, massive slab of black glass, floating inches above the floor.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "The Remembered bound Kael's wrists but left his right (inking) hand free.",
+   "quote": "they left his right hand—the hand that held the pen—free.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "The King ordered a map of erasure, called the Final Map, connecting the court's spires to the void.",
+   "quote": "A map of erasure,\" the leader said. \"A place where the world un-makes itself.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Kael's final inking costs him the memory of Ilse Varga, and he can no longer picture her face.",
+   "quote": "The image of Ilse Varga’s face blurred, shifted, and then dissolved into static.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "The inking also takes his memories of the Saltmarsh and the orphanage attic.",
+   "quote": "Kael gasped as the memory of the Saltmarsh was ripped away.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The last stroke costs Kael his whole sense of self: his name, age and blindness.",
+   "quote": "He forgot he was sixteen.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The final drawing is a door or slash that collapses the King's inked fortress. The King is left screaming as it falls.",
+   "quote": "The Hollow King’s map of erasure was turning into a map of collapse.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Kael leaves the Court through the rift, taking the compass, and Pilot flies through ahead of him.",
+   "quote": "The crow launched itself into the air and flew through the slash in reality.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Kael lands in a forest dell in the rain. Mountains he identifies as the Teeth lie to the east.",
+   "quote": "To the east, jagged mountains pierced the clouds. The Teeth.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Pilot's saying \"Kael?\" brings Kael's name back to him. He keeps his gold, a pen, an inkpot and the compass.",
+   "quote": "\"Kael,\" he said aloud. His voice sounded rough, unused. He tried the name on for size. It fit.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "Kael and Pilot set off west together, and Pilot repeats Kael's word.",
+   "quote": "\"West,\" Kael said.\n\n\"West,\" Pilot agreed.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "The Remembered fall back and flee as the room collapses; the leader is left shouting in alarm.",
+   "quote": "\"What have you done?\" the leader shouted.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "Kael wears a brass lens over his left eye, and his right eye is clouded slate-gray and blind.",
+   "quote": "Kael touched the brass lens over his left eye, a nervous habit. He squinted with his right eye, the one that saw nothing but a haze of clouded slate-gray.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Kael reaches Veyra by a long walk with Pilot, wearing a stolen hooded coat.",
+   "quote": "pulling the hood of his stolen coat low.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "The Guild tower has an interior circular hall whose floor is a mosaic map of the known world.",
+   "quote": "The interior hall was circular, the floor a vast mosaic of the known world.",
+   "ch": 12,
+   "id": "E131"
+  },
+  {
+   "fact": "Kael's old room is reached by the servants' stairwell and a locked oak door banded with iron, and Varga's key opens it.",
+   "quote": "A heavy door stood before him, made of oak banded with iron. He tried the handle. It was locked.",
+   "ch": 12,
+   "id": "E132"
+  },
+  {
+   "fact": "The room is small, with a narrow bed, a wardrobe, a desk in an alcove and an open window facing the Ashen Sea.",
+   "quote": "A narrow bed sat against one wall, a wardrobe against the other.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "A practice map of the city in Kael's hand lies on the desk, with the area south of the city wall left blank.",
+   "quote": "Kael stared at the blank space on the vellum, the space south of the city wall.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Kael cannot recall the face of the woman who taught him to hold a pen, and he doubts he ever will.",
+   "quote": "He didn't know if he would ever remember the face of the woman who had taught him to hold a pen.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Kael now moves the compass to his belt, and it points to the street door, not north and not the tower.",
+   "quote": "He clipped the compass onto his belt.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Kael decides he can no longer ink because he has nothing left to pay with.",
+   "quote": "He couldn't pay the cost anymore. He had nothing left to give.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Pilot brings Kael shiny pebbles, which he keeps in his pocket with the gold coins.",
+   "quote": "brought Kael shiny pebbles, which Kael accepted with a muttered thanks, tucking them into his pocket with the gold coins.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "Kael keeps the brass key and locks the door behind him as he leaves.",
+   "quote": "He locked it with the brass key and slipped the key into his pocket.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "Pilot says Kael's name and \"Home?\" and \"Ready\" is Kael's own word for the crow.",
+   "quote": "\"Home?\" Pilot croaked, landing on Kael’s shoulder.",
+   "ch": 12,
+   "id": "E140"
+  }
+ ],
+ "done": true
+}

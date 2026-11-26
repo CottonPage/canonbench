@@ -1,0 +1,1284 @@
+{
+ "brief": "business-founder-sales",
+ "model": "Mistral Large 3",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "For most of my career, I was the VP of Sales at Routewise, a logistics software company.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2638,
+    "out": 1604,
+    "sec": 18.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I call it the 4R method: Research, Relevance, Rhythm, Review. Four words. Four actions. And when you follow them in order, every time",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5259,
+    "out": 1659,
+    "sec": 10.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E15",
+     "quote": "I knew they’d spent $18.7 million on expedite fees the previous year.",
+     "why": "Chapter 2 says the Calloway email cited $2.3 million in last-mile expedite fees, not $18.7 million.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Research is the first R in the 4R method. It’s the foundation.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6594,
+    "out": 1948,
+    "sec": 12.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E18",
+     "quote": "Mr. Mendes, Routewise uses AI-driven dynamic routing to help cold chain logistics companies reduce fuel costs and improve on-time delivery.",
+     "why": "Chapter 2 says Dana's first 2016 contact with Mendes cited 18% excess idling and $89,000 a year in waste, but here the first email leads with the solution and cites no figures.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Relevance is about framing your solution around a problem the prospect already knows they have.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 7894,
+    "out": 3326,
+    "sec": 22.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E22",
+     "quote": "And then every 30 days after that, rotating between email, call, and LinkedIn, with something new each time.",
+     "why": "Chapter 2 says the standard warm-lead cadence continues every two weeks after day 14, not every 30 days.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Follow up within 48 hours of every meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9582,
+    "out": 2532,
+    "sec": 17.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E59",
+     "quote": "Thirty percent of those prospects responded. And within two weeks, we closed three deals that filled the gap—and then some.",
+     "why": "Chapter 5 says only about 10% of breakup emails get a reply, but here the breakup email draws a 30% response.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Review is the fourth R in the 4R method. It’s the thirty minutes, every Tuesday at 8 a.m., when you look at your pipeline not with hope, not with optimism, but with numbers.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10559,
+    "out": 2970,
+    "sec": 19.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F05",
+     "quote": "attached is a tailored proposal focusing on your five highest-risk routes",
+     "why": "Dana sends a full proposal two days after the first call, but she never sends one before the second meeting.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F11",
+     "quote": "It was a Monday, March 30, 2015. I got the email at 7:45 a.m.—fifteen minutes before Review.",
+     "why": "Review is a Tuesday 8 a.m. meeting, but here it takes place on a Monday.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E15",
+     "quote": "I was digging into ShopEasy’s Q2 report and noticed they penalized logistics providers $1.2 million for missed delivery windows last quarter.",
+     "why": "Chapter 2 says the opening email cited $2.3 million in expedite fees, 18% above the industry average, and routes 14, 22 and 27; this email cites ShopEasy penalties and only Route 14.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E20",
+     "quote": "August 13: Follow-up email. “Claire, glad the ShopEasy penalties are on your radar.",
+     "why": "The established cadence puts the first follow-up seven days after the first email, not one day after.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E50",
+     "quote": "August 26: First call. We talked for twenty minutes.",
+     "why": "Chapter 5 puts the first meeting on day 105 and the second on day 120, but here the first call is about day 14.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "And in March 2015, after 213 days of persistence, Calloway signed.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 11714,
+    "out": 4248,
+    "sec": 27.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E18",
+     "quote": "In April 2017, I reached out to Carlos Mendes.",
+     "why": "Chapter 2 says Dana first contacted Mendes in 2016, citing idling and waste; here first contact is April 2017 and cites compliance fines.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E69",
+     "quote": "Mendes was in our forecast—projected to close in June 2017, with an 80% probability.",
+     "why": "Chapter 6 says Dana kept forecasting Mendes at 70% in 2017, not 80%.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E83",
+     "quote": "In June 2017, Carlos finally called me.",
+     "why": "With first contact in April 2017, the deal lasts about two months, but chapter 7 gives Mendes as five months.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Price. We just can’t justify the premium. Your product is better. No question. But for us, ‘better’ doesn’t mean 40% more expensive.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 11062,
+    "out": 3022,
+    "sec": 20.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E12",
+     "quote": "from watching founders, including myself, lose deals they thought were certain because they sent proposals too soon",
+     "why": "Dana was never a founder herself, but here she counts herself among founders.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E43",
+     "quote": "30% reduction in expedite fees: $620K annual savings.",
+     "why": "The second-meeting Calloway proposal claimed $580,000 a year in savings, not $620K, which was the figure at the close.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 13329,
+    "out": 3559,
+    "sec": 24.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E2",
+     "quote": "At Routewise, I hired our first full-time sales rep in 2013.",
+     "why": "Routewise already had three salespeople when Dana joined in 2012, and in 2013 she led herself plus two reps, so this was not the first sales rep.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E2",
+     "quote": "By the end of her first year, she’d brought in $1.2 million in annual recurring revenue—more than Routewise’s total revenue when I joined.",
+     "why": "Routewise had exactly $1.2 million in ARR when Dana joined, so $1.2 million is not 'more than' that.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E94",
+     "quote": "Jake left after three months.",
+     "why": "Chapter 8 has Jake as head of customer success running a Mendes demo in 2017, so he cannot have left Routewise in 2013 after three months.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E4",
+     "quote": "Stories about how I built this because I saw the same problem at three different logistics companies.",
+     "why": "Dana did not found Routewise or build the product; she joined as VP of Sales.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E12",
+     "quote": "And no one feels the pain of a lost deal like the person who built the company.",
+     "why": "Dana presents herself as the person who built the company, but she was never a founder or CEO.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "the best time to hire your first salesperson is *after* you’ve closed ten customers yourself.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 12546,
+    "out": 3738,
+    "sec": 24.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "something I’d learned the hard way after losing Mendes, after nearly losing Calloway",
+     "why": "Mendes was lost in 2017, after Q2 2016, so it cannot be a lesson already learned in April 2016.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E96",
+     "quote": "We also added a qualification question to every first meeting:",
+     "why": "The budget question was added to every second meeting, and only after the 2017 Mendes loss, not in the 2016 reboot.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F03",
+     "quote": "They’re why we hired 61 more salespeople.",
+     "why": "The team was already nine reps in 2016 and ended at 64, so about 55 more were hired after Q2 2016, not 61.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E61",
+     "quote": "“We’re still ahead of last year,” the CFO said. “We’ll make it up in Q3.”",
+     "why": "Chapter 6 says the CFO warned Dana in April 2016 that the quarter would be missed, but here the CFO dismisses her concern.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Lessons from the Worst Quarter",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 13200,
+    "out": 3743,
+    "sec": 24.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Ninety days, broken into three phases: Learn, Build, Scale. Each day has a task. Each week has a focus.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 14063,
+    "out": 4266,
+    "sec": 27.0,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana joined Routewise in 2012 as VP of Sales, and Routewise is a logistics software company.",
+   "quote": "I was the VP of Sales at Routewise, a logistics software company. When I joined in 2012",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "At the time Dana joined, Routewise had three salespeople and $1.2 million in annual recurring revenue.",
+   "quote": "we had three salespeople and $1.2 million in annual recurring revenue",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Eight years later the sales team had 64 people and revenue was $38 million.",
+   "quote": "Eight years later, we had 64 people on the sales team and $38 million in revenue.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Dana did not found Routewise and was not its CEO.",
+   "quote": "I didn’t start Routewise—I wasn’t even the CEO",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Calloway Shipping was one of Routewise's biggest customers and signed after seven months of follow-up.",
+   "quote": "Calloway Shipping—one of our biggest customers—signed after seven months of follow-up.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Routewise lost Mendes Cold Chain in 2017 because it was 40 percent more expensive than a competitor.",
+   "quote": "we lost Mendes Cold Chain in 2017. We were 40 percent more expensive than a competitor",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Dana says she should have walked away from the Mendes deal sooner.",
+   "quote": "And I should have walked away sooner.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Routewise's worst quarter was Q2 2016, when the team missed its target by 35 percent.",
+   "quote": "Routewise’s worst quarter was Q2 2016, when we missed our target by 35 percent.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Dana studied history at university and never went to business school.",
+   "quote": "I studied history in university, not business. I never went to business school.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The book's method is called the 4R method (research, relevance, rhythm, review), developed at Routewise.",
+   "quote": "It’s about the 4R method—a process I developed at Routewise to make selling less painful and more predictable.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Dana says founders hate selling for three reasons: fear, frustration, and feeling like a fraud.",
+   "quote": "Three reasons: fear, frustration, and feeling like a fraud.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Dana was never a founder herself.",
+   "quote": "I’ve been there—not as a founder, but as someone who spent eight years trying to teach founders how to sell.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Dana sent the first email to Calloway in August 2014, addressed to Claire, Calloway's Director of Logistics.",
+   "quote": "Seven months earlier, in August 2014, I sent the first email to Claire, Calloway’s Director of Logistics.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Dana spent four hours researching Calloway before the first email.",
+   "quote": "I spent four hours digging.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The opening email to Calloway cited $2.3 million in last-mile expedite fees, 18% above the industry average, and routes 14, 22 and 27.",
+   "quote": "Calloway spent $2.3 million last year on last-mile expedite fees. That’s 18% higher than the industry average.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The Calloway email promised a 30% fee cut within six months.",
+   "quote": "We can cut those fees by 30% within six months.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "In her first year at Routewise, Dana pitched a food distribution prospect named Greg and got nowhere with a generic deck.",
+   "quote": "In my first year at Routewise, I pitched a prospect named Greg at a food distribution company.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Dana first contacted Mendes Cold Chain in 2016, citing 18% excess idling and $89,000 a year in waste.",
+   "quote": "When I first reached out to Mendes Cold Chain in 2016, I did my research.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Mendes asked about price in the second meeting. Dana says she should have walked away after the first meeting.",
+   "quote": "I should have walked away after the first meeting.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Calloway's follow-up cadence: seven days after the first email, then fourteen days later, then a month later.",
+   "quote": "So I followed up seven days later. Then fourteen days after that. Then a month later.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Dana says Calloway's seven months of follow-up came to 213 days.",
+   "quote": "That’s 213 days of follow-up.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Routewise's standard warm-lead cadence: email day 1, call day 3, LinkedIn day 7, case-study email day 14, then every two weeks.",
+   "quote": "email on day 1, call on day 3, LinkedIn message on day 7, email with a case study on day 14, and then every two weeks after that",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "A prospect went silent for six months, then asked for a proposal and closed for $180,000.",
+   "quote": "That deal closed for $180,000.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The weekly review asks three questions: next step, obstacle, timeline.",
+   "quote": "What’s the next step? What’s the obstacle? What’s the timeline?",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Eleanor Graves, operations manager at Superior Freight, signed in 2012–13 for a $120,000 annual contract, three months after the call.",
+   "quote": "She signed three months later for an annual contract of $120,000.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Superior Freight lost $15,000 in penalty fees after missing six delivery windows in a month, on Routes 79 and 376 in Western Pennsylvania.",
+   "quote": "Eleanor’s team had missed six windows in the last month because of construction delays on those exact routes.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "In her first six months as VP of Sales, Dana took fifty prospect calls and opened with a generic pitch in thirty-seven of them.",
+   "quote": "In my first six months as VP of Sales, I took fifty calls with prospects.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Dana's rule: know at least five specific things about a prospect before first contact (business, numbers, operations, people, news).",
+   "quote": "I would never make first contact with a prospect without knowing at least five specific things about their business.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Claire at Calloway previously worked at FedEx for ten years and cares about scalability.",
+   "quote": "She’d worked at FedEx for ten years. She cared about scalability, not just cost savings.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Claire was recently promoted, and she posted on LinkedIn that her biggest challenge was scaling operations without increasing headcount.",
+   "quote": "scaling operations without increasing headcount.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Claire forwarded Dana's first Calloway proposal to her CFO, saying it came from the first vendor who really understood their business.",
+   "quote": "This is the first vendor I’ve seen who actually understands our business.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "In 2015 Dana won furniture company Linden & Co. by pitching route optimization plus centralized delivery scheduling.",
+   "quote": "In 2015, I pitched a furniture company called Linden & Co.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "In 2013 Dana used Delta Logistics' Q2 report, which named detention time as a priority, in her outreach.",
+   "quote": "In 2013, I read Delta Logistics’ Q2 report.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "In 2016 a Texas bakery chain with ten distribution centers signed for $280,000 a year.",
+   "quote": "They signed for $280,000 a year",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Dana lost a waste-management prospect, Richard, in 2017 because she had barely researched them.",
+   "quote": "In 2017, I took a call with a prospect named Richard at a waste management company.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Grace at a beverage distributor signed two months after a call in which Dana quoted $5,000 as the average cost of a missed delivery.",
+   "quote": "five thousand dollars, on average, when you include penalty fees and lost future orders. She signed two months later.",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "In 2013 Dana emailed Nadine at a food distribution company with a fleet of fifty trucks serving Northeast grocery stores.",
+   "quote": "in 2013, I sent an email to a prospect named Nadine at a food distribution company.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Nadine's biggest customer was FreshMart, which charged $500 per missed delivery window; her team missed 14 windows in Boston in one month.",
+   "quote": "your customer—FreshMart—now charges $500 per missed delivery window. Last month, your team missed 14 windows in the Boston market alone.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Nadine signed three months after the call for $150,000 a year.",
+   "quote": "She signed three months later for $150,000 a year.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Dana knew Calloway had spent $18.7 million on expedite fees the previous year.",
+   "quote": "they spent $18.7 million on expedite fees the previous year.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Calloway's problem routes 14, 22 and 27 are West Coast routes between LA and San Bernardino.",
+   "quote": "where your drivers get caught in traffic between LA and San Bernardino.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "In the first Calloway meeting, Claire said her CEO wanted a 10% cut in operational costs.",
+   "quote": "she also mentioned that her CEO was pushing for a 10% reduction in operational costs.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The second-meeting Calloway proposal claimed $580,000 a year in expedite fee savings.",
+   "quote": "Our proposal shows how we can cut your expedite fees by $580,000 a year",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "The Calloway close proposed a 30% fee reduction worth $620,000 a year, and Claire said yes.",
+   "quote": "we're proposing a 30% reduction in those fees—$620,000 a year—with a platform that grows as your fleet does.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Mendes's main worry was drivers idling while waiting for docks, risking temperature excursions and compliance violations.",
+   "quote": "his drivers were idling too long while waiting for docks, which risked temperature excursions and compliance violations.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Dana's formula for a relevant message is Problem → Impact → Proof → Ask.",
+   "quote": "The formula I use is simple: Problem → Impact → Proof → Ask.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "In 2017 Dana lost Kyle at a construction materials company after she claimed Routewise could handle driver-hours compliance.",
+   "quote": "In 2017, I took a call with a prospect named Kyle at a construction materials company.",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Routewise's first-meeting template had three questions about challenge, cost and consequence.",
+   "quote": "At Routewise, our first meeting template had three questions:",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "Dana calls the follow-up rule the 48-hour rule and names Rhythm as the third R of the 4R method.",
+   "quote": "Rhythm is the third R in the 4R method.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The Calloway cadence is listed day by day, with the first meeting on day 105 and the second on day 120.",
+   "quote": "Day 105: First meeting.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Calloway signed three days after the day-210 final-nudge email.",
+   "quote": "Three days later, she signed.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The Calloway first-meeting follow-up says Claire wanted a 15% reduction and promises a proposal by Friday the 15th.",
+   "quote": "You mentioned that a 15% reduction would meet your cost-saving goals for the year.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "In 2015 Dana followed up with Daniel at a beverage distributor, who re-engaged within a day after a data-driven email.",
+   "quote": "In 2015, I followed up with a prospect named Daniel at a beverage distributor.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "In 2016 Tina at a pharmaceutical logistics company got a case study about MedTrans within 24 hours, and signed three months later.",
+   "quote": "In 2016, I had a prospect named Tina at a pharmaceutical logistics company.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "After the Q2 2016 miss, Routewise hit its target the next quarter and exceeded it the quarter after.",
+   "quote": "The next quarter, we hit our target. The quarter after that, we exceeded it.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "In 2015 Eric replied after eight months of silence and closed for $220,000.",
+   "quote": "That deal closed for $220,000.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "In 2017 Priya at a 3PL company answered a breakup email within the hour and closed for $170,000.",
+   "quote": "In 2017, I sent a breakup email to a prospect named Priya at a 3PL company.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Dana batched follow-up emails in a two-hour block every Monday.",
+   "quote": "I blocked out two hours every Monday to send follow-up emails.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "Breakup email policy: send one after six to eight touchpoints with no response, and about 10% get a reply.",
+   "quote": "About 10% of the time, a breakup email gets a response.",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "The deal-cycle rhythm reduced time to close by 30%, and the Tuesday 8 a.m. pipeline review tracks follow-up consistency.",
+   "quote": "Every Tuesday at 8 a.m., we had our pipeline review—and one of the metrics we looked at was follow-up consistency.",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "In April 2016 the Routewise CFO warned Dana the quarter would be missed, which led to a full-day emergency pipeline review.",
+   "quote": "Then, in April, our CFO walked into my office with a spreadsheet.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Coastal Logistics prospect Brandon, Director of Operations, was forecast at $180,000 a year with a May 30 close date, then paused spending.",
+   "quote": "a prospect named Brandon at Coastal Logistics. Brandon was the Director of Operations. The deal was forecasted at $180,000 a year, with a close date of May 30.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "In 2015 a rep named Sarah forecast a $250,000 deal with Greg at a national trucking company for an April 15 close, and it was lost; the team missed that quarter by 18%.",
+   "quote": "Sarah forecasted the deal at $250,000, with a close date of April 15.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "After the Q2 2016 miss, tracking drop-off points showed 37% of deals dying after the second meeting; fixing follow-up led to 22% more closed deals the next quarter.",
+   "quote": "Thirty-seven percent of our deals were dying after the second meeting.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "In 2017 Routewise added a rule that every action item needs an owner and a deadline, which raised follow-through by 40%.",
+   "quote": "no action item leaves the meeting without an owner and a deadline.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "In early 2018 deals were taking 22% longer to close; an added integration slide and the head of customer success cut cycle time by 11% in six weeks.",
+   "quote": "Deal cycle time dropped by 11% in six weeks.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Routewise's probability scale: first meeting 10%, second meeting 30%, proposal sent 50%, proposal reviewed 70%, contract sent 80%, signed 100%.",
+   "quote": "Proposal reviewed (by prospect): 70%",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "In 2014 a rep named Mike forecast a deal with Diane at 70%, Dana cut it to 50%, and the deal was lost.",
+   "quote": "In 2014, one of our reps, Mike, had a deal with a prospect named Diane.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Dana says she kept forecasting Mendes Cold Chain at 70% in 2017.",
+   "quote": "But I kept forecasting it at 70% probability, hoping something would change.",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "In 2013 Dana ran a small team of herself and two reps, who held a Tuesday 8 a.m. huddle over a spreadsheet.",
+   "quote": "In 2013, I was running a small team at Routewise—just me and two reps.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "In Q4 2018 the forecast showed an 8% shortfall, and reactivating dormant prospects (silent for 90+ days) closed three deals.",
+   "quote": "In Q4 2018, our forecast showed we were going to miss our number by 8%.",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "The review's three questions are next step, obstacle, and commit date, and the meeting is run by Dana as VP of Sales, deals taken in commit-date order.",
+   "quote": "3. What’s the commit date?",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "Claire's surname is Dawson, and she is Director of Logistics at Calloway, promoted about eight months before August 2014.",
+   "quote": "Claire Dawson. Director of Logistics at Calloway Shipping.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Calloway is based in Long Beach, California, and does last-mile delivery along the West Coast.",
+   "quote": "Calloway was a mid-sized freight carrier based in Long Beach, California.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Calloway's retailer partner, called ShopEasy, penalized logistics providers $1.2 million in a quarter.",
+   "quote": "they’d penalized their logistics providers $1.2 million for late or missed deliveries in the last quarter",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "The first email went out on August 12, 2014, and Claire replied within six hours.",
+   "quote": "Here’s what I sent on August 12, 2014:",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Dominion Freight is cited as a reference customer that cut missed windows by 30% in six months, worth $360K a year.",
+   "quote": "We helped Dominion Freight cut their missed windows on the West Coast by 30% in six months",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Claire put the ops team on hold in September 2014 because of a reorg and asked to revisit in January.",
+   "quote": "We’re reorg’ing our ops team this quarter, so everything’s on hold. Let’s revisit in January.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "A 60-day pilot on Routes 14, 22 and 27 cost $25K and was credited toward the full contract if the goal was met. The goal was a 25% cut in missed windows, and the pilot began February 2, 2015.",
+   "quote": "success = 25% reduction in missed windows; cost = $25K for the pilot (credited toward full contract if we hit the goal)",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The pilot cut missed windows by 32%, saving $34K in two months, and the annual contract value is $410,000.",
+   "quote": "March 30: Commercial agreement signed. Annual contract value: $410,000.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Claire signed on Monday, March 30, 2015, and the email reached Dana at 7:45 a.m.",
+   "quote": "It was a Monday, March 30, 2015. I got the email at 7:45 a.m.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "The chapter counts 21 touchpoints over the seven months.",
+   "quote": "Seven months. Twenty-one touchpoints. And finally, a yes.",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "The chapter gives deal durations of Mendes five months, Superior Freight three months, and Coastal Logistics two months.",
+   "quote": "Mendes Cold Chain took five months but ended in a loss",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "Dana says she dropped the Calloway forecast to 20% in October, raised it to 50% at pilot launch and 90% when results came in.",
+   "quote": "I dropped it to 20%.",
+   "ch": 7,
+   "id": "E84"
+  },
+  {
+   "fact": "In spring 2017 Routewise had $19 million ARR and 22 sales reps.",
+   "quote": "We’d hit $19 million in annual recurring revenue, our team had grown to twenty-two sales reps",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Mendes Cold Chain is a refrigerated trucking company based in Miami with over 150 trucks.",
+   "quote": "Mendes Cold Chain was a refrigerated trucking company based in Miami.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Carlos Mendes is Director of Operations, spent fifteen years at larger carriers, and joined the family business.",
+   "quote": "The Director of Operations, Carlos Mendes, had spent fifteen years at larger carriers before joining his family’s business.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Mendes took on venture debt in 2016.",
+   "quote": "they’d taken on a round of venture debt in 2016",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Mendes was fined $25,000 for a temperature excursion on a Publix delivery.",
+   "quote": "your team was fined $25K for a temperature excursion during a delivery to Publix",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "FrostLine Hauling is the reference client that cut temperature fines by 60% in six months and saved $110K.",
+   "quote": "FrostLine Hauling, cut their temperature-related fines by 60% in six months after switching to our system",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Mendes's Florida driver turnover is 28%.",
+   "quote": "Our turnover rate in Florida is 28%",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The Mendes proposal cost $220,000 for the first year, 40% above what most clients in the segment paid.",
+   "quote": "Total first-year cost: $220,000. That was 40% higher than what most of our clients in their segment paid.",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "Mendes's total compliance-related costs the previous year were $38K.",
+   "quote": "Last year, our total compliance-related costs were $38K.",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "Jake, head of customer success, ran the second demo for Mendes.",
+   "quote": "I brought in our head of customer success, Jake, who’d helped FrostLine with their implementation.",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Carlos called in June 2017 to say Mendes was staying with its current provider, and Mendes was acquired about two months later.",
+   "quote": "two months later, I saw Mendes on a list of companies that had been acquired.",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "After Mendes, Dana added the question 'What's your budget for this type of solution?' to every second meeting.",
+   "quote": "I added a question to every second meeting: *“What’s your budget for this type of solution?”*",
+   "ch": 8,
+   "id": "E96"
+  },
+  {
+   "fact": "In 2013 Dana lost a $140,000-a-year deal with Derek at Hodges Logistics, a warehouse automation company, by sending a proposal after the first call.",
+   "quote": "In 2013, I was working on a deal with a prospect named Derek at a warehouse automation company called Hodges Logistics.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Derek rejected the proposal three days after receiving it, and his CFO then pushed the focus onto cost.",
+   "quote": "Three days later, Derek replied.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The Routewise proposal template has five sections: Challenges, Solution, Outcomes, Timeline, Pricing. Proposals are two pages at most.",
+   "quote": "At Routewise, our proposals had five sections—never more:",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "The Calloway proposal priced Routewise at $18,000 a month, $216,000 a year, with $410K for the full West Coast rollout.",
+   "quote": "$18,000/month, annual contract: $216,000/year ($410K for full West Coast rollout).",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The Calloway proposal projected a 15% increase in on-time deliveries and $180K a year less in ShopEasy penalties.",
+   "quote": "15% increase in on-time deliveries, reducing ShopEasy penalties by $180K/year.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Routewise switched to DocuSign for proposals in 2016.",
+   "quote": "we switched to UsingDocuSign for proposals in 2016",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "The proposal follow-up cadence is Day 1 send, Day 3 call, Day 5 email with a question, Day 10 case study, Day 14 call, Day 21 breakup email.",
+   "quote": "Day 21: Breakup email (if no response).",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "The Dominion Freight case study cited a 28% drop in expedite fees in the first quarter.",
+   "quote": "Dominion Freight saw their expedite fees drop by 28% in the first quarter after adopting Routewise.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "In 2017 Raj at a beverage distributor asked for a lower price on a $220K proposal. Dana offered 10% off and then lost the deal to a cheaper provider.",
+   "quote": "In 2017, we had a prospect—let’s call him Raj—at a beverage distributor.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "In 2018 Priya, Head of Supply Chain at Indigo Packaging (a global manufacturer), signed for $320,000 a year about two months after a spending freeze lifted.",
+   "quote": "Two months later, after the freeze lifted, Indigo signed for $320,000 a year.",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "The Calloway pilot cost $25K and ran on LA routes.",
+   "quote": "For Calloway, we started with a $25K pilot on their LA routes.",
+   "ch": 9,
+   "id": "E107"
+  },
+  {
+   "fact": "The Calloway proposal email proposed a call on Thursday at 11 a.m. PT, with the pilot starting February 2.",
+   "quote": "How does Thursday at 11 a.m. PT work for you?",
+   "ch": 9,
+   "id": "E108"
+  },
+  {
+   "fact": "Dana says she personally closed sixteen customers before the first rep hire in 2013.",
+   "quote": "By that time, I’d personally closed sixteen customers.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Priya is a Routewise salesperson who joined in 2013 and doubled revenue in her first year.",
+   "quote": "That rep, Priya, ended up doubling our revenue in her first year.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Jake, a former SAP enterprise software salesperson, was hired early and left after three months.",
+   "quote": "Jake had sold enterprise software for SAP.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "Jake closed one $45,000 contract in his first month.",
+   "quote": "A $45,000 contract that took six weeks of back-and-forth.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "Routewise's ICP: food and beverage distributors with 20-50 trucks, growing 15%+ year over year.",
+   "quote": "Our ICP: food and beverage distributors with 20-50 trucks, growing at 15%+ YoY.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The first-meeting script has three questions: biggest challenge, cost, and consequence of not solving it.",
+   "quote": "A 3-question first meeting script (“What’s your biggest challenge? What’s the cost? What happens if you don’t solve it?”)",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "The first four sales hires got an $80K base plus 10% of annual contract value, paid over one year, and a bonus of 20% of base for hitting 100% of quota after four quarters.",
+   "quote": "we paid our first four sales hires a base salary of $80K plus commission at 10% of annual contract value, paid over one year.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "Mike, an early hire, closed a $200K deal in his first quarter, and that customer churned after six months.",
+   "quote": "One of our early hires, Mike, closed a $200K deal in his first quarter.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "Dana says the first ten customers took eight months to close.",
+   "quote": "At Routewise, it took us eight months to close our first ten customers.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "Dana sold cell phones at a mall kiosk at age twenty and had never sold software before joining Routewise in 2012.",
+   "quote": "I’d sold cell phones at a kiosk in the mall when I was twenty.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "Routewise hired eight more salespeople in the 18 months after Priya, and all hit quota in their first quarter.",
+   "quote": "we hired eight more salespeople in the next eighteen months—all of whom hit quota in their first quarter.",
+   "ch": 10,
+   "id": "E119"
+  },
+  {
+   "fact": "New hires spent week one shadowing Dana, week two leading discovery calls, week three running the full first meeting, and had their own territory by the end of month one.",
+   "quote": "By the end of month one, they had their own territory, their own leads, and their own pipeline.",
+   "ch": 10,
+   "id": "E120"
+  },
+  {
+   "fact": "Routewise had nine sales reps in early 2016.",
+   "quote": "the new sales team, now nine reps, was hitting quota",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "January 2016 booked $1.8 million in new annual contract value.",
+   "quote": "January had been record-breaking—$1.8 million in new annual contract value",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The lead rep in 2016 was Priya, and a top rep was Mike.",
+   "quote": "“We’ll push harder,” our lead rep, Priya, said.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "Close rate fell from 37% in Q1 to 24% in early Q2 2016, and was 22% at quarter end.",
+   "quote": "had dropped from 37% in Q1 to 24%",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "Average follow-up time after a proposal in April 2016 was eighteen days.",
+   "quote": "The average follow-up time after a proposal sent? *Eighteen days.*",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "Q2 2016 revenue booked was $2.1 million against a $3.2 million target.",
+   "quote": "Revenue booked: $2.1 million (target: $3.2 million)",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The Series B was originally slated for a $12 million valuation and distracted leadership during Q2 2016.",
+   "quote": "The Series B round—originally slated for a $12 million valuation—was now teetering on the edge.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "Routewise launched an advanced analytics module in early 2016 and lost GreenFleet over price and fit.",
+   "quote": "In early 2016, Routewise had launched a new module—advanced analytics for fleet managers.",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "The reboot disqualified leads with a budget under 70% of entry-level pricing.",
+   "quote": "if their number was less than 70% of our entry-level pricing, we disqualified them on the spot",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "Loss reviews were held every Friday at 4 p.m.",
+   "quote": "Every Friday at 4 p.m., the sales team sat down and reviewed every deal we’d lost that week.",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "Q3 2016 booked $3.5 million, 10% over target, and Q4 booked $4.2 million, 23% above plan.",
+   "quote": "We booked $3.5 million, exceeding target by 10%. And in Q4, we crushed it: $4.2 million, 23% above plan.",
+   "ch": 11,
+   "id": "E131"
+  },
+  {
+   "fact": "Dana drove to a Chicago office on the morning after the numbers came in, dated June 1, 2016.",
+   "quote": "It was June 1, 2016.",
+   "ch": 11,
+   "id": "E132"
+  },
+  {
+   "fact": "The plan is split into three phases: Learn (days 1-30), Build (31-60) and Scale (61-90).",
+   "quote": "Phase 1: Learn (Days 1-30)",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "The weekly pipeline review is on Tuesdays at 8 a.m. and asks next step, obstacle and commit date.",
+   "quote": "Every Tuesday at 8 a.m., go through your pipeline.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "Dana's sample voicemail is signed 'Dana from Routewise'.",
+   "quote": "“Tom, it’s Dana from Routewise.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "Dominion Logistics is cited as a reference that cut idling by 25% with dynamic rerouting. This differs from the 'Dominion Freight' named in earlier chapters.",
+   "quote": "We helped Dominion Logistics cut idling by 25% with dynamic rerouting.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "The example follow-up says Dominion cut fuel costs by 18% at its 60-day mark, on pace for $92K annual savings.",
+   "quote": "Dominion just hit their 60-day mark with us and cut fuel costs by 18%—on pace for $92K annual savings.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "The example announcement names Hudson Logistics as a new customer that cut penalties by 25% in its pilot.",
+   "quote": "Excited to announce Hudson Logistics has signed with Routewise! Cut penalties by 25% in pilot.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "Routewise's one-sentence value prop promises a 30% cut in missed windows and a 15% cut in fuel waste.",
+   "quote": "Routewise dynamically reroutes your trucks in real time to cut missed delivery windows by 30% and reduce fuel waste by 15%.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "The top three customer pain points at Routewise were late-delivery penalties, fuel waste and driver frustration with static schedules.",
+   "quote": "1. Customers penalizing them for late deliveries; 2. Fuel waste from inefficient routes; 3. Driver frustration with static schedules.",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "Routewise's usual decision-maker was the Director of Logistics or Head of Operations.",
+   "quote": "For Routewise, that was often the Director of Logistics or Head of Operations.",
+   "ch": 12,
+   "id": "E141"
+  },
+  {
+   "fact": "Loss reviews are held every Friday.",
+   "quote": "Every Friday, review lost deals.",
+   "ch": 12,
+   "id": "E142"
+  },
+  {
+   "fact": "Outreach is batched in 2-hour blocks every Monday and Thursday.",
+   "quote": "Block 2 hours every Monday and Thursday for emails and calls.",
+   "ch": 12,
+   "id": "E143"
+  },
+  {
+   "fact": "The upsell example proposes expanding to South Florida routes for $12K a month.",
+   "quote": "Can we expand to your South Florida routes for another $12K/month?",
+   "ch": 12,
+   "id": "E144"
+  }
+ ],
+ "done": true
+}

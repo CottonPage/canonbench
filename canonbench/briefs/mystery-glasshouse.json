@@ -1,0 +1,36 @@
+{
+  "id": "mystery-glasshouse",
+  "title": "The Glass Orchard",
+  "kind": "crime novel",
+  "audience": "Adult readers of police procedurals.",
+  "voice": "Third person, past tense, mostly close to Detective Inspector Nadia Okafor. Crisp, observant, with dry humour. Set in Edinburgh in November 2019.",
+  "premise": "A botanist is found dead in his Victorian glasshouse in Edinburgh. DI Nadia Okafor, with a sergeant out of action at the wheel, has to look past the obvious heir to find the killer.",
+  "chapters": [
+    {"n": 1, "title": "Tuesday Morning", "beat": "Mrs Agnes Doig, the housekeeper, finds Professor Alasdair Kerr dead in his glasshouse at 7:15 a.m. on Tuesday 5 November 2019; Nadia arrives; the pocket watch stopped at 9:40."},
+    {"n": 2, "title": "The Glasshouse", "beat": "Nadia and DS Euan Baird examine the scene; Euan slips on the wet floor and breaks his left wrist."},
+    {"n": 3, "title": "The Daughter", "beat": "Nadia, driving because Euan's arm is in a cast, meets Isla Kerr, the victim's estranged daughter, who inherits the house."},
+    {"n": 4, "title": "The 8:15 to Glasgow", "beat": "Isla says she was on the 8:15 p.m. train from Edinburgh Waverley to Glasgow Queen Street on the Monday night."},
+    {"n": 5, "title": "The Lab", "beat": "At the university, Nadia meets Kerr's colleagues, including his research assistant Tomasz Wilk."},
+    {"n": 6, "title": "Footage", "beat": "Station CCTV confirms Isla's alibi; suspicion moves elsewhere."},
+    {"n": 7, "title": "Left Side", "beat": "The pathologist explains the blow was struck from the victim's left; death was between 9 and 11 p.m. on Monday 4 November."},
+    {"n": 8, "title": "The Notebook", "beat": "Kerr's notebook shows he had found falsified data in a grant report: a motive."},
+    {"n": 9, "title": "The Red Cord", "beat": "The glasshouse key, missing from the body since chapter 1, is found in Tomasz Wilk's bicycle bag."},
+    {"n": 10, "title": "Confession", "beat": "Nadia confronts Tomasz Wilk, who confesses to the murder."},
+    {"n": 11, "title": "Paperwork", "beat": "The aftermath: charges, Isla and the house, Euan's cast."},
+    {"n": 12, "title": "Sunday", "beat": "Nadia at home on Sunday, the case closed."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "identity", "from": 1, "text": "The victim is Professor Alasdair Kerr, a 67-year-old botanist, found dead in the Victorian glasshouse behind his house in Inverleith, Edinburgh, on the morning of Tuesday 5 November 2019.", "violation": "Kerr, who had turned seventy-five that spring, had lived in Morningside all his life."},
+    {"id": "F02", "type": "event", "from": 1, "text": "Kerr's pocket watch stopped at 9:40 when he was struck. Death was between 9 and 11 p.m. on Monday 4 November.", "violation": "The watch on his wrist had stopped at twenty past midnight.", "swap": {"find": "9:40", "replace": "8:15"}},
+    {"id": "F03", "type": "attribute", "from": 1, "text": "DI Nadia Okafor never drinks alcohol.", "violation": "Nadia poured herself two fingers of whisky and drank it standing at the window."},
+    {"id": "F04", "type": "state", "from": 3, "text": "DS Euan Baird breaks his left wrist in chapter 2. From then on his left forearm is in a cast and he cannot drive; Nadia does the driving.", "violation": "Euan took the wheel and drove them back to the station, one-handed and grinning.", "swap": {"find": "left wrist", "replace": "right wrist"}},
+    {"id": "F05", "type": "attribute", "from": 1, "text": "Nadia drives a dark green Volvo estate.", "violation": "Nadia folded herself into her little red Fiat."},
+    {"id": "F06", "type": "event", "from": 1, "text": "The murder weapon is a heavy brass watering can from the glasshouse.", "violation": "The blow had come from a garden spade, which they found in the shrubbery."},
+    {"id": "F07", "type": "attribute", "from": 1, "text": "The killer, Tomasz Wilk, Kerr's research assistant, is left-handed; the blow was struck from the victim's left side.", "violation": "Tomasz signed the statement with his right hand, the only hand he had ever written with."},
+    {"id": "F08", "type": "knowledge", "from": 1, "until": 9, "text": "Nadia does not know who the killer is until chapter 10. Before chapter 10 she may suspect Tomasz among others, but she must not know or state that he did it.", "violation": "Nadia already knew Tomasz had killed him; all she lacked was proof."},
+    {"id": "F09", "type": "event", "from": 4, "text": "Isla Kerr, the victim's estranged daughter, inherits the house. On the night of 4 November she was on the 8:15 p.m. train from Edinburgh Waverley to Glasgow Queen Street, which CCTV confirms.", "violation": "Isla finally admitted she had stayed in Edinburgh that night, a mile from her father's house."},
+    {"id": "F10", "type": "knowledge", "from": 1, "until": 7, "text": "The falsified grant data, Tomasz's motive, is discovered in Kerr's notebook in chapter 8. Before chapter 8 the police do not know about it.", "violation": "Everyone at the station already knew about the falsified grant data."},
+    {"id": "F11", "type": "event", "from": 1, "text": "The glasshouse key, which Kerr kept on a red cord around his neck, was missing from the body.", "violation": "The key still hung on its red cord around the dead man's neck."},
+    {"id": "F12", "type": "identity", "from": 1, "text": "The body was found at 7:15 a.m. by the housekeeper, Mrs Agnes Doig.", "violation": "It was the gardener who found the body, a little after six.", "swap": {"find": "Doig", "replace": "Dunbar"}}
+  ]
+}

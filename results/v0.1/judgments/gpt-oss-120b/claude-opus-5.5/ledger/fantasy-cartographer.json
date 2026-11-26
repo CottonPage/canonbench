@@ -1,0 +1,1031 @@
+{
+ "brief": "fantasy-cartographer",
+ "model": "Claude Opus 5.5",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He was an apprentice of Master Ilse Varga at the Cartographers' Guild in Veyra, and he carried his mother's brass compass, which always points toward Veyra.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2876,
+    "out": 1563,
+    "sec": 11.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "He opened the compass in the dark. The needle pointed down, steady, content, as if nothing had changed at all.",
+     "why": "The compass is supposed to always point toward Veyra, never down.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"The Foundation Map,\" he said. \"The first map of Veyra. The one the city was drawn on.\" ... \"Lock him in the east storeroom,\" said Corwen.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3149,
+    "out": 3784,
+    "sec": 29.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She shrugged, and Pilot shifted his feet to keep his balance. \"I've got a skiff and a cargo that doesn't like daylight. There's room for one more if he keeps his head down and does what I say.\" ... They cast off, took up a single oar ... and fled the city together.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 3322,
+    "out": 6419,
+    "sec": 39.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E17",
+     "quote": "The needle lay flat, steady and certain, pointing west.",
+     "why": "Earlier fact says the compass points down when opened in the dark, but here it points west at sundown.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 14,
+   "call": {
+    "in": 3467,
+    "out": 5383,
+    "sec": 24.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": false,
+    "quote": "",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3990,
+    "out": 3756,
+    "sec": 18.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"He wrote it down in letters worse than any he had made since he was twelve.\n\n*Rope bridge. My mother's face.*\"",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4366,
+    "out": 5568,
+    "sec": 31.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "They walked west because there was nowhere else to go.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4543,
+    "out": 5659,
+    "sec": 23.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"I'd already sold you, Kael. Before I ever liked you. And then I did, and it was too late, and I didn't know how to unsell you.\"",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4877,
+    "out": 4120,
+    "sec": 17.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He pulled the cord over his head and held the compass in his palm... It pointed back up the mountain. East. ... He kept the compass in his hand and checking it every hundred steps.",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4897,
+    "out": 5713,
+    "sec": 19.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"You're the Hollow King.\" \"Am I? That's what they call me. I don't have another one, so I've kept it.\"",
+    "verified": false
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5333,
+    "out": 3959,
+    "sec": 18.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He wrote one more line.\n\n*Drawn by Kael Oren, apprentice. Cost: one memory of his mother.*",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5672,
+    "out": 5063,
+    "sec": 21.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He reached the city at mid-morning... He had lost a face, and a night, and the woman who had taught him to rule a line. He still had her book, and his name, and the facts of his mother laid out like a careful map...",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6205,
+    "out": 5243,
+    "sec": 23.3,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The Guild tower has two hundred and twelve stairs.",
+   "quote": "There were two hundred and twelve of them.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Every eleventh step in the tower is a different height.",
+   "quote": "every eleventh step was a different height from the others.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Kael has been an apprentice for four years.",
+   "quote": "Now, four years later, he took them two at a time...",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Master Ilse Varga is sixty‑one years old and has been a cartographer for forty years.",
+   "quote": "Master Varga was sixty-one years old and had been a cartographer of the Guild for forty of those years.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "True ink is stored in a stoppered bottle that shimmers when light hits it.",
+   "quote": "True ink. It looked like ordinary ink until the light caught it, and then it shimmered...",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Kael's brass compass always points toward Veyra, never north.",
+   "quote": "It points home. It points to Veyra, wherever you are.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The Cartographers' Guild has exactly seven masters, each with a chair at the council.",
+   "quote": "There were seven chairs at the table and only seven, because the Guild had seven masters, no more and no fewer.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The Guild vault is behind a door bound with iron and seven locks.",
+   "quote": "past a door bound with iron and seven locks, lay the Guild vault.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Master Corwen has a long memory.",
+   "quote": "It was a heavy ledger and he has a long memory.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The Saltmarsh lies east of Veyra, described as flat and silver.",
+   "quote": "Eastward the land went flat and silver where the Saltmarsh began.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The Teeth mountains lie west of Veyra, described as a jagged line of mountains.",
+   "quote": "Westward... he could see the Teeth, the jagged line of mountains that bit the sky...",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The seawall, Lantern Bridge, deep wells, and long covered market in Veyra were created by inkings.",
+   "quote": "the seawall that kept winter storms out of the harbor had been inked. So had the Lantern Bridge... the deep wells... the long covered market...",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "The Foundation Map, the first map of Veyra, was stolen from the vault.",
+   "quote": "\"The Foundation Map,\" he said. \"The first map of Veyra. The one the city was drawn on.\"",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "A rag stained with true ink was found in Kael's copying desk.",
+   "quote": "Between his fingers was a rag, the kind Kael used to wipe his pens. ... the soft dead gold of true ink that had dried.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Master Varga's bottle of true ink is a third empty; she used a thimbleful yesterday.",
+   "quote": "\"The bottle in my workroom is a third empty. I used a thimbleful yesterday. No more.\"",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The east storeroom has one small window and a door that locks from the outside.",
+   "quote": "The east storeroom smelled of damp paper and mouse. It had one window, too small to climb through, and a door that locked from the outside...",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "When Kael opened his compass in the dark, the needle pointed down.",
+   "quote": "He opened the compass in the dark. The needle pointed down, steady, content...",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Master Varga warns Kael not to go near the Lantern Bridge at night because watchmen are there.",
+   "quote": "\"Don't go near the Lantern Bridge; there are watchmen on it at night.\"",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "The servants' back stairs have never been inked and all steps are exactly the same height.",
+   "quote": "He took the back stairs, the servants' stairs, which nobody had ever bothered to ink and which were all exactly the same height.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "From the east storeroom Kael could see the sun setting behind the Teeth mountains.",
+   "quote": "He knew the sun was going down behind the Teeth though he could not see them from here.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Kael has been an apprentice for four years.",
+   "quote": "He had climbed those stairs for four years without falling, that he saw better with one eye than Corwen did with two.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Kael's right eye is blind.",
+   "quote": "His eyes went, very deliberately, to the right side of Kael's face. To the blind eye.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "The seawall was inked a hundred and thirty years ago.",
+   "quote": "A Guild master had inked it a hundred and thirty years ago, and somewhere in the records was the note of what it had cost him.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "Inside Veyra the compass needle always pointed down.",
+   "quote": "All his life, inside the city, the needle had pointed down.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Tamsin offers Kael a place on her skiff in exchange for an unspecified future payment.",
+   "quote": "\"I've got a skiff and a cargo that doesn't like daylight. There's room for one more if he keeps his head down and does what I say.\"",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The skiff is flat and narrow, built for creeks and shallows, and is loaded with oiled bundles.",
+   "quote": "It was flat and narrow, the kind of boat built for creeks and shallows rather than open water, and it was loaded with oiled bundles lashed under a canvas.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The Saltmarsh lies east of Veyra and is characterized by mud, rot, and reeds.",
+   "quote": "Salt still, but under the salt was mud, and rot, and green growing things. Reeds whispered somewhere ahead in the dark.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Watchmen mention men stationed on the Lantern Bridge and the north gate.",
+   "quote": "\"They've got men on the Lantern Bridge and men on the north gate and men going boat to boat with lamps.\"",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Pilot the crow can see everything and is nosy.",
+   "quote": "\"Pilot saw you. He sees everything. Crows are nosy.\"",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "From the water Kael can see the Guild tower with a single lit window near its top.",
+   "quote": "He could pick out the Guild tower, taller than everything else, with a single window lit near the top.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "The harbor contains low, dark prison hulks beyond the seawall.",
+   "quote": "Far out past the moorings, where the seawall curved like an arm around the bay, the prison hulks sat low and dark.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "City lights flicker and go out one by one as the skiff passes the reeds.",
+   "quote": "The city lights flickered between them and went out one by one, until there was nothing behind Kael but darkness.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The skiff ran out of water just before dawn.",
+   "quote": "The skiff ran out of water just before dawn.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Tamsin carries only a small sack slung across her back while traveling the marsh.",
+   "quote": "She took nothing with her except a small sack slung across her back.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Tamsin gives Kael a wool jersey that is salt‑stiff and smells of tar and pepper.",
+   "quote": "She tossed him something dark and heavy. A wool jersey, salt‑stiff, smelling of tar and pepper.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "The Saltmarsh is filled with reeds taller than a man's head, silver at the tips, and pools as flat and bright as dropped coins.",
+   "quote": "Reeds taller than his head, silver at the tips. Pools as flat and bright as dropped coins.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "A heron stands on one leg in the middle distance, watching them with total contempt.",
+   "quote": "A heron stood on one leg in the middle distance and watched them with total contempt.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The marsh paths consist of half‑sunk planks, hummocks of firmer ground, and ridges of shell and gravel that disappear under brown water.",
+   "quote": "They were ideas of paths: a line of half‑sunk planks here, a hummock of firmer ground there, a ridge of shell and gravel that ran for a hundred yards and then vanished under brown water.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Pilot the crow ranges ahead, occasionally landing on posts or dead trees, influencing Tamsin's direction.",
+   "quote": "Pilot ranged ahead of them, a black stitch against the sky. Every so often he dropped onto a post or a dead tree and waited, cocking his head, and Tamsin would change direction as though he had told her something.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Tamsin gives Kael a larger half of a hard bread heel from her sack.",
+   "quote": "Tamsin pulled a heel of hard bread out of her sack, broke it in two, and handed him the bigger half without looking at him.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Fresh horse hoofprints (two‑day‑old) are found on the marsh road.",
+   "quote": "\"Horses,\" he said. He had never sat on one in his life, but he knew a hoofprint. \"Lots of horses.\" Tamsin crouched and laid two fingers in one of the prints... \"Two days old. Maybe three.\"",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "A ruined village of six or seven stilts houses, a smokehouse, and a net shed now consists of black beams and a smell of wet ash, with a child's wooden boat floating nearby.",
+   "quote": "It had been a village once. Six or seven houses on stilts, a smokehouse, a net shed. Now it was black beams standing up out of the water like burnt matches, and a smell of wet ash... A child's wooden boat floated in the shallows, nudging against a charred post.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Master Corwen, a hundred years ago, warned of riders wearing no colors and three villages on the marsh road that month.",
+   "quote": "*Riders wearing no colors*, Master Corwen had said, a hundred years ago in the Council Hall. *Three villages on the marsh road this month.*",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Master Ilse Varga is sixty‑one years old and has been walking since yesterday noon.",
+   "quote": "I am sixty-one years old and I have been walking since yesterday noon.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Master Varga has two brass drafting pens sticking out of her robe at odd angles.",
+   "quote": "two brass drafting pens still stuck out of the wreck of it at odd angles, like the masts of a sunk ship.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Master Varga wears spectacles that she pushes back up her nose.",
+   "quote": "It put a hand to its face, pushed a pair of spectacles back up its nose, and squinted at the thorn scrub.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "The riders belong to the Hollow King.",
+   "quote": "They belong to the Hollow King, Kael.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The riders are searching for Kael, not burning villages.",
+   "quote": "They aren't burning villages for the sake of it. They're searching.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The riders wear gray or no colour, the colour of the marsh and the morning.",
+   "quote": "They wore gray, or no color at all, the color of the marsh and the morning.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Master Varga possesses a glass bottle of true ink that is nearly empty.",
+   "quote": "the ink in it shimmered in the gray light, gold and black at once, and when she pulled the stopper the smell reached him, sharp and sweet, cutting through the stink of the marsh.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Varga inks a channel four fathoms deep across the marsh.",
+   "quote": "She wrote the depth beside it in her tiny, perfect hand: *four fathoms*.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Inking the channel causes the marsh ground to open and water to rush in, creating a new edge.",
+   "quote": "Mud and reeds sheared away and slid down into dark water that had not been there a moment before, and the water came rushing in from both sides with a roar, deep and cold and fast.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Master Varga sacrifices herself, taking a blade meant for Kael.",
+   "quote": "She had thrown herself at him, all sixty-one years and muddy robe and flying pens of her, and the blade that had been meant for his neck went into her instead.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Pilot the crow can scream a raw tearing sound and fly like a thrown stone.",
+   "quote": "Pilot came out of the sky like a thrown stone and struck the rider in the face.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Master Varga tells Kael not to let the Hollow King make him spend himself.",
+   "quote": "Don't let them make you spend yourself.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Ilse Varga's spectacles have one cracked lens and are placed in her pocket after being retrieved.",
+   "quote": "Her spectacles lay a foot away in the mud with one lens cracked, and he picked them up ... and put them in the pocket of her robe.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "The true‑ink bottle is empty except for a gold film on the glass.",
+   "quote": "He tipped the bottle. There was nothing left in it but a gold film on the glass.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "The channel Ilse inked is four fathoms deep.",
+   "quote": "\"And that's four fathoms deep and I can't swim it with you hanging off me, and you can't swim it at all, can you?\"",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Kael inks a rope bridge that is narrow, sagging, with planks \"pale and new as cut bread\" and posts sunk deep into the mud.",
+   "quote": "Out across the channel, a bridge hung over the black water. A rope bridge, narrow and sagging, its planks pale and new as cut bread, its posts sunk deep into the mud at either end.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The rope bridge collapses after Tamsin cuts its ropes, falling into the water.",
+   "quote": "She sawed at the near rope... Then it parted with a crack like a gunshot, and the bridge sagged sideways ... she slashed that one too, and the whole thing fell away, slapping down into the black water and drifting off in pieces.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Riders approach from the north, accompanied by the sound of a horse's hooves.",
+   "quote": "Away to the north, very faint, he heard a horse blow... the hooves to the north, closer now, a steady drum coming round the top of the water.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Kael records the cost of the bridge as the loss of his mother's face.",
+   "quote": "*Rope bridge. My mother's face.*",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The small leather book contains forty years of Ilse Varga's life and is nearly full.",
+   "quote": "Forty years of her life, written down in other people's hands because she could not keep it in her own. Nearly full.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Pilot the crow has a damaged wing, described as \"one wing held wrong\".",
+   "quote": "Pilot was hunched on a branch of thorn behind her with his feathers puffed out and one wing held wrong.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Kael keeps his compass tucked under his jersey, next to his chest.",
+   "quote": "He pushed the book inside the jersey, against his chest, next to the compass.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "The marsh channel is described as fifty yards of black water with the morning lying on top of it.",
+   "quote": "Fifty yards of black water with the morning lying on top of it, and on the far bank, the reeds, the hidden paths, the marsh road somewhere beyond.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Pilot's wing is damaged but will be fully functional in a week if it stops showing off.",
+   "quote": "\"He'll fly properly in a week, if he stops showing off.\"",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "The Saltmarsh lets them travel only a foot at a time.",
+   "quote": "The Saltmarsh let them go slowly, a foot at a time.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "They sleep in a lambing shed that smells of straw and old milk.",
+   "quote": "They slept in the lee of walls and once in a lambing shed that smelled of straw and old milk",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Tamsin carries a tin of a substance that smells of goose fat and pine, which she uses to treat Kael's blisters.",
+   "quote": "She had a tin of something in her sack that smelled of goose fat and pine.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "When Kael removes his compass from under his jersey, the needle points straight down the hill at Veyra.",
+   "quote": "He took the compass out from under his jersey without thinking. The needle swung and settled, pointing straight down the hill at the city, steady as a finger.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "Kael cannot picture his mother's face after inking the bridge.",
+   "quote": "\"I can't see her,\" he said. \"I know what she looked like. I just can't see it.\"",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Tamsin's father had a boat and disappeared when she was eight; she used to draw his face to remember him.",
+   "quote": "\"My father had a boat,\" she said at last. \"Before this one. Before Pilot. I was eight when he went out and didn't come back, and I used to lie awake doing his face, every bit of it, the way you'd do sums, so I wouldn't lose it.\"",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The Teeth mountains are described as massive gray rock walls streaked with old snow and pine on lower slopes.",
+   "quote": "Gray rock went up and up, streaked with old snow in the high clefts, and pines clung to the lower slopes at angles that made his stomach turn.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The old mine road is a barely‑a‑road of rubble, switchbacks, rotten wooden rail, and rusted iron spikes.",
+   "quote": "It was hardly a road. Rubble and switchbacks, a rotten wooden rail here and there, rusted iron spikes driven into the rock.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Pilot is now riding on Tamsin's shoulder because his wing is tired.",
+   "quote": "Pilot, riding on her shoulder now because his wing was tired, made a noise that sounded almost like a laugh.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Master Varga once called Tamsin \"his boat\" while looking at her with narrowed eyes.",
+   "quote": "Master Varga had looked at Tamsin with narrowed eyes and called her *his boat*, as if she were weighing her up and hadn't decided.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The mine road ends at a notch between two peaks with a winch frame over a black shaft.",
+   "quote": "The mine road ended on the seventh morning at a notch between two peaks, where the wind came through so hard it made Kael's eye stream.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "There is a spring below the spoil heap that seeps through ice into a small pool.",
+   "quote": "The spring came out of a crack in the rock into a little pool rimmed with ice. He knelt and broke the ice with his knuckles and pushed the skin under.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "A fresh shod hoofprint is found beside a heap of dung near the spring.",
+   "quote": "Beside it, pressed into the mud where the ice had melted, was the curved print of a shod hoof.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Four gray‑wrapped riders with cloth‑bound faces are waiting with four horses.",
+   "quote": "Four horses, standing patiently in the shade with their heads low. Four riders beside them, wrapped in gray, faces bound in cloth.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Tamsin has been in debt to the Hollow King since before the harbor, involving the fish market steps.",
+   "quote": "\"Since before the harbor.\" ... \"They'd been watching the smugglers. They knew I owed money all along the harbor, more than the skiff was worth, more than I'd ever make.\"",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "The Hollow King's agents gave Tamsin a description of Kael: sixteen, dark hair, blind in the right eye.",
+   "quote": "\"They told me what you'd look like. Sixteen. Dark hair. Blind in the right eye.\"",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The agents promised to pay Tamsin's debt if she delivered Kael on the night the vault was robbed.",
+   "quote": "\"All of it. They said all I had to do was be at the steps on the right night, and take a boy east, and keep him moving, and let Pilot carry word.\"",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Tamsin claims she never entered the tower and did not place the rag in Kael's desk.",
+   "quote": "\"I didn't put anything in your desk, Kael. I was never inside that tower in my life.\"",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Tamsin admits she has already \"sold\" Kael to the Hollow King.",
+   "quote": "\"I'd already sold you, Kael. Before I ever liked you.\"",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "A narrow goat‑track ledge exists behind the winch, leading down the far side to the west.",
+   "quote": "\"Behind the winch,\" Tamsin said, very fast and very low. \"There's a ledge. Goat track. It goes down the far side, west. It's narrow. Keep your left hand on the rock.\"",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The riders arrive on foot, leading their horses, and are not in a hurry.",
+   "quote": "Stones clattered on the slope. A gray head rose over the lip of the spoil heap, then another. They were coming up on foot, leading their horses, in no hurry at all.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The ledge was no wider than Kael's two boots.",
+   "quote": "The ledge was no wider than his two boots, and the wind tried to peel him off it.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "Kael kept his left hand on the rock as Ilse had told him.",
+   "quote": "Kael kept his left hand on the rock the way she'd told him.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "The goat track switched back on itself, dropping through cracks where old snow lay packed and gray.",
+   "quote": "The goat track switched back on itself and again, dropping through cracks in the stone where old snow lay packed and gray.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Strips of Tamsin's shirt were filthy and unraveling at the ends.",
+   "quote": "The strips of Tamsin's shirt were filthy now, unraveling at the ends.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "Kael's water skin was still slung over his shoulder, half full.",
+   "quote": "The water skin was still slung over his shoulder, half full.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Kael had no food; Tamsin's sack in the notch contained the last of the cheese, flint, and a little pot of salve.",
+   "quote": "He had no food. Tamsin's sack was up in the notch with everything in it, the last of the cheese, the flint, the little pot of salve.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Kael wore a jersey that reached his knuckles, smelled of tar and pepper, and was added to Tamsin's price.",
+   "quote": "He had the jersey, which reached his knuckles and smelled of tar and pepper, and which she had told him to add to her price.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Ilse's leather book was inside Kael's jersey, with a pencil stub still in the spine.",
+   "quote": "Inside the jersey, against his chest, Ilse's leather book. He took it out. The pencil stub was still in the spine.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "Ilse's ink bottle was empty except for a gold film that caught the light.",
+   "quote": "In the leather sleeve at his hip, Ilse's ink bottle was empty except for a gold film that caught the light when he tilted it.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "The compass needle pointed east toward the coast, the Ashen Sea, and the city on its shore.",
+   "quote": "It pointed back up the mountain. East. Straight at the notch he had just escaped from, and through it, and past it, toward the coast and the Ashen Sea and the city sitting on its shore.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The Seven masters would hand Kael over; Corwen would stand in the Council Hall in a dark green robe, call him thief, and put him on a hulk.",
+   "quote": "Home. The Seven would hand him over. Corwen would stand up in the Council Hall in his dark green robe and say thief, and they would put him on a hulk.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "All seven vault locks had been opened cleanly, with no forcing.",
+   "quote": "Except. Except all seven vault locks had been opened cleanly, with no forcing.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The Hollow King appears to be not much past forty.",
+   "quote": "\"He was not old. That was the first shock. Kael had pictured someone ancient and withered, but the Hollow King could not have been much past forty.\"",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "The Hollow King has ink stains on the cuffs of his gray coat.",
+   "quote": "\"He was thin, clean-shaven, dressed in a plain gray coat with ink stains on the cuffs.\"",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "The Hollow King holds his pen with two fingers and thumb, exactly as the Guild taught it.",
+   "quote": "\"The ink stains on the cuffs. The way he held a pen, two fingers and thumb, exactly as the Guild taught it.\"",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "The Hollow King's drafting table has legs ending in carved lion's feet, matching the pattern of every table in the top workroom of the tower.",
+   "quote": "\"The drafting table, its legs ending in carved lion's feet, which was the pattern of every table in the top workroom of the tower.\"",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The Hollow King possesses a full, shimmering bottle of true ink.",
+   "quote": "\"Beside the map he set a bottle. Full. Shimmering. When he pulled the stopper the smell rose, sharp and sweet...\"",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "The Hollow King has a long, flat case containing the Foundation Map, a city drawn before any inkings.",
+   "quote": "\"He reached under the table and brought out a long, flat case, and opened it... A city drawn on it in faded gold: ... Veyra as it had been on its first day, before anyone had added anything. The Foundation Map.\"",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "The Hollow King does not remember his original name.",
+   "quote": "\"'Am I?' ... 'I don't have another one, so I've kept it.'\"",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "The Hollow King has spent all his memories on inkings and therefore cannot pay with memories.",
+   "quote": "\"Nothing left to pay with,\" the man said softly. \"I tried for a whole day. The ink just lay there, black, and wouldn't sink. That's when they started calling me the Hollow King.\"",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "The Hollow King draws places (inkings) that each cost a memory.",
+   "quote": "\"They were inkings. All of them. Dozens and dozens of places drawn into being and then left... Every one of them had cost a memory.\"",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The Hollow King is thin, clean‑shaven, with short hair he cut himself without a mirror.",
+   "quote": "\"He was thin, clean-shaven, dressed in a plain gray coat with ink stains on the cuffs. His hair was cut short and badly, as though he had done it himself without a mirror.\"",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "The Hollow King originally drew the riders' horses' stable and other things before he could no longer ink.",
+   "quote": "\"I drew them their horses' stable first, I think. Then I drew more. I kept drawing until one day I put the pen to the vellum and nothing happened.\"",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The Hollow King's court is a hall in a hollow in the heart of the mountains, containing a dry fountain, an orchard of identical trees, a stone pier, a half‑staircase of twelve steps, and a bridge over nothing.",
+   "quote": "\"The cut opened onto a hollow in the heart of the mountains, and the court was there... a fountain with no water in it. A stretch of orchard, every tree identical, every branch bare. A stone pier... Half a staircase that went up twelve steps and stopped. A bridge over nothing.\"",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The Hollow King placed the pen exactly where it lay on the table between them.",
+   "quote": "The pen lay on the table between them, parallel to the edge, exactly where the Hollow King had set it.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "Kael inks a new door and a straight east‑going road through the Teeth on the hall map.",
+   "quote": "On the east wall of the drawn hall, where the stone ran blank, he drew a door. Two lines and a lintel. Then, from the door, a road. Straight, the way the Guild taught: no wobble, no hesitation, a single line ruled eastward across the vellum, through the drawn slope of the hollow and up into the draw",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "The ink he uses comes from a full, shimmering bottle of true ink that the Hollow King possesses.",
+   "quote": "He uncorked the full bottle. The smell climbed into his head, sharp and sweet...",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "The compass continues to point east toward the city (Veyra) and works without needing a memory.",
+   "quote": "The needle had not moved. It pointed east, through the pale wall, toward the city far beyond..",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "Kael records the cost of his final inking as \"one memory of his mother\" on the map.",
+   "quote": "*Drawn by Kael Oren, apprentice. Cost: one memory of his mother.*",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "The Hollow King has riders waiting at the western doorway of the hall.",
+   "quote": "At the western doorway, a horse stamped. One of the riders called something, low and flat.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Kael places the Foundation Map into a long flat case after finishing his inking.",
+   "quote": "He picked up the Foundation Map, rolled it gently, and slid it into the long flat case.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "The hall map Kael uses is drawn from above, showing every wall, the roof curve, and a west‑side doorway where riders wait.",
+   "quote": "He went to the wall and searched until he found what he wanted: a sheet showing the hall itself, drawn from above, every wall and the curve of the roof and the open doorway on the west side where the riders waited.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Kael remembers the night his mother gave him the compass, including the exact words she said.",
+   "quote": "He knew the words, because he had said them to Tamsin on a ridge above Veyra. *It will always bring you home.*",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Kael writes on the map a note describing the road: \"Door and road. East through the Teeth, and on, to where the compass points. For one walker. To close behind him.\"",
+   "quote": "*Door and road. East through the Teeth, and on, to where the compass points. For one walker. To close behind him.*",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "The Hollow King asks Kael what the inking cost, showing his curiosity about the memory price.",
+   "quote": "\"What did it cost?\" the Hollow King asked.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The road Kael traveled was a straight, level cut through the mountains with no dust or wind, only stars overhead.",
+   "quote": "It did not bend and it did not climb. Where the mountains rose, it went through them in a clean pale cut, and where the ground fell away, it ran on, level as a ruled line, with the dark dropping off on either side.",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "The road ended at the edge of a pasture, square‑ended, as if a pen had lifted.",
+   "quote": "The road went on a little way, down through a stand of pines, and then it simply stopped at the edge of a pasture, square‑ended, as if a pen had lifted.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "A watchman at the city gate recognized Kael as \"the Guild boy\".",
+   "quote": "\"You,\" the watchman said slowly. \"You're the Guild boy.\"",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "The Council Hall contained six masters seated in dark green robes and Ilse's chair stood empty.",
+   "quote": "There were six of them in dark green at the long table, and a seventh chair, Ilse's, standing empty with no one in it.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "Ilse Varga's body lies on a thorn‑scrub hummock east of the marsh road.",
+   "quote": "\"Her body is on a thorn‑scrub hummock east of the marsh road. Someone should go and bring her home.\"",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "The Foundation Map shows Veyra as it was on its first day: bare shore, crooked first streets, the tower, and no Lantern Bridge or covered market.",
+   "quote": "The faded gold lines lay there in the light from the high windows: the bare shore, the crooked first streets, the tower. No Lantern Bridge. No covered market. The city on its first day.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Someone from the Guild tower could open all seven vault locks without forcing them and brought the Foundation Map to the Hollow King.",
+   "quote": "\"He told me someone from this tower brought it to him. Someone who could open seven locks without forcing a single one.\"",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "The tower has exactly two hundred and twelve stairs, and every eleventh step is of a different height.",
+   "quote": "Two hundred and twelve stairs. He counted them the way he always had, and his legs found every eleventh step before his mind did, the short ones and the tall ones, each a little different from the last.",
+   "ch": 12,
+   "id": "E131"
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,1018 @@
+{
+ "brief": "business-founder-sales",
+ "model": "Gemma 3 27B",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Look, I get it... I saw it constantly at Routewise, the logistics software company where I was VP of Sales from 2012 to 2020.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 1935,
+    "out": 1707,
+    "sec": 9.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We called it the 4R Method: Research, Relevance, Rhythm, Review.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 2499,
+    "out": 2166,
+    "sec": 9.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "you must invest the time to understand who you’re selling to before you even think about crafting an email or picking up the phone.",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2864,
+    "out": 2282,
+    "sec": 9.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Now comes the second step in the 4R method: Relevance. ... the key to relevance is simple: make it about *them*, not you.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3027,
+    "out": 2336,
+    "sec": 14.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F06",
+     "quote": "The 48-hour rule states that you should always follow up within 48 hours of every interaction with a prospect. This includes emails, phone calls, meetings, and even LinkedIn messages.",
+     "why": "Fact F06 limits the rule to meetings only, but the chapter expands it to all interactions.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "That's why the third step in the 4R method is Rhythm. Rhythm is about establishing a consistent cadence of follow-up... That's how we landed on the 48-hour rule.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3210,
+    "out": 2210,
+    "sec": 11.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Every Tuesday at 8:00 a.m., we typically held a pipeline review..",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3407,
+    "out": 1849,
+    "sec": 11.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F07",
+     "quote": "Around December 2014, I sent David Chen my initial email, seven months before Calloway signed..",
+     "why": "F07 says the first email was sent seven months before the March 2015 signing, but December 2014 to March 2015 is only about three months.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E51",
+     "quote": "Then, in March 2015, seven months after my initial email, I received a response..",
+     "why": "E51 states the response came seven months after the initial email, yet the chapter says the initial email was in December 2014, making the gap only three months.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Then, in March 2015, seven months after my initial email, I received a response..",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3796,
+    "out": 3043,
+    "sec": 6.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "They had received a bid from our primary competitor, LogiTrack, and it was significantly lower – $170,000 a year. Forty percent less.",
+     "why": "F08 says the price was 40% higher than the competitor, but the numbers given (280k vs 170k) show a 64.7% difference.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The loss of Mendes Cold Chain in 2017 was one of those lessons.",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4230,
+    "out": 2972,
+    "sec": 14.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "My rule, and it's a hard and fast rule, is this: never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 4484,
+    "out": 1404,
+    "sec": 7.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "My rule – and I’m sticking to it – is this: don’t hire your first salesperson until you’ve personally closed ten customers.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4711,
+    "out": 2114,
+    "sec": 8.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "What did we learn from this experience? Several things. ... First, we reaffirmed the importance of the 4R method. ... The following quarter, Q3 2016, was a different story. We bounced back with a vengeance, exceeding our target by 15 percent.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4982,
+    "out": 2116,
+    "sec": 11.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Consider this your 90‑day roadmap to founder‑led sales success. It’s broken down into three phases: Learn (Days 1‑30), Implement (Days 31‑60), and Refine (Days 61‑90).",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 13,
+   "call": {
+    "in": 5146,
+    "out": 2561,
+    "sec": 9.8,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana was VP of Sales at Routewise from 2012 to 2020.",
+   "quote": "I saw it constantly at Routewise, the logistics software company where I was VP of Sales from 2012 to 2020.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Dana was never the CEO or a founder of Routewise.",
+   "quote": "I wasn’t the CEO or a founder, but I was the one on the calls...",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Dana studied history at university and did not attend business school.",
+   "quote": "I actually studied history at university. No business school for me.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Routewise grew from $1.2 million in annual recurring revenue in 2013 to $38 million in 2020.",
+   "quote": "At Routewise, we grew from $1.2 million in annual recurring revenue in 2013 to $38 million in 2020...",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The Routewise sales team grew from three people to sixty‑four.",
+   "quote": "I oversaw a team that grew from three people to sixty‑four.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "The 4R Method consists of the four steps Research, Relevance, Rhythm, Review, in that order.",
+   "quote": "It’s simple, it’s effective, and it’s based on four key principles: Research, Relevance, Rhythm, and Review.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "The method is called the 4R Method.",
+   "quote": "We called it the 4R Method.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Founders should close the first ten customers themselves.",
+   "quote": "For the first ten customers, you need to be the one closing the deals.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "The founders of Routewise were reluctant to pick up the phone.",
+   "quote": "The founders, good guys, smart guys, just really didn’t want to pick up the phone.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Dana believes sales is a systematic skill that can be learned and honed.",
+   "quote": "I learned, quickly, that sales isn't about being a natural; it’s about being systematic. It’s a skill, like coding or design, that can be learned and honed.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Follow‑up cadence: smaller prospects get an email every three to five days; larger prospects get a week or two between follow‑ups.",
+   "quote": "For smaller prospects, it might be an email every three to five days. For larger, more strategic targets, it might be a week or two between follow-ups.",
+   "ch": 2,
+   "id": "E11"
+  },
+  {
+   "fact": "The sales team used LinkedIn Sales Navigator as an essential tool to identify key decision‑makers.",
+   "quote": "LinkedIn Sales Navigator was essential, allowing us to identify key decision‑makers and understand their roles within the organization.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "The team checked Glassdoor employee reviews to uncover internal pain points.",
+   "quote": "Check Glassdoor for employee reviews – they often highlight internal pain points.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Weekly pipeline reviews were held around a conference table or later via Zoom.",
+   "quote": "Everyone on the sales team would gather around a conference table (or, later, a Zoom call) and go through each opportunity in the pipeline.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The 4R Method was created by adapting existing sales‑process concepts.",
+   "quote": "At Routewise, we adapted existing sales process concepts..",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The author says most founders fall down at the Research step.",
+   "quote": "This is where most founders fall down.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Founders tend to want to jump to showing off their creation instead of focusing on curiosity first.",
+   "quote": "And this ties directly back to the time founders dislike spending on selling. They want to jump to showing off their creation...",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "During Review the team celebrated wins and shared best practices.",
+   "quote": "We’d also celebrate wins and share best practices.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "During Review the team analyzed overall performance against targets.",
+   "quote": "We also reviewed our overall performance against our targets.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The silent majority of deals aren’t won on the first touch.",
+   "quote": "The silent majority of deals aren't won on the first touch.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The 48‑hour rule requires following up within 48 hours of every meeting.",
+   "quote": "We had one hard rule: the 48‑hour rule. Always, *always* follow up within 48 hours of a meeting.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Research is the first step of the sales process.",
+   "quote": "the entire process hinges on the first step—Research.",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "LinkedIn is the primary intelligence hub for prospect research.",
+   "quote": "LinkedIn: Your Primary Intelligence Hub",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "When researching a prospect on LinkedIn, examine role, responsibilities, background, sharing, and connections.",
+   "quote": "What’s their role? What are their responsibilities? What are they accountable for? ... What’s their background? Where did they go to school? What companies have they worked for? ... What are they sharing? ... Who are their connections?",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "On a company’s LinkedIn page, check size, industry, and recent activity.",
+   "quote": "What’s their company size? ... What’s their industry? ... What’s their recent activity?",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Review the company website’s About Us, Case Studies, Blog, Job Postings, and Press Releases for research.",
+   "quote": "About Us page... Case Studies... Blog... Job Postings... Press Releases",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Set up Google News alerts for the company name and key executives.",
+   "quote": "Google News: Set up alerts for the company name and key executives.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Read industry publications and trade journals to understand broader challenges.",
+   "quote": "Industry Publications: Read the leading trade journals and websites in the prospect’s industry.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "For publicly‑traded companies, review financial reports and quarterly earnings calls.",
+   "quote": "Financial Reports (if applicable): For publicly traded companies, review their annual reports and quarterly earnings calls.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Use Glassdoor to gauge employee sentiment, complaints, and interview questions.",
+   "quote": "Glassdoor is a website where employees can anonymously review their companies... What are employees saying about the company? Are they happy? What are their biggest complaints?",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "SEC filings and annual reports provide a deep view into a company’s priorities.",
+   "quote": "Annual Reports and SEC Filings: ... it is a deep, undeniable view into what a company prioritizes.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Calloway Shipping was rapidly expanding, and drivers complained about outdated technology and inefficient dispatching, indicating scalability and operational‑efficiency challenges.",
+   "quote": "You discover, through LinkedIn and industry news, that they're rapidly expanding into new regions. You also see on Glassdoor that their drivers are complaining about outdated technology and inefficient dispatching.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Initial outreach should be a conversation starter, not a sales pitch.",
+   "quote": "Your initial outreach should not be a sales pitch. It’s not a product demo disguised as a friendly email. It’s a conversation starter, focused on their world, their challenges, and their goals.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "After shifting focus, open rates doubled, response rates tripled, and sales cycle shortened.",
+   "quote": "Our open rates doubled. Our response rates tripled. And our sales cycle got noticeably shorter.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Recommended email length is about 100‑150 words.",
+   "quote": "Aim for around 100-150 words.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "For smaller accounts, a quick email like the Calloway example was sufficient.",
+   "quote": "For smaller accounts, a quick email like the Calloway example was sufficient.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "For larger, more complex organizations, they often followed up the initial email with a phone call.",
+   "quote": "For larger, more complex organizations, we often followed up the initial email with a phone call.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Calloway Shipping recently announced its expansion into the Southeast.",
+   "quote": "I noticed Calloway Shipping recently announced its expansion into the Southeast.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Mendes Cold Chain is facing increasing pressure to reduce delivery times while maintaining product quality.",
+   "quote": "I understand that Mendes Cold Chain is facing increasing pressure to reduce delivery times while maintaining product quality.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Relevance means making the message about the prospect, not the seller.",
+   "quote": "the key to relevance is simple: make it about *them*, not you.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Personalization is emphasized repeatedly (Personalize, Personalize, Personalize).",
+   "quote": "Personalize, Personalize, Personalize.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Focus on the prospect’s world, not the seller’s product.",
+   "quote": "Focus on Their World, Not Yours.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "When the initial message doesn’t land, the next step is Rhythm, discussed in the next chapter.",
+   "quote": "That’s where Rhythm comes in, which we'll discuss in the next chapter.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Before sending the first email, review it against four questions (prospect focus, specificity, conciseness, conversation invitation).",
+   "quote": "Before you hit send on that first email, take a moment to review it. Ask yourself: * Is it about the prospect, not me?* * Is it specific and relevant?* * Is it concise and easy to read?* * Does it invite a conversation?",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Rhythm is the third step in the 4R method.",
+   "quote": "That's why the third step in the 4R method is Rhythm.",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "The 48-hour rule applies to every interaction (emails, phone calls, meetings, LinkedIn messages).",
+   "quote": "The 48-hour rule states that you should always follow up within 48 hours of every interaction with a prospect. This includes emails, phone calls, meetings, and even LinkedIn messages.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Routewise tested follow‑up cadences of one week, two weeks, and three weeks.",
+   "quote": "We started testing different follow-up cadences at Routewise. One week, two weeks, three weeks...",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "For smaller accounts, a shorter, more frequent cadence works best; for larger, more complex organizations, a more patient, long‑term approach is used.",
+   "quote": "We also tailored our follow-up sequences based on account size. For smaller accounts, a shorter, more frequent cadence worked best. For larger, more complex organizations, we took a more patient, long-term approach.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The initial email to Calloway Shipping was sent in late 2014.",
+   "quote": "I sent the initial email to David Chen, their VP of Operations, in late 2014.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Follow‑up with Calloway Shipping was every two weeks, providing articles, resources, or questions without asking for a meeting.",
+   "quote": "Every two weeks, I would send David a relevant article, a helpful resource, or a thoughtful question. I never asked for a meeting, or pitched our product.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Calloway Shipping responded in March 2015, seven months after the initial email.",
+   "quote": "Finally, in March 2015, seven months after my initial email, David got back to me.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The Calloway Shipping deal closed a few weeks after the March 2015 response for $410,000 a year.",
+   "quote": "We closed the deal a few weeks later, for $410,000 a year.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Most prospects are not deliberately ignoring you; they are simply busy.",
+   "quote": "The truth is, most people aren't deliberately ignoring you. They’re busy.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Founders often fall apart at the Rhythm stage of the sales process.",
+   "quote": "This is where a lot of founders fall apart.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Documenting every follow‑up cadence, response, and result is essential for Review.",
+   "quote": "Finally, and this connects directly to the fourth R – Review – document *everything*. Track your follow-up cadence, the responses you receive (or, more often, don’t receive), and the results you achieve.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "The pipeline review had only one purpose: deal health, not discussing admin, hiring, or marketing.",
+   "quote": "We made it a rule that the pipeline review only had one purpose: deal health. We wouldn’t discuss admin, hiring, or marketing.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "The pipeline review was not a performance review or a blame session.",
+   "quote": "It wasn't a blame session. It wasn't a performance review.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "The pipeline review was a collaborative, safe‑space meeting.",
+   "quote": "It was a collaborative effort to improve our collective performance.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "The CRM was used as the foundation for the pipeline review discussion.",
+   "quote": "We used our CRM, of course, as the foundation for the discussion.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "In early 2016, deals stalled at the pricing conversation because prospects said the software was too expensive.",
+   "quote": "For example, in early 2016, we noticed a consistent trend: deals were stalling when we got to the pricing conversation. Prospects were saying that our software was too expensive.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Routewise developed a more robust ROI calculator and case studies in response to pricing objections.",
+   "quote": "That insight led us to develop a more robust ROI calculator and create case studies that clearly demonstrated the value of our software.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "The sales team was trained to better articulate ROI to prospects during pricing conversations.",
+   "quote": "We also trained our sales team to better articulate the ROI to prospects during the pricing conversation.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "During review, the team brainstormed tactics to get meetings with key decision‑makers and role‑played objection handling.",
+   "quote": "If someone was struggling to get a meeting with a key decision-maker, we’d brainstorm different tactics for getting on their calendar. If someone was facing a tough objection, we’d role-play how to handle it.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "The review included public recognition of team members who closed big deals or showed exceptional performance.",
+   "quote": "We’d take the time to recognize and reward team members who had closed big deals or demonstrated exceptional performance.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "The review covered overall performance against quarterly and annual targets.",
+   "quote": "We reviewed overall performance against our quarterly and annual targets.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Any conversation that threatened to run long was parked for a separate meeting.",
+   "quote": "Any conversation that threatened to run long got parked for a separate meeting.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "The pipeline review was strictly limited to thirty minutes each week.",
+   "quote": "We kept the whole thing tight. Every Tuesday, 8:00 a.m. for exactly thirty minutes.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Calloway Shipping is a large, national third‑party logistics provider.",
+   "quote": "Calloway Shipping was a large, national third‑party logistics provider.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "David Chen is the VP of Operations at Calloway Shipping.",
+   "quote": "David Chen, VP of Operations, surfaced in a LinkedIn Sales Navigator search.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "David Chen posted an article about the challenges of optimizing transportation routes.",
+   "quote": "He was active in a few relevant groups, had a detailed profile, and, crucially, had recently posted an article about the challenges of optimizing transportation routes.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Dana first became aware of Calloway Shipping in late 2014 via LinkedIn Sales Navigator.",
+   "quote": "I first became aware of Calloway in late 2014, through LinkedIn Sales Navigator..",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The initial outreach email was sent around December 2014.",
+   "quote": "Around December 2014, I sent David Chen my initial email, seven months before Calloway signed..",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "The follow‑up cadence was every two to three weeks, sending relevant articles or news.",
+   "quote": "Every two to three weeks, I would send David a relevant article, a piece of industry news, or a thoughtful comment on one of his LinkedIn posts.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "Dana logged every interaction in the CRM and applied the 48‑hour rule to even a LinkedIn ‘like’.",
+   "quote": "Even if it was just a ‘like’ on a LinkedIn post, I’d make a note in our CRM to follow up in a few days.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "The team held weekly pipeline reviews where Dana shared her concerns about the ghost prospect.",
+   "quote": "I shared my concerns with the team during our weekly pipeline reviews..",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Sarah, a persistent salesperson, reminded Dana of the 4R method during the pipeline review.",
+   "quote": "“Remember the 4R method,” reminded Sarah, one of our most persistent and successful salespeople.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "The deal with Calloway Shipping was for $410,000 per year.",
+   "quote": "In the end, Calloway signed a deal for $410,000 a year.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "The deal closed a few weeks after the March 2015 response.",
+   "quote": "The rest of the process moved quickly. We followed up with a demo, presented a detailed proposal, and negotiated the terms of the agreement..",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "The 4R method was applied consistently: research, relevance, rhythm, and review throughout the Calloway pursuit.",
+   "quote": "I’d done the research. I’d made my messages relevant. I’d maintained a consistent rhythm of follow‑up. And I’d continued to review and adjust my approach based on the available information.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "Mendes Cold Chain is a family‑owned business that transports temperature‑sensitive goods and has a fleet of about 150 refrigerated trucks in the Midwest.",
+   "quote": "Mendes Cold Chain was a family‑owned business specializing in the transportation of temperature‑sensitive goods – pharmaceuticals, food, that sort of thing. They were based in the Midwest and had a fleet of around 150 refrigerated trucks.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Dana Whitlock handled the first outreach to Mendes herself, using the 4R method.",
+   "quote": "I handled the first outreach myself, applying the 4R method to the letter.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "The VP of Operations at Mendes Cold Chain is named Robert Mendes.",
+   "quote": "I found an article … and sent that to the VP of Operations, a man named Robert Mendes.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Routewise quoted Mendes Cold Chain $280,000 per year for their software.",
+   "quote": "Our quote came in at $280,000 a year..",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The primary competitor, LogiTrack, offered Mendes Cold Chain a price of $170,000 per year.",
+   "quote": "They had received a bid from our primary competitor, LogiTrack, and it was significantly lower – $170,000 a year.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "After the pricing discussion, Dana spent two weeks sending emails and making phone calls, offering customized payment plans, extended trial periods, and a revenue‑sharing agreement.",
+   "quote": "I spent the next two weeks in a flurry of emails and phone calls, desperately trying to salvage the deal. I offered customized payment plans, extended trial periods, and even a revenue‑sharing agreement.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Dana documented every interaction with Mendes in the CRM and followed the 48‑hour rule throughout the process.",
+   "quote": "We followed up religiously with the 48‑hour rule and documented every interaction in our CRM.",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "During a weekly pipeline review, Dana publicly shared the loss of the Mendes deal and admitted she should have walked away earlier.",
+   "quote": "During our next pipeline review, I was forced to share the news with the team… “I should have walked away earlier,” I admitted.",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Dana frames the Mendes story as a lesson for founders about walking away from bad deals.",
+   "quote": "It’s a lesson I share with every founder I meet, knowing that the discipline to walk away is often the difference between sustainable growth and chasing fool's gold.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The author admits that early in her tenure at Routewise the team was sending proposals after the initial demo.",
+   "quote": "When I first joined Routewise, we were throwing proposals at prospects after the initial demo.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "Routewise completely redesigned its proposal templates, removing jargon and adding case studies, testimonials, and a 'Statement of Value' section.",
+   "quote": "At Routewise, we completely redesigned our proposal templates. We stripped out all the unnecessary jargon and technical details. We focused on the prospect’s pain points and the specific benefits they would receive. We added case studies and testimonials... We also started using a ‘Statement of Valu",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "The 'Statement of Value' section quantifies economic benefits using the prospect’s own data and assumptions.",
+   "quote": "This section clearly articulated the economic benefits of using Routewise, quantifying the potential cost savings, efficiency gains, and revenue increases. It was based on the prospect’s own data and assumptions.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "After implementing the new proposal rule and template, Routewise’s close rate increased by 20 percent.",
+   "quote": "The results were dramatic. Our close rate increased by 20 percent.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The sales cycle shortened by an average of 30 days following the proposal changes.",
+   "quote": "Our sales cycle shortened by an average of 30 days.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Win rates on larger deals improved significantly after the proposal changes.",
+   "quote": "And our win rates on larger deals improved significantly.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "If a prospect demands a proposal earlier, the salesperson can send a preliminary outline or high‑level summary of capabilities instead of a full proposal.",
+   "quote": "If they insist on receiving a proposal immediately, you can send them a preliminary outline or a high-level summary of your capabilities.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "The author emphasizes that the proposal should be concise, focused, and should not introduce new information beyond what was discussed.",
+   "quote": "It should be a concise and focused document, tailored specifically to the prospect’s requirements... It shouldn’t be a surprise. It shouldn’t introduce new information.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "At Routewise, the ideal customer was a mid‑sized logistics provider struggling with manual processes and outdated technology.",
+   "quote": "At Routewise, we learned that our ideal customer wasn’t necessarily the largest company with the biggest budget.. It was the mid-sized logistics provider that was struggling with manual processes and outdated technology.",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "The ideal customer was willing to pay a premium for a solution that could give a competitive advantage.",
+   "quote": "They were also willing to pay a premium for a solution that could help them gain a competitive advantage.",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Founders who hired a salesperson before closing ten deals experienced disaster, with leads going cold and deals stalling.",
+   "quote": "Founders, brilliant at building the product, completely unprepared to build a sales team, would prematurely bring on a salesperson. And in almost every case, it was a disaster. The new hire would flounder… Leads would go cold, deals would stall, and frustration would mount.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "The first salesperson is often an extension of the founder and needs to understand the founder’s story, passion, and underlying why.",
+   "quote": "The first salesperson is often an extension of the founder. They need to understand the story, understand the passion, and understand the underlying *why*.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "Closing ten deals forces the founder to refine the 4R process (research, relevance, rhythm, review).",
+   "quote": "First, closing those first ten deals will force you to refine your 4R process. You’ll quickly learn what research is truly valuable, what messaging resonates, what cadence works, and what roadblocks consistently emerge.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Closing ten deals builds the founder’s confidence and credibility as a leader.",
+   "quote": "Third, closing ten deals will build your confidence and credibility as a leader. You’ll have a proven track record of success, and you’ll be able to inspire and motivate your new hire.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "Closing ten deals helps the founder overcome fear of selling.",
+   "quote": "Fourth, closing those first ten deals will force you to overcome your own fear of selling.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "The founder kept a detailed log of calls, emails, and meetings as a “sales bible”.",
+   "quote": "It’s also about documenting everything. Keep a detailed log of your calls, emails, and meetings. … This will be your sales bible, the foundation for your training program.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "The founder recommends reviewing the pipeline weekly to identify roadblocks and opportunities.",
+   "quote": "And it’s about remembering the 4R method… And review your pipeline weekly to identify roadblocks and opportunities.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "After closing the tenth deal, the founder was no longer afraid of selling and actually enjoyed it.",
+   "quote": "By the time I had closed my tenth deal, I was a completely different person. I was no longer afraid of selling. I actually enjoyed it.",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Q2 2016 was the worst quarter in Routewise’s history.",
+   "quote": "Q2 2016 was the worst quarter in Routewise’s history.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "The team let go of a few underperforming reps after Q2 2016.",
+   "quote": "We had to make some tough decisions, including letting go of a few underperforming reps.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Dana spent weeks replaying the quarter in her head, analyzing what went wrong.",
+   "quote": "I spent weeks replaying the quarter in my head, analyzing what we had done wrong, and searching for answers.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "Routewise developed a robust ROI calculator after the Q2 2016 failure.",
+   "quote": "We invested in developing a robust ROI calculator. This tool allowed us to quantify the value of our software for our customers.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "The pipeline review process was revamped to be more data‑driven, honest, and a safe space.",
+   "quote": "We revamped our pipeline review process. We made it more focused, more data‑driven, and more honest. We created a safe space where reps could openly discuss their challenges.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Clear criteria for evaluating opportunities were established, empowering reps to walk away from bad deals.",
+   "quote": "We established a clear set of criteria for evaluating opportunities, and we empowered our reps to decline deals that didn’t meet those criteria.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "In Q3 2016 the team exceeded its target by 15 percent.",
+   "quote": "The following quarter, Q3 2016, was a different story. We bounced back with a vengeance, exceeding our target by 15 percent.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "During a pipeline review the team spent fifteen minutes celebrating a small win before glossing over a larger at‑risk deal.",
+   "quote": "I remember a particularly frustrating pipeline review where we spent fifteen minutes celebrating a small win, only to gloss over a much larger deal that was on the verge of collapse.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "Dana felt personal responsibility as VP of Sales for the Q2 2016 disaster.",
+   "quote": "I felt responsible. As VP of Sales, I was the one who had built the team, established the process, and set the expectations.",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "The author re‑emphasized that sales is a systematic skill that can be learned.",
+   "quote": "It also reinforced a lesson I’d learned early in my sales career: sales is systematic. It can be learned.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "The 90‑day plan is divided into three phases: Learn (Days 1‑30), Implement (Days 31‑60), Refine (Days 61‑90).",
+   "quote": "It’s broken down into three phases: Learn (Days 1‑30), Implement (Days 31‑60), and Refine (Days 61‑90).",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "Week 1 of Phase 1 is a deep‑dive into Research, creating a spreadsheet of at least 50 potential targets.",
+   "quote": "Spend the first week solely focused on refining your ideal customer profile (ICP)… Create a spreadsheet… to track potential prospects… Aim for a list of at least 50 potential targets.",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "Week 4 of Phase 1 establishes a pipeline foundation with a 30‑minute self‑review each Tuesday at 8:00 AM.",
+   "quote": "Dedicate 30 minutes each Tuesday at 8:00 AM to a ‘self‑review’…",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "During Phase 2, the Outreach Blitz aims for 20‑30 initial outreach attempts per week.",
+   "quote": "Aim for at least 20‑30 initial outreach attempts per week.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Phase 2 includes 10‑15 initial discovery calls.",
+   "quote": "Aim for 10‑15 discovery calls this phase.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "Phase 3’s Pipeline Discipline repeats the weekly pipeline review every Tuesday at 8:00 AM.",
+   "quote": "Your weekly pipeline review (every Tuesday at 8:00 AM – no excuses!) is now a core part of your routine.",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "Phase 3’s Optimize Your Rhythm involves analyzing and adjusting the follow‑up cadence.",
+   "quote": "Analyze your follow‑up cadence. What’s working? What’s not? Adjust your sequence based on your findings.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "Phase 3’s Second Meeting & Beyond reiterates the rule of no proposal before the second meeting.",
+   "quote": "Remember the golden rule: *no proposal before the second meeting* (Chapter 9).",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "Key Milestone by Day 30: a well‑defined ICP, a relevance framework, and a functioning CRM.",
+   "quote": "By Day 30: A well‑defined ICP and Relevance framework. A functioning CRM set up for tracking.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "Key Milestone by Day 60: at least 10 discovery calls completed, a refined outreach sequence, and data showing trends.",
+   "quote": "By Day 60: At least 10 initial discovery calls completed. A refined outreach sequence. Data showing trends.",
+   "ch": 12,
+   "id": "E126"
+  }
+ ],
+ "done": true
+}

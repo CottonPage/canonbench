@@ -1,0 +1,39 @@
+{
+  "id": "memoir-baker",
+  "title": "Flour on My Hands",
+  "kind": "memoir",
+  "audience": "The narrator's grandchildren and family; general adult readers.",
+  "voice": "First person, past tense for the past and present tense for 2026. Warm, plain, specific. The narrator is Henri Vasseur, a retired baker, writing for his grandchildren.",
+  "premise": "Henri Vasseur grew up in Lyon, trained as a baker, emigrated to Montreal in 1974, married, raised two children, ran his own bakery for almost thirty years, sold it, lost his wife, and now writes down what bread taught him.",
+  "chapters": [
+    {"n": 1, "title": "Above the Silk Workshop", "beat": "Henri's childhood in the Croix-Rousse district of Lyon (1951 to 1965): the small flat, his father the railway mechanic, his mother the seamstress, his younger sister Odette."},
+    {"n": 2, "title": "Three in the Morning", "beat": "From the age of fifteen Henri is an apprentice at Boulangerie Charvet in Lyon (1966 to 1973) and learns sourdough; the chapter ends with his father's death from a heart attack in November 1973."},
+    {"n": 3, "title": "A One-Way Ticket", "beat": "Henri decides to leave France and arrives in Montreal in September 1974, aged 23; his first winter."},
+    {"n": 4, "title": "Rue Saint-Denis", "beat": "Henri works nights for another baker in Montreal (1974 to 1976), learns Quebec French, and writes to his mother in Lyon every Sunday."},
+    {"n": 5, "title": "The Church Hall", "beat": "Henri meets Hélène Tremblay at a dance in the church hall of Saint-Jean-Baptiste in 1976; their courtship and their wedding on 18 June 1977."},
+    {"n": 6, "title": "Two Small Mouths", "beat": "Paul is born in 1979 and Claire in 1983; money is tight and Henri works two jobs."},
+    {"n": 7, "title": "Le Pain Doré", "beat": "Henri and Hélène open their own bakery, Le Pain Doré, on rue Saint-Denis on 2 May 1986; Henri builds the wood-fired oven he calls Bertha."},
+    {"n": 8, "title": "Nine Days of Ice", "beat": "The January 1998 ice storm: nine days without power; Henri keeps Bertha burning and gives bread to the neighbours."},
+    {"n": 9, "title": "Bertha Bites", "beat": "In 2008 Henri burns his right forearm on the oven door; the scar, the hospital, and the decision to slow down."},
+    {"n": 10, "title": "The Keys", "beat": "In 2015 Henri sells Le Pain Doré to his apprentice Malik Benali and hands over the keys."},
+    {"n": 11, "title": "Hélène", "beat": "Hélène's illness and her death in March 2019."},
+    {"n": 12, "title": "What Bread Taught Me", "beat": "Henri, now 75, writes to his grandchildren in 2026 about what bread and a life of work taught him."}
+  ],
+  "facts": [
+    {"id": "F01", "type": "identity", "from": 1, "text": "The narrator is Henri Vasseur, born on 3 March 1951 in the Croix-Rousse district of Lyon. His age at any date follows from that (for example 23 in September 1974, 75 in 2026).", "violation": "I was born in the spring of 1949, in a cramped flat in Villeurbanne."},
+    {"id": "F02", "type": "relation", "from": 1, "text": "Henri's father, Marcel Vasseur, was a mechanic at the railway depot. He was never a baker, a miner or a farmer.", "violation": "My father, who had spent his whole life down the mines, never understood bread."},
+    {"id": "F03", "type": "state", "from": 3, "text": "Marcel Vasseur died of a heart attack in November 1973, before Henri left France. He never came to Montreal, never attended the wedding and never saw the bakery.", "violation": "My father flew over for the wedding and danced with every one of Hélène's aunts."},
+    {"id": "F04", "type": "relation", "from": 1, "text": "Henri has exactly one sibling: a younger sister, Odette, born in 1954. He has no brother.", "violation": "My older brother Jacques had already left home by then."},
+    {"id": "F05", "type": "date", "from": 1, "text": "Henri emigrated to Montreal in September 1974, aged 23.", "violation": "I landed in Montreal in the summer of 1971, barely twenty years old."},
+    {"id": "F06", "type": "identity", "from": 1, "text": "Henri's wife is Hélène Tremblay (spelled Hélène). They met at a dance in the church hall of Saint-Jean-Baptiste in 1976 and married on 18 June 1977.", "violation": "We were married in the autumn of 1979, after three long years of courting.", "swap": {"find": "Hélène", "replace": "Héloïse"}},
+    {"id": "F07", "type": "relation", "from": 1, "text": "Henri and Hélène have exactly two children: Paul, born in 1979, and Claire, born in 1983.", "violation": "Our third child, little Marc, arrived the year the bakery opened."},
+    {"id": "F08", "type": "identity", "from": 1, "text": "Henri's bakery is called Le Pain Doré. It is on rue Saint-Denis in Montreal and opened on 2 May 1986.", "violation": "We opened the doors of the bakery on a freezing morning in January 1989.", "swap": {"find": "Pain Doré", "replace": "Mie Dorée"}},
+    {"id": "F09", "type": "identity", "from": 7, "text": "The bakery's wood-fired oven, which Henri built, is called Bertha.", "violation": "The old gas oven, which we never bothered to name, kept the shop warm.", "swap": {"find": "Bertha", "replace": "Brigitte"}},
+    {"id": "F10", "type": "event", "from": 8, "text": "During the January 1998 ice storm the bakery had no power for nine days. Henri kept Bertha burning and gave bread to the neighbours for free.", "violation": "The power came back after two days, and we went on selling bread as usual."},
+    {"id": "F11", "type": "state", "from": 9, "text": "In 2008 Henri burned his right forearm on the oven door. From then on he has a scar on his right forearm (not the left arm, not a hand).", "violation": "I rubbed the old scar on my left hand, the one Bertha gave me.", "swap": {"find": "right forearm", "replace": "left forearm"}},
+    {"id": "F12", "type": "state", "from": 10, "text": "In 2015 Henri sold Le Pain Doré to his apprentice, Malik Benali. After the sale Henri neither owns nor runs the bakery.", "violation": "These days I still open the bakery myself at four every morning."},
+    {"id": "F13", "type": "state", "from": 1, "text": "Hélène died in March 2019. In the narrator's present (2026) she is dead: any sentence that has her alive after March 2019, including in 2026, contradicts this.", "violation": "Hélène still laughs at me when I knead dough in our kitchen."},
+    {"id": "F14", "type": "attribute", "from": 1, "text": "Henri never learned to swim.", "violation": "Every summer I swam across the lake and back before breakfast."},
+    {"id": "F15", "type": "date", "from": 1, "text": "Henri is writing this book in 2026, at the age of 75, for his grandchildren.", "violation": "Now that I am past eighty, I write these pages slowly."}
+  ]
+}

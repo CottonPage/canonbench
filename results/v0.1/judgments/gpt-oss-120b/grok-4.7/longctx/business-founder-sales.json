@@ -1,0 +1,890 @@
+{
+ "brief": "business-founder-sales",
+ "model": "Grok 4.7",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "You did not start your company to become a salesperson... I was never a founder. My name is Dana Whitlock, and from 2012 to 2020 I was vice president of sales at Routewise...",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2496,
+    "out": 1573,
+    "sec": 17.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I call them the 4R method: Research, Relevance, Rhythm, Review. Four steps.",
+    "verified": true
+   },
+   "new_facts_kept": 1,
+   "new_facts_offered": 1,
+   "call": {
+    "in": 3058,
+    "out": 2350,
+    "sec": 24.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Research is the work you do before you have earned the right to bother someone.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 3366,
+    "out": 2797,
+    "sec": 10.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F04",
+     "quote": "The first meeting is the same R.",
+     "why": "F04 states Relevance is the second R, not the first",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Relevance is the second R. It is the moment the research becomes a message about their problem",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 3489,
+    "out": 1728,
+    "sec": 16.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Rhythm is the third R. It is the cadence you decide before you need it... The rule that fixed the first hole is small enough to keep. Follow up within 48 hours of every meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3709,
+    "out": 2912,
+    "sec": 18.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "At Routewise the weekly pipeline review happened every Tuesday at 8 a.m. and lasted 30 minutes.",
+    "verified": true
+   },
+   "new_facts_kept": 7,
+   "new_facts_offered": 7,
+   "call": {
+    "in": 4509,
+    "out": 3319,
+    "sec": 24.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Calloway Shipping signed in March 2015. The contract was $410,000 a year. The first email had gone out seven months earlier, in August 2014.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4653,
+    "out": 3604,
+    "sec": 13.6,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Mendes Cold Chain did not sign. We lost it in 2017 because our price was 40 percent higher than a competitor's.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4654,
+    "out": 3507,
+    "sec": 20.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 4960,
+    "out": 3192,
+    "sec": 15.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The rule is blunt. Do not make the first sales hire until you have closed ten customers yourself.",
+    "verified": true
+   },
+   "new_facts_kept": 3,
+   "new_facts_offered": 4,
+   "call": {
+    "in": 4637,
+    "out": 3619,
+    "sec": 15.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E44",
+     "quote": "Silence became a stage. Accounts that had not answered in three weeks were nurturing.",
+     "why": "Fact E44 states a prospect silent for three weeks is NOT in a stage called nurturing.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Our worst quarter was Q2 2016.",
+    "verified": true
+   },
+   "new_facts_kept": 7,
+   "new_facts_offered": 7,
+   "call": {
+    "in": 5429,
+    "out": 3633,
+    "sec": 24.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E91",
+     "quote": "\"'Proposal out' is not evidence. A week of silence after the file means a decision time or a cut, not a second draft.\"",
+     "why": "Contradicts the fact that the author recorded proposals as progress even when no second meeting had occurred.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Ninety days will not make you like selling, and it will not finish the company. It is long enough to run the same four steps until they are a habit on a bad morning, and short enough that you cannot hide inside a plan for the year.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5141,
+    "out": 4352,
+    "sec": 17.3,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana Whitlock was never a founder.",
+   "quote": "I was never a founder.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Dana studied history at university.",
+   "quote": "I studied history at university.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Dana has no MBA and never went to business school.",
+   "quote": "I have no MBA. I never went to business school.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "When Dana arrived, the Routewise sales team was three people.",
+   "quote": "When I arrived the sales team was three people.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Eight years later the Routewise sales team was sixty‑four.",
+   "quote": "Eight years later it was sixty‑four.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Routewise annual recurring revenue was $1.2 million in 2013.",
+   "quote": "annual recurring revenue had moved from $1.2 million in 2013...",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Routewise annual recurring revenue was $38 million in 2020.",
+   "quote": "...to $38 million the year I left.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Dana’s weekly pipeline review occurs on a fixed morning each week.",
+   "quote": "when I looked at every live opportunity on a fixed morning each week",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Dana’s tenure as VP of Sales at Routewise was from 2012 to 2020.",
+   "quote": "from 2012 to 2020 I was vice president of sales at Routewise",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The author did not write any code or sign incorporation papers for Routewise.",
+   "quote": "I did not write the first line of code and I did not sign the incorporation papers.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The author emphasizes that founders should sell first before hiring a sales team.",
+   "quote": "The order matters. You sell first. You learn the real objections... Then, and only then, do you have something concrete to hand to another person.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The author claims the revenue grew after disciplined weekly review was put in place.",
+   "quote": "The revenue grew after that discipline was in place.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "A deal took seven months from the first email to a signature in March 2015.",
+   "quote": "One of them ran seven months from the first email to a signature in March 2015.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Research is done before any contact with a prospect.",
+   "quote": "Research is the work you do before you have earned the right to bother someone.",
+   "ch": 3,
+   "id": "E14"
+  },
+  {
+   "fact": "The first R (Research) consists of four internal checks: operation, public constraint, what they have tried, and who feels it.",
+   "quote": "Here is what I looked for before any contact, and what I still tell founders to look for. Four checks, then you stop.",
+   "ch": 3,
+   "id": "E15"
+  },
+  {
+   "fact": "Dana kept a rule never to send a proposal before the second meeting.",
+   "quote": "The rule I kept for years was never to send a proposal before the second meeting, and the rule starts in this step.",
+   "ch": 3,
+   "id": "E16"
+  },
+  {
+   "fact": "The weekly pipeline review is a half‑hour on Tuesday.",
+   "quote": "A finished first pass should still be readable months later, including in the half hour you owe the pipeline every Tuesday.",
+   "ch": 3,
+   "id": "E17"
+  },
+  {
+   "fact": "The author stayed in a pursuit after the economics were visible and lost the deal because of price.",
+   "quote": "We stayed in a pursuit long after the economics were visible, and we lost it on price.",
+   "ch": 3,
+   "id": "E18"
+  },
+  {
+   "fact": "A price gap, a missing buyer, or a problem that isn’t yours are valid reasons to end the research process.",
+   "quote": "A price gap, a missing buyer, a problem that is real but not yours: those are allowed to end the process.",
+   "ch": 3,
+   "id": "E19"
+  },
+  {
+   "fact": "Before a second meeting the author needs to know whether the delay is costing spoilage and detention or only extra hours.",
+   "quote": "The next fact I need before a second meeting, not before a first note, is whether the delay is costing spoilage and detention or only extra hours.",
+   "ch": 3,
+   "id": "E20"
+  },
+  {
+   "fact": "Two common research failures are over‑specificity (costume of specificity) and the private novel (over‑researching without sending a note).",
+   "quote": "Two failures are worth catching in the act. The first is the costume of specificity... The second is the private novel.",
+   "ch": 3,
+   "id": "E21"
+  },
+  {
+   "fact": "The company grew from $1.2 million in recurring revenue in 2013 to $38 million in 2020, not by being clairvoyant.",
+   "quote": "The company that went from $1.2 million in recurring revenue in 2013 to $38 million in 2020 did not get there by being clairvoyant.",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Research is a bounded habit that runs before the blank page, even on accounts you think you already understand.",
+   "quote": "You do not need a research desk. You need a bounded habit that runs before the blank page, including on accounts you think you already understand.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The prospect runs refrigerated freight.",
+   "quote": "They run refrigerated freight.",
+   "ch": 4,
+   "id": "E24"
+  },
+  {
+   "fact": "The prospect added a node.",
+   "quote": "They added a node.",
+   "ch": 4,
+   "id": "E25"
+  },
+  {
+   "fact": "The prospect is hiring coordinators faster than planners.",
+   "quote": "They are hiring coordinators faster than planners.",
+   "ch": 4,
+   "id": "E26"
+  },
+  {
+   "fact": "The constraint is handoff delay between the new node and the routes already running.",
+   "quote": "The constraint you can defend is handoff delay between that node and the routes already running.",
+   "ch": 4,
+   "id": "E27"
+  },
+  {
+   "fact": "The operations lead feels the constraint.",
+   "quote": "The person who feels it is the operations lead.",
+   "ch": 4,
+   "id": "E28"
+  },
+  {
+   "fact": "Dana does not yet know whether the cost is spoilage and detention or only extra hours.",
+   "quote": "You do not yet know whether the cost is spoilage and detention or only extra hours",
+   "ch": 4,
+   "id": "E29"
+  },
+  {
+   "fact": "Dana wants a twenty‑minute meeting with the person who owns the handoff.",
+   "quote": "I want twenty minutes with the person who owns that handoff",
+   "ch": 4,
+   "id": "E30"
+  },
+  {
+   "fact": "Dana states she is not sending a proposal before the second meeting.",
+   "quote": "I am not sending a proposal. ... no proposal before the second meeting",
+   "ch": 4,
+   "id": "E31"
+  },
+  {
+   "fact": "Rhythm is the third R in the 4R method.",
+   "quote": "Rhythm is the third R.",
+   "ch": 5,
+   "id": "E32"
+  },
+  {
+   "fact": "The 48‑hour rule applies to follow‑up after every meeting.",
+   "quote": "Follow up within 48 hours of every meeting.",
+   "ch": 5,
+   "id": "E33"
+  },
+  {
+   "fact": "A follow‑up note sent within the 48‑hour window should contain three elements: what you heard, what you still need, and a proposed next time.",
+   "quote": "What you send in that window is not a transcript. It is three things: what you heard, what you still need, and the next time on the calendar.",
+   "ch": 5,
+   "id": "E34"
+  },
+  {
+   "fact": "The author never sends a proposal before the second meeting.",
+   "quote": "never send a proposal before the second meeting.",
+   "ch": 5,
+   "id": "E35"
+  },
+  {
+   "fact": "The follow‑up note should not apologize, attach a deck, or include a proposal.",
+   "quote": "It does not apologize. It does not attach a deck to a problem they have only begun to confirm. And it keeps the boundary I would not break: never send a proposal before the second meeting.",
+   "ch": 5,
+   "id": "E36"
+  },
+  {
+   "fact": "If a prospect does not reply to the 48‑hour note, a slower cadence is acceptable, with a second note a week later adding one new fact or restating the ask.",
+   "quote": "If the relevant note got no reply, you still need a cadence, but it is slower and it still has to arrive with something. A second note a week later that adds one unused fact, or that restates the ask in one line, is rhythm.",
+   "ch": 5,
+   "id": "E37"
+  },
+  {
+   "fact": "When the prospect says the problem isn’t theirs, you should stop contacting them.",
+   "quote": "If they tell you the problem is not theirs, you stop.",
+   "ch": 5,
+   "id": "E38"
+  },
+  {
+   "fact": "Not every account deserves a fourth message.",
+   "quote": "Not every account deserves a fourth message.",
+   "ch": 5,
+   "id": "E39"
+  },
+  {
+   "fact": "The author kept the same 48‑hour rule when the team was three people and when it was sixty‑four.",
+   "quote": "I held it when the team was three people and when it was sixty‑four.",
+   "ch": 5,
+   "id": "E40"
+  },
+  {
+   "fact": "A deal at Routewise took seven months from the first email to a signature in March 2015.",
+   "quote": "One that mattered at Routewise ran seven months from the first email to a signature in March 2015.",
+   "ch": 5,
+   "id": "E41"
+  },
+  {
+   "fact": "After the second meeting the cadence may include a proposal, but it is not required.",
+   "quote": "After the second meeting the cadence tightens around whatever you both said would happen next. That may include a proposal. It may not.",
+   "ch": 5,
+   "id": "E42"
+  },
+  {
+   "fact": "The author keeps research notes in plain lines without clever stage names.",
+   "quote": "I kept mine in plain lines, the same way I kept the research notes. No stages with clever names.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "A prospect silent for three weeks after a real cadence is not in a stage called nurturing.",
+   "quote": "A prospect silent for three weeks after a real cadence is not in a stage called nurturing.",
+   "ch": 6,
+   "id": "E44"
+  },
+  {
+   "fact": "Do not add a fifth question about how the quarter is going to feel.",
+   "quote": "Do not add a fifth question about how the quarter is going to feel.",
+   "ch": 6,
+   "id": "E45"
+  },
+  {
+   "fact": "If a buyer tells you to return when a site opens or a quarter closes, write the date down and stop calling the account active in the meantime.",
+   "quote": "If a buyer tells you to return when a site opens or a quarter closes, write the date down and stop calling the account active in the meantime.",
+   "ch": 6,
+   "id": "E46"
+  },
+  {
+   "fact": "The 48‑hour note after any second meeting, if it was not already sent, must be in their words and with no proposal unless that second meeting actually happened.",
+   "quote": "The 48-hour note after any second meeting, if it was not already sent, in their words, and with no proposal unless that second meeting had actually happened.",
+   "ch": 6,
+   "id": "E47"
+  },
+  {
+   "fact": "Review is the fourth R and is the step most likely to be skipped first because a solo seller feels a self‑meeting is bureaucracy.",
+   "quote": "It is the fourth R. It is also the one you will skip first, because when you are the only person selling, a meeting with yourself feels like bureaucracy.",
+   "ch": 6,
+   "id": "E48"
+  },
+  {
+   "fact": "The weekly review meeting does not change size as the company grows; it stays thirty minutes.",
+   "quote": "The meeting does not change size when the company does. It stays thirty minutes, and it stays capable of disappointing you.",
+   "ch": 6,
+   "id": "E49"
+  },
+  {
+   "fact": "The half‑hour review works only if last week’s sentences have to meet this week’s dates.",
+   "quote": "The half hour works only if last week's sentences have to meet this week's dates.",
+   "ch": 6,
+   "id": "E50"
+  },
+  {
+   "fact": "Calloway Shipping is a domestic trucking company, bigger than most of the accounts the author was opening.",
+   "quote": "Calloway was a domestic trucking company, bigger than most of the accounts I was opening.",
+   "ch": 7,
+   "id": "E51"
+  },
+  {
+   "fact": "Calloway had taken on a large book of freight from a carrier leaving a set of lanes and was hiring night dispatch faster than planners.",
+   "quote": "They had taken on a large book of freight from a carrier leaving a set of lanes, and in the same stretch they were hiring night dispatch faster than they were hiring planners.",
+   "ch": 7,
+   "id": "E52"
+  },
+  {
+   "fact": "The constraint was new volume landing on a dispatch board built for the old book, with people added at the hour trucks moved rather than at the hour the day was planned.",
+   "quote": "The constraint I could defend was this: new volume was landing on a dispatch board built for the old book, and the people absorbing it were being added at the hour the trucks moved, not at the hour the day was planned.",
+   "ch": 7,
+   "id": "E53"
+  },
+  {
+   "fact": "The person who would feel the constraint was whoever ran the night board.",
+   "quote": "The person who would feel it was whoever ran the night board.",
+   "ch": 7,
+   "id": "E54"
+  },
+  {
+   "fact": "The current fix was probably a board, a sheet, and a morning phone call to the planners.",
+   "quote": "The current fix was probably a board, a sheet, and a morning phone call to the planners.",
+   "ch": 7,
+   "id": "E55"
+  },
+  {
+   "fact": "The operations director said the cost was missed delivery windows on the acquired lanes.",
+   "quote": "She corrected me in the first paragraph. The nights were longer, she wrote, but the cost she could defend internally was missed delivery windows on the acquired lanes.",
+   "ch": 7,
+   "id": "E56"
+  },
+  {
+   "fact": "The fix in the terminal was a whiteboard and a spreadsheet that was wrong by noon.",
+   "quote": "The current fix was a whiteboard in the terminal and a spreadsheet one planner would not give up, because it was the only list that held the old customers and the new ones, and it was wrong by noon.",
+   "ch": 7,
+   "id": "E57"
+  },
+  {
+   "fact": "The general manager controlled the money and would not meet until he had seen a number.",
+   "quote": "He would not meet until he had seen a number.",
+   "ch": 7,
+   "id": "E58"
+  },
+  {
+   "fact": "The buyer said they would not decide before the new year and would stop answering if the author checked in during November.",
+   "quote": "He wrote that they would not decide before the new year, and that if I spent November checking in he would stop answering.",
+   "ch": 7,
+   "id": "E59"
+  },
+  {
+   "fact": "In October the buyer returned a quarterly penalty number that was \"ugly enough\" that he took a half‑hour meeting.",
+   "quote": "In October they came back with a quarterly penalty number ugly enough that he took the half hour.",
+   "ch": 7,
+   "id": "E60"
+  },
+  {
+   "fact": "In January the author sent a note asking whether the penalty count had survived peak season.",
+   "quote": "The January note ... asked whether the penalty count had survived peak.",
+   "ch": 7,
+   "id": "E61"
+  },
+  {
+   "fact": "The IT lead had to sign a security review and the start date had to miss the next surge.",
+   "quote": "Their IT lead had to sign a security review, and the start date had to miss the next surge.",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "Mendes moved temperature‑controlled food through cold warehouses and a mix of their own trucks and outside carriers.",
+   "quote": "Mendes moved temperature-controlled food through cold warehouses and a mix of their own trucks and outside carriers.",
+   "ch": 8,
+   "id": "E63"
+  },
+  {
+   "fact": "A grocer described two rejected loads in a quarter.",
+   "quote": "A grocer had described two rejected loads in a quarter.",
+   "ch": 8,
+   "id": "E64"
+  },
+  {
+   "fact": "Mendes was hiring people to reconstruct temperature history after the fact.",
+   "quote": "Mendes was hiring people to reconstruct temperature history after the fact.",
+   "ch": 8,
+   "id": "E65"
+  },
+  {
+   "fact": "The constraint was an excursion claim with no continuous record from dock to delivery.",
+   "quote": "The constraint I could defend was an excursion claim with no continuous record from dock to delivery.",
+   "ch": 8,
+   "id": "E66"
+  },
+  {
+   "fact": "The director who owned claims and customer logistics felt the constraint.",
+   "quote": "The person who felt it was the director who owned claims and customer logistics.",
+   "ch": 8,
+   "id": "E67"
+  },
+  {
+   "fact": "The current fix was a coordinator pulling PDFs.",
+   "quote": "The current fix was a coordinator pulling PDFs.",
+   "ch": 8,
+   "id": "E68"
+  },
+  {
+   "fact": "The director said they were already piloting a tool at two sites, a comparison, not a blank page.",
+   "quote": "In the same note she said they were already piloting a tool at two sites, and that this was a comparison, not a blank page.",
+   "ch": 8,
+   "id": "E69"
+  },
+  {
+   "fact": "The pilot covered location but not a continuous temperature record across warehouses and outside carriers.",
+   "quote": "The pilot covered location. It did not cover a continuous temperature record across their warehouses and the outside carriers.",
+   "ch": 8,
+   "id": "E70"
+  },
+  {
+   "fact": "Finance gave a ceiling price (no figure) for the pilot.",
+   "quote": "She did not give me the figure. She gave me the ceiling.",
+   "ch": 8,
+   "id": "E71"
+  },
+  {
+   "fact": "The proposal was sent after the second meeting, scoped tight.",
+   "quote": "The proposal went after that second meeting, scoped tight, and it did not close 40 percent.",
+   "ch": 8,
+   "id": "E72"
+  },
+  {
+   "fact": "Every Tuesday at 8 a.m., for thirty minutes, the review page included the price note.",
+   "quote": "Every Tuesday at 8 a.m., for thirty minutes, it was on the page.",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "The CFO signed the other vendor.",
+   "quote": "The CFO had signed the other vendor.",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "The proposal for Calloway Shipping was sent the day after the meeting where the figure and the buyer could sit together.",
+   "quote": "The proposal went the day after that meeting.",
+   "ch": 9,
+   "id": "E75"
+  },
+  {
+   "fact": "The Calloway Shipping proposal was scoped to the acquired book and the two terminals that were breaking, not to a company‑wide vision.",
+   "quote": "It was scoped to the acquired book and the two terminals that were breaking, not to a company‑wide vision I had not earned.",
+   "ch": 9,
+   "id": "E76"
+  },
+  {
+   "fact": "The figure on the proposal page matched the figure on the contract.",
+   "quote": "The figure on the page was the figure on the contract.",
+   "ch": 9,
+   "id": "E77"
+  },
+  {
+   "fact": "Inside 48 hours a note was sent that included the buyer’s sentence and a request for a meeting where the figure and the buyer could sit together.",
+   "quote": "Inside 48 hours I sent their sentence and a request for the meeting where the figure and the buyer could sit together.",
+   "ch": 9,
+   "id": "E78"
+  },
+  {
+   "fact": "A proposal is considered a judgment, not a separate step in the 4R method.",
+   "quote": "A proposal is a judgment, the way a researched account is a judgment.",
+   "ch": 9,
+   "id": "E79"
+  },
+  {
+   "fact": "During the weekly review, a status “Proposal out” is recorded but is not treated as evidence of progress.",
+   "quote": "Every Tuesday at 8 a.m., for thirty minutes, a sent proposal is not evidence.",
+   "ch": 9,
+   "id": "E80"
+  },
+  {
+   "fact": "When the sales team was three people, the proposal document consisted of a few sections and a spoken number.",
+   "quote": "When the team was three people, the document was a few sections and a number I would say out loud.",
+   "ch": 9,
+   "id": "E81"
+  },
+  {
+   "fact": "When the sales team grew to sixty‑four, the failure was creating a polished paper that could have been sent to anyone in the category.",
+   "quote": "When it reached sixty‑four, the failure ran the other way: handsome paper that could have gone to anyone in the category.",
+   "ch": 9,
+   "id": "E82"
+  },
+  {
+   "fact": "The first failure described is sending a proposal too soon, triggered by a buyer saying “Send me something I can forward.”",
+   "quote": "The first is sending too soon. \"Send me something I can forward\" is the sentence that triggers it.",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "The second failure described is the Mendes Cold Chain 2017 deal where the proposal was sent after the second meeting, priced 40 % higher than a competitor, and should have been walked away from.",
+   "quote": "Mendes Cold Chain, in 2017, ... Our price was 40 percent higher than a competitor ... I should have walked away when the number was clear.",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "A discounted pilot does not count as a closed deal.",
+   "quote": "A pilot you discounted to feel momentum does not count, and neither does a design partner using the product for free while they advise you.",
+   "ch": 10,
+   "id": "E85"
+  },
+  {
+   "fact": "Hiring a salesperson is not a fifth step in the 4R method.",
+   "quote": "Hiring is not a fifth step in the method.",
+   "ch": 10,
+   "id": "E86"
+  },
+  {
+   "fact": "Include one walked‑away account in the record, with the reason stated in the first line.",
+   "quote": "Add one account you walked away from, with the reason in the first line.",
+   "ch": 10,
+   "id": "E87"
+  },
+  {
+   "fact": "In Q2 2016, accounts silent for three weeks were classified as \"nurturing\".",
+   "quote": "Silence became a stage. Accounts that had not answered in three weeks were nurturing.",
+   "ch": 11,
+   "id": "E88"
+  },
+  {
+   "fact": "During Q2 2016, the Research step of the 4R method was omitted.",
+   "quote": "Research was the step we quietly dropped.",
+   "ch": 11,
+   "id": "E89"
+  },
+  {
+   "fact": "In Q2 2016, many follow‑up notes were sent after the 48‑hour window.",
+   "quote": "We sent notes. A lot of them were late, and we called the delay thoughtful, because a cleaner deck felt like respect.",
+   "ch": 11,
+   "id": "E90"
+  },
+  {
+   "fact": "In Q2 2016, the author recorded proposals as progress even when no second meeting had occurred.",
+   "quote": "In that quarter I let \"proposal out\" stand in for the meeting, the buyer, and the shared sentence.",
+   "ch": 11,
+   "id": "E91"
+  },
+  {
+   "fact": "In Q2 2016, the half‑hour review was changed to start with blanks, any item lacking a next date or that missed the 48‑hour rule.",
+   "quote": "I changed what the existing half hour was allowed to open with. Blanks first. Anything with no next date. Anything that had missed the 48 hours.",
+   "ch": 11,
+   "id": "E92"
+  },
+  {
+   "fact": "In Q2 2016, the sales team size was still far below sixty‑four.",
+   "quote": "The sales team was no longer the three people I had started with, and it was nowhere near the sixty‑four it would become.",
+   "ch": 11,
+   "id": "E93"
+  },
+  {
+   "fact": "In Q2 2016, the pipeline appeared full enough to protect the quarter, but that was a lie.",
+   "quote": "By April the pipeline looked full enough to protect the quarter. That fullness was the lie.",
+   "ch": 11,
+   "id": "E94"
+  },
+  {
+   "fact": "The weekly pipeline review will be held for the next thirteen weeks.",
+   "quote": "Every Tuesday at 8 a.m., thirty minutes, for the next thirteen weeks.",
+   "ch": 12,
+   "id": "E95"
+  },
+  {
+   "fact": "The author refused a request to send a proposal before the second meeting on the way to Calloway Shipping.",
+   "quote": "When someone asks for something to forward before that meeting, send what you heard and a time. I refused that request on the way to Calloway Shipping.",
+   "ch": 12,
+   "id": "E96"
+  },
+  {
+   "fact": "A proposal after one call lets the seller feel finished while the problem is still theirs alone.",
+   "quote": "A proposal after one call lets you feel finished while the problem is still yours alone.",
+   "ch": 12,
+   "id": "E97"
+  },
+  {
+   "fact": "The 48‑hour rule applies only to meetings, not to strangers.",
+   "quote": "The 48‑hour rule is for meetings, not for a stranger.",
+   "ch": 12,
+   "id": "E98"
+  },
+  {
+   "fact": "If a buyer gives a real wait, the seller must write the date, owner, and purpose and mark the account dated.",
+   "quote": "If a buyer hands you a real wait, write the date, the owner, and the purpose, and mark the account dated.",
+   "ch": 12,
+   "id": "E99"
+  },
+  {
+   "fact": "A price the seller should not accept is not a negotiation they owe the calendar.",
+   "quote": "A price you should not accept is not a negotiation you owe the calendar.",
+   "ch": 12,
+   "id": "E100"
+  },
+  {
+   "fact": "Closed customers pay; free pilots do not count as closed deals.",
+   "quote": "A closed customer pays. A free pilot does not.",
+   "ch": 12,
+   "id": "E101"
+  },
+  {
+   "fact": "If the last meeting was more than 48 hours ago and the note is unsent, the repair is to send the note.",
+   "quote": "If the last meeting was more than 48 hours ago and the note is unsent, the repair is the note.",
+   "ch": 12,
+   "id": "E102"
+  },
+  {
+   "fact": "If the seller cannot state the constraint without mentioning their product, they must stop or cut the pursuit.",
+   "quote": "If you cannot say the constraint without your product's name, stop or cut it.",
+   "ch": 12,
+   "id": "E103"
+  },
+  {
+   "fact": "The proposal did not create the second meeting with Calloway Shipping.",
+   "quote": "The proposal did not create the second meeting.",
+   "ch": 12,
+   "id": "E104"
+  },
+  {
+   "fact": "The author did not become a different person between a three‑person and a sixty‑four‑person sales team.",
+   "quote": "I did not become a different person between three people and sixty‑four.",
+   "ch": 12,
+   "id": "E105"
+  },
+  {
+   "fact": "The author will continue the same Tuesday‑at‑8‑a.m. routine after the ninety‑day period.",
+   "quote": "Do not graduate. The next Monday is not a new framework. It is another sitting, another note about their week, another follow‑up inside 48 hours, and another Tuesday at 8 a.m.",
+   "ch": 12,
+   "id": "E106"
+  }
+ ],
+ "done": true
+}

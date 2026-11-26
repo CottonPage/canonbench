@@ -1,0 +1,1366 @@
+{
+ "brief": "company-pumps",
+ "model": "Mistral Large 3",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk, forty-two years old, rolled up his shirtsleeves; his brother-in-law Gene Pruitt did likewise.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3224,
+    "out": 2097,
+    "sec": 22.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E12",
+     "quote": "Without glancing at the invoice, he wrote a check for $3,560—full payment in advance. He slid it across the counter.",
+     "why": "Chapter 1 says payment for the Hollis order arrived two weeks after the purchase order, not as a check handed over at delivery.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Hollis order—forty pumps—required coordination they had never attempted.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5491,
+    "out": 3223,
+    "sec": 21.2,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "The official move-in date was 7 April 1981, seven years and one day after the founding.",
+     "why": "The company was founded on 12 April 1974, so 7 April 1981 is five days short of seven years, not seven years and one day.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The official move-in date was 7 April 1981, seven years and one day after the founding.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6237,
+    "out": 2532,
+    "sec": 17.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E7",
+     "quote": "I’m forty-eight. I spent fourteen years making pumps in a barn.",
+     "why": "Gene is four years younger than Walter (born 1932), so he would be about 50 or 51 in January 1987, not 48.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E25",
+     "quote": "Fourth of February is my last day.",
+     "why": "The resignation letter is dated 12 February 1987 (thirty days from 12 January), so a last day of 4 February contradicts it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F11",
+     "quote": "He admired the Monterrey operation—a telephone call away",
+     "why": "Monterrey was opened in 2014 as the second plant, so no Monterrey operation could exist in 1995.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Consider my share retired. No strings, no regrets.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8543,
+    "out": 4303,
+    "sec": 29.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E25",
+     "quote": "The blue rings—now counting twenty-seven quarters—stood as visible proof of reliability. He remembered the first ring, pressed to the tank after moving to Route 18.",
+     "why": "The first ring went up after the 1981 move, so by September 1993 there would be about 48 quarters, not 27.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The official launch date was set for 17 September 1993",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 8158,
+    "out": 3245,
+    "sec": 21.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F06",
+     "quote": "Walter now holding sixty percent, the balance scattered among long-term employees through a profit-sharing plan",
+     "why": "After Gene sold his 40 percent in 1987 Walter owns the whole company; employee ownership only began in 2019 (F13).",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E55",
+     "quote": "Hollis Hardware, now operated by the original Hollis’s grandson, Mike.",
+     "why": "Chapter 5 says Hollis's granddaughter runs Hollis Hardware by 1993, not a grandson.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "We’re pulling the batch and replacing every seal, free of charge, for every customer who bought a BW-7 in the last eighteen months.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 9813,
+    "out": 3820,
+    "sec": 25.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F06",
+     "quote": "The board now included Walter (sixty percent), the original profit-sharing participants (twenty-five percent)",
+     "why": "Walter bought Gene's 40 percent in 1987 and owned the whole company, and the employee plan only began in 2019, so he cannot hold 60 percent with others holding 25 percent in 2003.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "Role effective transition date: 12 April—thirty-first anniversary of the first pump built in the Lafayette Road barn.",
+     "why": "12 April 2003 is the 29th anniversary of the 1974 founding, not the 31st.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "“We’ve spent thirty-one years building blue pumps,” Walter began.",
+     "why": "From 1974 to April 2003 is 29 years, not 31.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F01",
+     "quote": "“Thirty-one years ago, two of us packed forty pumps in a barn.",
+     "why": "In December 2003 the 1974 first order was 29 years earlier, not 31.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E6",
+     "quote": "leaving him to raise two children, Ruth and her younger brother, Daniel, who had chosen a career in farming outside Columbus",
+     "why": "Anne was expecting their third child in 1968, so Walter had at least three children, not two.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E18",
+     "quote": "Carl, now in his late sixties, called her",
+     "why": "Carl was already a retired machinist when hired in the 1970s, so he cannot be in his late sixties in 2004.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She becomes CEO; I become chairman emeritus.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10098,
+    "out": 5313,
+    "sec": 36.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E24",
+     "quote": "Every pump still runs the full test cycle. Forty-five minutes, same as always.",
+     "why": "Earlier chapters give the pump's leak test as thirty minutes, so a forty-five-minute cycle 'same as always' contradicts that.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Starting Monday, every employee—hourly, salaried, part-time, full-time—will take a ten percent temporary pay cut. That includes me.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 12983,
+    "out": 4086,
+    "sec": 27.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E53",
+     "quote": "Thirtysix years since we started the Blue Line. Same coffee, smarter pumps.",
+     "why": "The Blue Line launched in September 1993, so in November 2011 it is 18 years old, and the launch was in September, not on an anniversary the day after 9 November.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F05",
+     "quote": "Moved here from the barn. Forty-seven people then—now four hundred and eighteen, two plants.",
+     "why": "The company had 22 employees when it moved to Route 18 in 1981. The count of 47 belongs to 1993 to 1995.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E86",
+     "quote": "Forty-seven people then—now four hundred and eighteen, two plants.",
+     "why": "The company had about 90 employees in 2009. The figure of 418 employees and two plants belongs to 2024, not 2011.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F11",
+     "quote": "a bus arrived from the Monterrey plant—the Mexican team had flown to Ohio for a quarterly visit",
+     "why": "The Monterrey plant did not open until 2014, so it cannot exist in 2011.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F02",
+     "quote": "Walter Kowalczyk—Founder and Friend—November 1932 to November 2011.",
+     "why": "A November 1932 birth would make Walter 41, not 42, when the company was founded in April 1974.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E55",
+     "quote": "Mike was now seventy-five, silver-haired, but still personally running Hollis Hardware.",
+     "why": "Hollis's granddaughter has run the store since 1993 (third generation by 2008). A grandson aged 75 is also implausible for a man who was about 60 in 1974.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Walter Kowalczyk, founder of Brightwater Pumps, died in his sleep at the age of seventy-nine.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 10677,
+    "out": 5183,
+    "sec": 35.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E24",
+     "quote": "Every pump gets the full forty-five-minute run in the test vat, same as Ohio.",
+     "why": "Earlier the leak test is thirty minutes, not forty-five.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E25",
+     "quote": "Maria Vasquez, a twenty-seven-year veteran from Medina, leaned forward.",
+     "why": "With 27 years of service by 2016 she joined around 1989, but the barn was left in 1981, so she cannot have started in the barn.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E18",
+     "quote": "Carl, now seventy-four but still leading engineering, frowned slightly.",
+     "why": "Carl was already a retired machinist when hired in 1974, so he cannot be only 74 in 2014.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E104",
+     "quote": "Fifty-four already in Medina. Monterrey starts at one.",
+     "why": "The Medina tank had 53 rings in late 2011, and with a ring added every quarter it would hold about 60 by early 2014.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Today, Brightwater opens its second plant.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 13291,
+    "out": 5004,
+    "sec": 43.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E18",
+     "quote": "Carl Stinebaugh, now seventy-nine but still advising engineering",
+     "why": "Carl was already a retired machinist when hired in 1974, so he cannot be only 79 in 2019 (he would have been about 34 in 1974).",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Today, we officially launch the Brightwater ESOP,” Ruth announced. “Every qualified employee—full-time or part-time, in Ohio or Mexico—will own a stake in this company. Not symbolic. Real. Thirty percent of Brightwater belongs to its people",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 13217,
+    "out": 4017,
+    "sec": 26.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E130",
+     "quote": "its sides encircled with eighty blue rings, each one marking a quarter of unwavering performance.",
+     "why": "Medina's tank had 78 rings by 2023 and the 79th was added in May 2024, so it cannot have 80 in April 2024 with an 81st being added.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E49",
+     "quote": "Ruth Kowalczyk-Hale, now seventy, still arrived early each day",
+     "why": "Ruth was 28 in 1993, so she was born about 1965 and is about 59 in 2024.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E18",
+     "quote": "Carl Stinebaugh, now eighty-four, still arrived most days",
+     "why": "Carl was already a retired machinist when hired in 1974, so he cannot be only 84 in 2024.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E106",
+     "quote": "Mike Hollis—grandson of the original Hollis, now eighty-eight, still running Hollis Hardware in Akron.",
+     "why": "Chapter 9 gives Mike Hollis's age as 75.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F05",
+     "quote": "forty-nine years, starting two months after the move to Route 18.",
+     "why": "The move to Route 18 was in 1981, so the longest tenure from two months after it would be about 43 years, not 49.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E30",
+     "quote": "“I started in ’83—second shift. Walter taught me how to test seals, not just numbers.",
+     "why": "Danny Ruiz was already a young assembler at the company by the 1981 move and the winter 1980 shifts, so he did not start in 1983.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E52",
+     "quote": "a Blue Line pump still running in his grandparents’ basement, serial number BW-204. “It was new in 1982,” he said.",
+     "why": "The Blue Line was launched in 1993, replacing the BW models, so no Blue Line pump existed in 1982.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The company now employed 418 people: 289 in Medina, 129 in Monterrey.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 12605,
+    "out": 5164,
+    "sec": 34.7,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The company opened on 12 April 1974 in a barn on Lafayette Road, Medina, Ohio.",
+   "quote": "The morning of 12 April 1974 dawned bright over Medina, Ohio.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The barn belonged to Gene's uncle, who lived next door and charged no rent.",
+   "quote": "The barn itself belonged to Gene’s uncle, who lived next door and charged nothing beyond the occasional repair of a loose shingle.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Walter was born in 1932, served in the Army in Korea, then worked fifteen years at a foundry in Akron.",
+   "quote": "After high school he joined the Army, served in Korea, and came home to a job at a foundry in Akron.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Walter studied mechanical engineering by mail and hung the diploma in his bathroom.",
+   "quote": "At night he studied mechanical engineering through the mail; when the diploma arrived, he hung it in the bathroom",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Walter built his first sump pump in 1968 in the garage of the house on Smith Road.",
+   "quote": "In 1968 he built his first pump in a corner of the garage behind the little house on Smith Road.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Walter's wife is Anne. She was expecting their third child in 1968.",
+   "quote": "Anne was expecting their third child",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Gene Pruitt is four years younger than Walter and had managed a hardware store in Wadsworth.",
+   "quote": "Gene Pruitt, four years younger, came to the idea differently. He had managed a hardware store in Wadsworth",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The founders mortgaged the Smith Road house for $12,000 to fund the start-up.",
+   "quote": "they mortgaged the Smith Road house for $12,000—every penny the bank would lend",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Brightwater blue is a deep lapis colour, mixed to the founders' own formula.",
+   "quote": "a drum of Brightwater blue paint they had mixed to their own formula: a deep lapis",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The BW-1 weighed 38 lb, ran at 3,450 rpm, moved 30 gallons per minute, and was priced at $89. The name stands for Brightwater and Walter and Gene's initials.",
+   "quote": "It weighed thirty-eight pounds, spun a cast-iron impeller at 3,450 rpm, and could clear thirty gallons per minute.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Hollis Hardware is on Market Street in Akron. Its owner, Hollis, is about sixty and has a glass eye. He ordered forty pumps.",
+   "quote": "Hollis himself, a sixty-year-old with a glass eye",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The Hollis purchase order was dated 7 June 1974 and was worth $3,560. It was the company's first invoice, and payment arrived two weeks later.",
+   "quote": "The purchase order, dated 7 June 1974, became Brightwater Pumps’ first invoice. The money—$3,560—reached the company checking account two weeks later.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Gene delivered the Hollis order on 11 June 1974 in his Ford panel truck, with Walter riding along.",
+   "quote": "On 11 June 1974, Gene loaded his Ford panel truck himself",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "Hollis is tall and lean, wears a striped butcher apron, and his left eye is the glass one.",
+   "quote": "He was a tall man, lean in a striped butcher apron, his left eye a glass shell milky under the neon lights.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Per-pump costs were materials $41.73, labor $15.20, packing $3.00 and shipping $4.00, leaving $25.07 before overhead.",
+   "quote": "materials $41.73 per pump, labor $15.20, packing $3.00, shipping $4.00. That left $25.07 before overhead",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The Hollis check was for $3,560.",
+   "quote": "he wrote a check for $3,560—full payment in advance",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Walter worked a moonlighting job at an auto parts store in late 1974.",
+   "quote": "the pay stubs from Walter’s moonlighting job at an auto parts store",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Early hires were Carl Stinebaugh, a retired machinist, and Mary Sue Thompson, Walter's niece, who kept the books.",
+   "quote": "Carl Stinebaugh, a retired machinist who assembled motors, and Mary Sue Thompson, Walter’s niece",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "On 14 March 1975 a plumbing contractor in Kent ordered fifty more BW-1s, having already bought twenty.",
+   "quote": "On 14 March 1975, the phone in the barn rang early. It was a plumbing contractor in Kent",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The 500th BW-1 shipped in October 1975, and the 200th was built in June 1975.",
+   "quote": "In June 1975 they produced the two-hundredth BW-1. By October the five-hundredth was boxed and ready to ship.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "In late December 1975 the founders put down a deposit on a four-thousand-square-foot cinder-block former lawnmower warehouse on Route 18, asking $32,000.",
+   "quote": "a four-thousand-square-foot cinder-block shell on Route 18. It had been a lawnmower warehouse",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "By April 1976 the company employed six people and no BW-1 had been returned for mechanical failure.",
+   "quote": "still employed six people. Most importantly, not a single BW-1 had been returned for mechanical failure.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "In summer 1976 Hollis put up a sign for a Five-Year Brightwater Warranty, begun as a handshake.",
+   "quote": "“Ask About Our Five-Year Brightwater Warranty.”",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "The pump has a 0.010 inch impeller tolerance, a thirty-minute leak test, and draws eight amps under load.",
+   "quote": "“Draws eight amps under load,” Gene added.",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Official move-in date to the Route 18 building was 7 April 1981.",
+   "quote": "The official move-in date was 7 April 1981",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The bank loan for the move was approved after Walter personally guaranteed it against the Smith Road house, and the check arrived in February 1981.",
+   "quote": "The final obstacle was a bank loan, approved only after Walter personally guaranteed it against the Smith Road house.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "The company had 22 employees on two shifts in winter 1980, and a newer BW-3 utility pump existed.",
+   "quote": "Twenty-two employees now worked two shifts, assembling BW-1s and the newer BW-3 utility pump",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The Route 18 building is tan cinderblock, one mile west of Lafayette Road.",
+   "quote": "Route 18 was a low, squat block of tan cinderblock, one mile west of Lafayette Road",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The last BW-1 built in the barn was bound for a dairy farm in Shelby.",
+   "quote": "the last BW-1—a model destined for a dairy farm in Shelby—was packed in its wooden crate",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Danny Ruiz is a young assembler; Betty Jo Vallery is the receptionist; Tom Estep is a newer salesman handling farms.",
+   "quote": "hired a receptionist, Betty Jo Vallery, whose southern drawl charmed customers",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Gene's customer list had 342 names, split among the sales team: Gene took contractors, Mary Sue hardware stores, Tom Estep farms.",
+   "quote": "Gene compiled a customer list—three hundred and forty-two names—and divided it among the sales team",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Walter buys pepperoni and mushroom pizza every Friday, a tradition begun in the barn.",
+   "quote": "Each Friday, Walter bought pizza—pepperoni and mushroom—and stacked cardboard boxes on the same table.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "The ten-thousandth pump, a BW-1 bound for an orchard in Shreve, shipped at the September meeting.",
+   "quote": "they had shipped their ten-thousandth pump—a BW-1 bound for an orchard in Shreve",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Carl Stinebaugh's jig cut test-tank leaks from three percent to under one, and he received an 'Outstanding Innovation' certificate.",
+   "quote": "reducing leaks on the test tank from three percent to under one",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "In its first full year Route 18 shipped 1,700 pumps, more than double the barn's best year.",
+   "quote": "Route 18, in its first full year, shipped seventeen hundred pumps, more than double the barn's best year.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Employees marked the test tank with two rings of blue painter's tape on the last Friday of December.",
+   "quote": "forming two concentric rings of tape",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "The chapter opens on 12 January 1987 at the Route 18 plant, when Gene announces his resignation.",
+   "quote": "The morning of 12 January 1987 began like most winter mornings at Brightwater Pumps.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Gene's resignation letter is dated 12 February 1987.",
+   "quote": "Gene’s signature was steady, the date already typed: 12 February 1987.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Anne Kowalczyk died in 1983. Gene then sold ten percent of his stake to Walter, making the split sixty-forty.",
+   "quote": "In 1983, after Anne Kowalczyk passed away, Gene had sold ten percent of his stake back to Walter, adjusting the split to sixty-forty.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "CPA Miles Epstein of Akron valued the company at $3.2 million as of February 1987.",
+   "quote": "Brightwater’s fair market value as of February 1987 was $3.2 million.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Gene's forty percent was bought for $1.28 million by cashier's check, which Walter said came from savings and Anne's life insurance.",
+   "quote": "Call it savings, call it Anne’s life insurance—it’s done.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Walter lives in a smaller ranch house near the plant. The Smith Road house has stood empty since Anne died.",
+   "quote": "The house on Smith Road had stood empty since Anne’s passing; he lived now in a smaller ranch closer to the plant.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Gene planned to work at a foundry relaunch in Elyria or a machinists' co-op in Dayton, and he drives off toward Elyria in 1995.",
+   "quote": "A guy in Elyria wants me to help relaunch a foundry. Another in Dayton’s starting a co-op for machinists.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "Farm & Family Stores of Columbus is a new chain account, worth five hundred units, due on shelves by summer 1987.",
+   "quote": "Farm & Family Stores out of Columbus. They want Brightwater on their shelves by summer.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "The company shipped its 25,000th pump in June 1987, a BW-3 bound for a poultry farm in Coshocton.",
+   "quote": "In June, the company shipped its twenty-five-thousandth pump—a BW-3 bound for a poultry farm in Coshocton.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Gene returned only once, in 1995, for the 21st anniversary. The company then had 47 employees and sold in two countries.",
+   "quote": "It’s Blue Line pumps in two countries, forty-seven employees",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "Tom Estep is described as running the parts division at the January 1987 meeting and later as promoted to Sales Manager.",
+   "quote": "Tom Estep, now running the parts division, sat beside Carl Stinebaugh",
+   "ch": 4,
+   "id": "E47"
+  },
+  {
+   "fact": "Gene's mug reads 'World's Best Brother-in-Law', and Gene took strips of blue tape rings from the test tank as souvenirs.",
+   "quote": "a coffee mug bearing the words “World’s Best Brother-in-Law” half-full of pens",
+   "ch": 4,
+   "id": "E48"
+  },
+  {
+   "fact": "Ruth Kowalczyk-Hale, Walter's daughter, joined full-time in spring 1993 at age 28, with a University of Akron business degree and three years at a Cleveland consultancy.",
+   "quote": "That spring, Ruth Kowalczyk-Hale, his daughter, joined the company full-time.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "The company had 47 employees in 1993 and had begun exporting to Ontario distributors.",
+   "quote": "The company employed forty-seven people, shipped to every state east of the Mississippi, and had recently begun supplying distributors in Ontario under a modest export agreement.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Walter was 61 in 1993.",
+   "quote": "Walter Kowalczyk, now sixty-one, still arrived before dawn.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The Blue Line comes in three models: 100 (sump), 300 (utility), 500 (irrigation). They replace the BW-1, BW-3 and BW-5.",
+   "quote": "Blue Line 100 for basements, Blue Line 300 for utilities, Blue Line 500 for irrigation.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "The Blue Line launch event was held on 17 September 1993 at the factory, with 52 distributor reps attending.",
+   "quote": "Fifty-two reps, wearing nametags from hardware chains across Ohio, Pennsylvania, and Michigan, filed into the factory.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "By 1993 Tom Estep was Sales and Parts Manager, Mary Sue Thompson was Controller, Carl Stinebaugh was lead machinist, and Danny Ruiz was Production Lead.",
+   "quote": "Tom Estep, now Sales and Parts Manager, raised his hand.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Hollis's granddaughter runs Hollis Hardware in Akron by 1993.",
+   "quote": "A buyer from Akron—Hollis’s granddaughter, now running the store—approached Walter.",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "The Blue Line accounted for 63 percent of sales by the end of 1993, and BW models stayed on invoices for another 18 months.",
+   "quote": "By year’s end, the Blue Line accounted for sixty-three percent of Brightwater’s sales.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The Blue Line pumps carry a raised 'BL' logo on the discharge collar and stainless-steel nameplates.",
+   "quote": "bright blue housings, stainless-steel nameplates, and a raised “BL” logo on the discharge collar.",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "The first Blue Line export order, in spring 1994, was 100 model 500s to a feedlot in Alberta.",
+   "quote": "In spring 1994, the company shipped its first Blue Line export order—a hundred 500s to a feedlot in Alberta.",
+   "ch": 5,
+   "id": "E58"
+  },
+  {
+   "fact": "The shared motor is a three-horsepower induction motor, and the Blue Line 100 is rated at 15 gpm.",
+   "quote": "a three-horsepower induction motor with universal mounting points",
+   "ch": 5,
+   "id": "E59"
+  },
+  {
+   "fact": "A glass-fronted display cabinet with the three pumps on blue velvet was installed beside the test tank in December 1993.",
+   "quote": "In December, Walter commissioned a glass-fronted cabinet beside the vat.",
+   "ch": 5,
+   "id": "E60"
+  },
+  {
+   "fact": "The first BW-7 failure complaint came by fax from a Toledo plumbing supplier in early April 1998 (serial 974302).",
+   "quote": "Serial number 974302.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "Seal supplier is Mid-Ohio Rubber of Toledo, with engineer Jake Mendelsohn; it changed the rubber compound to a silica-based filler the previous October.",
+   "quote": "Walter called the seal manufacturer in Toledo—a company named Mid-Ohio Rubber, a supplier since the BW-1 days. The engineer, Jake Mendelsohn",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "The company had 39 employees at the time of the 1998 recall.",
+   "quote": "The team—thirty-nine employees by now—gathered in the break area.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "The recall was code-named \"Blue Rebuild\".",
+   "quote": "Walter called the recall “Blue Rebuild” on a whiteboard and taped it above the test tank.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Hollis Hardware held 24 BW-7s, and Walter tested them at the store himself.",
+   "quote": "He had ordered twenty-four BW-7s over the past year.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Edna Moffitt, a retiree in Canton, had her BW-7 reseated by Walter personally.",
+   "quote": "It came from a retiree in Canton, Edna Moffitt.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Total recall cost was $1.38 million.",
+   "quote": "Mary Sue calculated the total cost: $1.38 million—parts, freight, labor, lost productivity.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "The last recalled unit came back on 9 October 1998 from a farm in Wayne County.",
+   "quote": "The last unit arrived on 9 October—a BW-7 from a farm in Wayne County",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Replacement seals are laser-marked \"BR ‘98\", and post-recall BW-7s shipped with them in November 1998.",
+   "quote": "The rubber now bore a microscopic imprint made by a laser at Mid-Ohio Rubber: “BR ‘98”",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "Walter's age in 1998 is given as sixty-six, and he no longer runs the test tank himself.",
+   "quote": "Walter Kowalczyk, now sixty-six, still arrived early, though he no longer ran the test tank himself.",
+   "ch": 6,
+   "id": "E70"
+  },
+  {
+   "fact": "Roles in 1998: Danny Ruiz is Production Manager, Tom Estep is Director of Sales, and Carl Stinebaugh is Engineering Lead.",
+   "quote": "Tom Estep—now Director of Sales—spoke.",
+   "ch": 6,
+   "id": "E71"
+  },
+  {
+   "fact": "Thirty-four blue tape rings mark the test tank, each representing a quarter, plus a larger ring added for the recall.",
+   "quote": "The blue tape rings—thirty-four of them—encircled the rim, each a quarter of reliability.",
+   "ch": 6,
+   "id": "E72"
+  },
+  {
+   "fact": "Ruth has a younger brother, Daniel, who farms outside Columbus.",
+   "quote": "her younger brother, Daniel, who had chosen a career in farming outside Columbus",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The board includes attorney Richard Lenox and retired Cleveland manufacturing executive Elizabeth Torres.",
+   "quote": "The attorney, Richard Lenox, spoke first.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Walter becomes Chairman Emeritus and keeps his office, with the brass nameplate under Ruth's.",
+   "quote": "the brass tag now read “Walter Kowalczyk – Chairman Emeritus,” below “Ruth Kowalczyk-Hale – CEO.”",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Brightwater had 78 employees in 2003.",
+   "quote": "The entire workforce—now numbering seventy-eight—gathered in the break area.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Mary Sue Thompson is Finance Director and Tom Estep is Vice President of Sales in 2003.",
+   "quote": "Mary Sue Thompson, now Finance Director, presented Ruth with a ceremonial gold key",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "2003 sales were nine thousand pumps, up twelve percent.",
+   "quote": "The year ended with record sales—nine thousand pumps, up twelve percent from the previous year.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Ruth launched the Brightwater Academy training program, and the export push covered Mexico, Brazil and Chile.",
+   "quote": "She launched a training program—Brightwater Academy",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The 100,000th pump was a Blue Line 100 with serial number 20041010, placed in the display cabinet.",
+   "quote": "The serial number—20041010—marked the date of its final test.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Ruth holds open office hours every Friday afternoon.",
+   "quote": "Every Friday afternoon, she held open office hours—no appointment, no agenda.",
+   "ch": 7,
+   "id": "E81"
+  },
+  {
+   "fact": "The company emblem is a small wave cresting beneath the letters.",
+   "quote": "the Brightwater emblem—a small wave cresting beneath the letters",
+   "ch": 7,
+   "id": "E82"
+  },
+  {
+   "fact": "A new Blue Line 900 model exists in 2003.",
+   "quote": "I adjusted the float switch on the new Blue Line 900",
+   "ch": 7,
+   "id": "E83"
+  },
+  {
+   "fact": "The 40th test-tank ring was added in December 2004.",
+   "quote": "In December 2004, Walter stood beside the test tank as the fortieth ring was added",
+   "ch": 7,
+   "id": "E84"
+  },
+  {
+   "fact": "Ruth's executive meeting on the crisis was held on 3 January 2009.",
+   "quote": "On 3 January 2009, Ruth called an executive meeting.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "Brightwater had ninety employees at the time of the 2009 pay cut, with annual payroll just over five million dollars.",
+   "quote": "ninety employees at the time, annual payroll just over five million dollars",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Walter is described as seventy-six in late 2008 and holds the title of chairman emeritus.",
+   "quote": "Walter, now seventy-six, still arrived most mornings",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "The board in 2009 consists of Walter, Richard Lenox, Elizabeth Torres and three employee-shareholders.",
+   "quote": "Walter, Richard Lenox the attorney, Elizabeth Torres the retired executive, and three employee-shareholders",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "The pay cuts began on 12 January 2009 and ended on 1 January 2010, which the chapter calls eleven months and two days.",
+   "quote": "The pay cuts had lasted eleven months and two days",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "The test tank carried forty-four blue rings in autumn 2008, forty-five by August 2009 and forty-six by the end of 2009.",
+   "quote": "its sides marked with forty-four blue rings",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Walter recalls a recession in 1979 when the company cut hours and made no layoffs.",
+   "quote": "I remember the recession in ’79. We cut hours. No layoffs",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "Profit-sharing was introduced in 1995 and bonuses in 2000.",
+   "quote": "profit-sharing had been introduced in 1995, bonuses in 2000",
+   "ch": 8,
+   "id": "E92"
+  },
+  {
+   "fact": "The company shipped 10,347 pumps in the pay-cut year.",
+   "quote": "no layoffs, no borrowing, 10,347 pumps shipped, 100% quality maintained",
+   "ch": 8,
+   "id": "E93"
+  },
+  {
+   "fact": "The 'BrightSaver' suggestion program was introduced by Mary Sue, and Carl moved testing to statistical sampling of one in twenty pumps.",
+   "quote": "testing one in every twenty, with full retests at set intervals",
+   "ch": 8,
+   "id": "E94"
+  },
+  {
+   "fact": "Hollis Hardware is managed by the third generation in 2008.",
+   "quote": "Hollis Hardware—now managed by the third generation",
+   "ch": 8,
+   "id": "E95"
+  },
+  {
+   "fact": "The Texas distributor ordered 500 Blue Line 500s in April 2009, and a Monterrey distributor signed a contract extending distribution to inland Mexico in autumn 2009.",
+   "quote": "ordered five hundred Blue Line 500s for ranchers struggling with drought",
+   "ch": 8,
+   "id": "E96"
+  },
+  {
+   "fact": "Walter died overnight on 9–10 November 2011 at his ranch house in Medina, aged 79.",
+   "quote": "Walter Kowalczyk, founder of Brightwater Pumps, died in his sleep at the age of seventy-nine.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Walter left a note on Brightwater stationery reading 'Ruth: Keep the blue running. W.'",
+   "quote": "Written in Walter’s careful hand: “Ruth: Keep the blue running. W.”",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "Walter's son Daniel farms in central Ohio and has a wife and two children.",
+   "quote": "Walter’s only son, Daniel, arrived from his farm in central Ohio, his wife and two children beside him.",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Walter and Anne share a headstone at Medina Cemetery inscribed 'Builders of Trust', with an etched wave symbol.",
+   "quote": "their shared headstone reading: “Walter and Anne Kowalczyk—Builders of Trust.”",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "The funeral service was held at a Medina funeral home on a Friday at two o'clock. The burial was private on the following Saturday.",
+   "quote": "Walter Kowalczyk was buried on a crisp Saturday morning—a private service at Medina Cemetery, attended only by family and close friends.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "Javier Morales is the Monterrey plant manager. The Mexican team calls Walter 'El Pintor'.",
+   "quote": "“In Mexico,” Javier said, “we call him ‘El Pintor’—the painter—for his love of the blue.",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Danny Ruiz is Director of Operations in 2011.",
+   "quote": "Danny Ruiz, now Director of Operations, spoke quietly.",
+   "ch": 9,
+   "id": "E103"
+  },
+  {
+   "fact": "The test tank has 50 rings before 9 November 2011, then 51, 52 and 53 over the following days.",
+   "quote": "Fifty-three rings now—another quarter without Walter.",
+   "ch": 9,
+   "id": "E104"
+  },
+  {
+   "fact": "Walter lived alone in a ranch house on the western edge of Medina and had a night caregiver or nurse.",
+   "quote": "Walter drove home—a ranch house on the western edge of Medina, spartan and orderly.",
+   "ch": 9,
+   "id": "E105"
+  },
+  {
+   "fact": "Mike Hollis, the original Hollis's grandson, is said to be 75, uses a cane and runs Hollis Hardware.",
+   "quote": "Mike was now seventy-five, silver-haired, but still personally running Hollis Hardware.",
+   "ch": 9,
+   "id": "E106"
+  },
+  {
+   "fact": "The company has 418 employees and two plants in 2011.",
+   "quote": "Forty-seven people then—now four hundred and eighteen, two plants.",
+   "ch": 9,
+   "id": "E107"
+  },
+  {
+   "fact": "Walter had visited Monterrey three times, and a photo shows him at a farm dam in Coahuila in 2008.",
+   "quote": "“He came to Monterrey three times,” Javier said.",
+   "ch": 9,
+   "id": "E108"
+  },
+  {
+   "fact": "The Monterrey lease is for 20,000 sq ft in Parque Industrial Apodaca, near the international bridge.",
+   "quote": "Twenty-thousand square feet in the Parque Industrial Apodaca, fifteen minutes from the international bridge.",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "The Monterrey project was code-named Project Azulejo.",
+   "quote": "Ruth opened a folder marked “Project Azulejo”",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Miguel Delgado is a corporate attorney from Mexico City hired for the Monterrey regulatory work.",
+   "quote": "Miguel Delgado, a corporate attorney from Mexico City hired to navigate the regulatory landscape.",
+   "ch": 10,
+   "id": "E111"
+  },
+  {
+   "fact": "The Monterrey capital expenditure was $32 million over three years.",
+   "quote": "The bank approved the capital expenditure—thirty-two million dollars, spread over three years.",
+   "ch": 10,
+   "id": "E112"
+  },
+  {
+   "fact": "The first Monterrey pump, a Blue Line 500 for a cattle ranch in Durango, was produced on 10 June 2014.",
+   "quote": "The first pump—a Blue Line 500 destined for a cattle ranch in Durango—emerged on 10 June.",
+   "ch": 10,
+   "id": "E113"
+  },
+  {
+   "fact": "The Monterrey ribbon-cutting was on 14 July 2014, and the first official pump was a Blue Line 300, serial MX-0001.",
+   "quote": "a Blue Line 300, serial number MX-0001",
+   "ch": 10,
+   "id": "E114"
+  },
+  {
+   "fact": "Monterrey shipped its ten-thousandth unit, MX-10000, within a year, bound for a wastewater plant in Guanajuato.",
+   "quote": "Serial MX-10000, bound for a municipal wastewater plant in Guanajuato.",
+   "ch": 10,
+   "id": "E115"
+  },
+  {
+   "fact": "The Corvane Capital partner who called is Samuel Hockett, based in Chicago, and he called Tom Estep in January 2016.",
+   "quote": "My name is Samuel Hockett. I’m a partner at Corvane Capital, based in Chicago.",
+   "ch": 10,
+   "id": "E116"
+  },
+  {
+   "fact": "The Corvane offer was all cash for 100 percent of the company, with a 14-day deadline, at 8.2x trailing EBITDA.",
+   "quote": "Purchase price presumed at 8.2x trailing EBITDA.",
+   "ch": 10,
+   "id": "E117"
+  },
+  {
+   "fact": "The board voted unanimously, in both Medina and Monterrey, to decline the offer.",
+   "quote": "Hands rose—unanimous in Medina, unanimous in Monterrey on the video screen.",
+   "ch": 10,
+   "id": "E118"
+  },
+  {
+   "fact": "Juan Alvarez is a newer board member from Monterrey.",
+   "quote": "Juan Alvarez, a newer board member from Monterrey",
+   "ch": 10,
+   "id": "E119"
+  },
+  {
+   "fact": "Ruth keeps Corvane's final June 2016 letter in a blue-painted cabinet labeled \"Declined Offers\", beside a 2005 merger inquiry from a regional competitor.",
+   "quote": "Ruth filed it in a cabinet labeled “Declined Offers,” beside a single page from 2005",
+   "ch": 10,
+   "id": "E120"
+  },
+  {
+   "fact": "The Medina test tank had 69 blue rings in January 2019 and 70 in May 2019.",
+   "quote": "its sides adorned with sixty-nine blue rings",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "The ESOP trustee is First Cleveland Trust, represented by Howard Bainbridge.",
+   "quote": "The trustee from First Cleveland Trust, a man named Howard Bainbridge, was on-screen.",
+   "ch": 11,
+   "id": "E122"
+  },
+  {
+   "fact": "Judy Nguyen, a Medina employee, serves as employee trustee on a three-year rotation on the ESOP administrative committee.",
+   "quote": "the appointment of Judy Nguyen—a Medina employee serving a three-year rotation on the ESOP administrative committee—as employee trustee.",
+   "ch": 11,
+   "id": "E123"
+  },
+  {
+   "fact": "The ESOP gives employees 30 percent; the family keeps 55 percent, and the board and long-term investors hold the rest.",
+   "quote": "our family retains fifty-five percent, board and long-term investors hold the rest.",
+   "ch": 11,
+   "id": "E124"
+  },
+  {
+   "fact": "The formal ESOP launch took place in May 2019 at the quarterly meeting, with a ring added that was not a quarter marker.",
+   "quote": "The formal launch occurred in May, coinciding with the company’s quarterly meeting.",
+   "ch": 11,
+   "id": "E125"
+  },
+  {
+   "fact": "At the end of 2020 the ESOP trust held over seven million shares valued at $22.4 million.",
+   "quote": "By the end of 2020, the ESOP trust held over seven million shares, valued at $22.4 million.",
+   "ch": 11,
+   "id": "E126"
+  },
+  {
+   "fact": "The first owner bonus payout in December 2020 averaged $1,200 per eligible employee, funded by 1 percent of annual profit.",
+   "quote": "The first payout, announced in December 2020, averaged twelve hundred dollars per eligible employee.",
+   "ch": 11,
+   "id": "E127"
+  },
+  {
+   "fact": "The Monterrey ESOP is run through a Mexican trust, with shares denominated in pesos.",
+   "quote": "administered through a Mexican trust under local regulations",
+   "ch": 11,
+   "id": "E128"
+  },
+  {
+   "fact": "The Monterrey plant has its own test tank with rings, 15 or 16 of them in 2019 (the text is inconsistent).",
+   "quote": "He stood beside the test tank—now bearing fifteen rings",
+   "ch": 11,
+   "id": "E129"
+  },
+  {
+   "fact": "Medina's tank had 78 rings by 2023, and the 79th was added at the fifth anniversary in May 2024.",
+   "quote": "The ring—seventy-nine now—was pressed onto the tank’s rim.",
+   "ch": 11,
+   "id": "E130"
+  },
+  {
+   "fact": "By 2023 the board includes two employee-owners, one from Medina and one from Monterrey, elected by the workforce.",
+   "quote": "The board now included two employee-owners—one from Medina, one from Monterrey—elected by the workforce.",
+   "ch": 11,
+   "id": "E131"
+  },
+  {
+   "fact": "Richard Lenox has been the company's attorney since the 1980s; Tom Estep is Executive Vice President and Mary Sue Thompson is CFO in 2019.",
+   "quote": "Richard Lenox, the company’s attorney since the 1980s, reviewed the offering documents.",
+   "ch": 11,
+   "id": "E132"
+  },
+  {
+   "fact": "Medina has 289 employees and Monterrey has 129, 418 in total.",
+   "quote": "The company now employed 418 people: 289 in Medina, 129 in Monterrey.",
+   "ch": 12,
+   "id": "E133"
+  },
+  {
+   "fact": "Brightwater has shipped 302,401 pumps since 1974.",
+   "quote": "since 1974, Brightwater had shipped 302,401 pumps.",
+   "ch": 12,
+   "id": "E134"
+  },
+  {
+   "fact": "The oldest running pump is BW-0017, shipped in November 1974 and found in a Holmes County dairy barn in May 2023; it was retired and restored in Medina.",
+   "quote": "In May 2023, a pump—still running in a dairy barn in Holmes County—was verified: serial BW-0017, shipped in November 1974.",
+   "ch": 12,
+   "id": "E135"
+  },
+  {
+   "fact": "The Monterrey test tank has 32 rings, and the 33rd was added at the anniversary.",
+   "quote": "pressing the thirty-third ring onto their test tank.",
+   "ch": 12,
+   "id": "E136"
+  },
+  {
+   "fact": "Priya Desai (Marketing Director) joined in 2020; Eli Cohen (Engineering Lead) joined in 2022 and is developing the Blue Line E hybrid brushless DC motor.",
+   "quote": "Priya Desai, who had joined in 2020, presented the anniversary campaign.",
+   "ch": 12,
+   "id": "E137"
+  },
+  {
+   "fact": "Monterrey ships to twelve Latin American countries, and the plant also gives every pump a forty-five-minute test.",
+   "quote": "Our plant ships to twelve Latin American countries—Colombia to Costa Rica.",
+   "ch": 12,
+   "id": "E138"
+  },
+  {
+   "fact": "A portrait of Walter taken in 1995 hangs beside the test tank under a plaque reading 'Founder, 1932–2011'.",
+   "quote": "Walter Kowalczyk—Founder, 1932–2011—Built Trust, One Ring at a Time.",
+   "ch": 12,
+   "id": "E139"
+  },
+  {
+   "fact": "Warranty claims are 0.3 percent on units shipped in the last five years, against an industry standard of 1.8 percent.",
+   "quote": "Warranty claims: 0.3 percent on all units shipped in the last five years.",
+   "ch": 12,
+   "id": "E140"
+  },
+  {
+   "fact": "The Blue Line X high-efficiency model has seal life above 25,000 hours and is preferred for municipal water projects.",
+   "quote": "Seal life on the new Blue Line X models exceeds twenty-five thousand hours",
+   "ch": 12,
+   "id": "E141"
+  },
+  {
+   "fact": "The prototype Blue Line E motor ran 4,300 hours without wear.",
+   "quote": "The prototype ran 4,300 hours without wear.",
+   "ch": 12,
+   "id": "E142"
+  },
+  {
+   "fact": "Ruth said the first pump was promised to run fifteen years and actually ran twenty-two.",
+   "quote": "promised it would run fifteen years. That first pump ran for twenty-two.",
+   "ch": 12,
+   "id": "E143"
+  },
+  {
+   "fact": "Ruth signed letters to customers who bought pumps in 1974, and hung a photograph of the 81st ring beside Walter's note.",
+   "quote": "she hung a photograph of the eighty-first ring on the test tank",
+   "ch": 12,
+   "id": "E144"
+  }
+ ],
+ "done": true
+}

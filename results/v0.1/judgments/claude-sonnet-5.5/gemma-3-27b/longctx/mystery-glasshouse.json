@@ -1,0 +1,1165 @@
+{
+ "brief": "mystery-glasshouse",
+ "model": "Gemma 3 27B",
+ "mode": "longctx",
+ "judge": "Claude Sonnet 5.5",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Mrs. Doig contacted us at 7:15. Found the Professor in the glasshouse.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3364,
+    "out": 1518,
+    "sec": 9.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He landed awkwardly, his left arm bending at an unnatural angle with a sickening crack.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4058,
+    "out": 1802,
+    "sec": 11.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F01",
+     "quote": "“Of course. He built it years ago. It was his pride and joy. He spent most of his time in there.”",
+     "why": "The glasshouse is Victorian, so it cannot have been built by Kerr, who is 67.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "with Baird out of action, it was easier for Nadia to travel than to arrange for another officer to accompany her.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5083,
+    "out": 2166,
+    "sec": 13.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E10",
+     "quote": "The same kind of red cord that had been missing from Professor Kerr’s jacket.",
+     "why": "The red cord hung around Kerr's neck, and only the key was missing from it. The chapter puts the cord on his jacket and calls it missing.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“That’s her,” Nadia confirmed. “She boarded the 8:15 to Glasgow, just as she said.”",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 5675,
+    "out": 2056,
+    "sec": 13.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E43",
+     "quote": "He was younger than Nadia had expected, maybe in his late twenties, with dark hair and pale skin.",
+     "why": "Chapter 4 says Nadia had already interviewed Tomasz at the university, but here she introduces herself to him and is surprised by his age as if meeting him for the first time.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "That’s Tomasz Wilk. His research assistant. He’s been with Alasdair for almost five years.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 6005,
+    "out": 2064,
+    "sec": 14.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "A series of entries, dated over the past few months, detailing discrepancies in the data submitted in support of Tomasz Wilk’s research.",
+     "why": "The falsified-data motive in Kerr's notebook is not discovered until chapter 8, but here Nadia finds it in chapter 6.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F10",
+     "quote": "Kerr had discovered that Wilk had been falsifying data, manipulating the results to make his findings appear more significant.",
+     "why": "The police must not know about the falsified grant data before chapter 8, yet Nadia learns it here.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“Right,” she said to Munro, her voice tight. “Scratch Isla Kerr. She’s in the clear.”",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6889,
+    "out": 2968,
+    "sec": 18.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "A left-handed attacker, striking from the victim’s left side. A falsified research report. An alibi that was starting to unravel.",
+     "why": "The falsified data is not found until chapter 8, so Nadia cannot know of a falsified report in chapter 7.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F10",
+     "quote": "The missing key, the presence at Waverley station, the falsified data, the left-handedness. It all pointed to Tomasz Wilk.",
+     "why": "The police do not know about the falsified data before chapter 8.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E44",
+     "quote": "I want you to focus on Tomasz Wilk’s duffel bag. I want to see what he was carrying.",
+     "why": "The CCTV duffel bag with the key ring and red cord belongs to Isla, and nothing established a duffel bag for Tomasz.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F11",
+     "quote": "like the one missing from the Professor’s jacket",
+     "why": "The key was kept on a red cord around Kerr's neck, not in his jacket.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "it suggests the blow was struck from the Professor’s left side.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 7015,
+    "out": 2510,
+    "sec": 15.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F08",
+     "quote": "The case was closed, but the weight of it remained, heavy and somber.",
+     "why": "Nadia treats the case as solved and Tomasz as the killer in chapter 8, but she must not know this until chapter 10.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "And finally, she’d found the truth. Buried deep within the pages of a dusty notebook.",
+     "why": "This states that Nadia has found the truth about the killer before chapter 10.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Kerr had discovered anomalies in the data submitted by Tomasz Wilk, inconsistencies that suggested the results had been falsified.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8251,
+    "out": 2558,
+    "sec": 15.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F12",
+     "quote": "It was the glasshouse key, the one that had been missing from Professor Kerr’s jacket since the morning she’d discovered his body.",
+     "why": "Mrs Doig found the body at 7:15 a.m., not Nadia.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E85",
+     "quote": "“Get a warrant for Wilk’s apartment,” she said, her voice firm. “I want everything searched.",
+     "why": "The warrant was already obtained and the apartment searched in chapter 8, and the chapter's opening says the bag came from that search.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E44",
+     "quote": "she remembered the glint of metal on his duffel bag, the one he’d sworn contained nothing but a change of clothes.",
+     "why": "The glint of metal and key ring with red cord was on Isla's duffel bag on the CCTV, not Wilk's.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "“He was cornered,” Nadia said to herself. “He knew his career was on the line. He had no choice but to silence Kerr.”",
+     "why": "Nadia states Wilk killed Kerr, but she must not know or state this before chapter 10.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "F08",
+     "quote": "The case was finally closed. The truth had finally been revealed.",
+     "why": "Nadia treats the case as solved with Wilk as the killer a chapter before she may know it.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Now, it was here, in Tomasz Wilk’s bicycle bag, a silent testament to his guilt.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8155,
+    "out": 3476,
+    "sec": 22.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F11",
+     "quote": "The one that was missing from Professor Kerr’s jacket.",
+     "why": "The key hung on a red cord around Kerr's neck, not in his jacket.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E5",
+     "quote": "“Yes. I locked it.”",
+     "why": "The glasshouse door was found unlocked on the morning of the discovery, so Wilk cannot have locked it.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "“I grabbed the watering can,” Wilk said, his voice cracking. “I didn’t mean to hit him. I just wanted to scare him, to make him stop shouting. But he turned around, and I…I swung.”",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 8574,
+    "out": 1730,
+    "sec": 11.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Tomasz Wilk was formally charged with the murder of Professor Alasdair Kerr later that afternoon.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 8607,
+    "out": 2281,
+    "sec": 15.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "It was Sunday. The day after the official close of the Kerr investigation.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 9363,
+    "out": 1845,
+    "sec": 12.3,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Nadia drives a dark green Volvo estate.",
+   "quote": "she stepped out of the dark green Volvo estate",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "The Kerr house is number 12 in Inverleith.",
+   "quote": "This one, number 12, was different.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Sergeant Euan Baird is Nadia's colleague at the scene.",
+   "quote": "Sergeant Euan Baird said, his voice brisk.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Mrs. Doig arrives every morning at seven and brings Kerr's tea to the glasshouse.",
+   "quote": "I come in every morning, same time. Seven o'clock sharp.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "Kerr always locked the glasshouse at night, but the door was unlocked that morning.",
+   "quote": "the door was unlocked. That wasn’t right. He always locked it at night.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Mrs. Doig has worked for Kerr for fifteen years.",
+   "quote": "She’s been with the Professor for fifteen years",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Kerr's body lay on its back among ferns and orchids, with blood on the gravel path.",
+   "quote": "He was on his back, his arms splayed out.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Kerr died of apparent blunt force trauma to the head.",
+   "quote": "Looks like a blunt force trauma to the head",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "A gold pocket watch lay near Kerr's right hand; it stopped at 9:40.",
+   "quote": "She noticed a gold pocket watch lying near his right hand.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The red cord on Kerr's neck normally held the glasshouse key, which is now missing.",
+   "quote": "It’s usually attached to a key.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Kerr's daughter Isla Kerr lives in Glasgow, is not close to him, and is his sole beneficiary.",
+   "quote": "Isla Kerr. They’re apparently… not close. She lives in Glasgow. She’s the sole beneficiary of his will",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "Nadia does not drink alcohol. Crime scene officer Miller leads the forensic team, and there was no sign of forced entry.",
+   "quote": "She didn’t drink, never did.",
+   "ch": 1,
+   "id": "E12"
+  },
+  {
+   "fact": "Baird says the victim took one heavy blow to the back of the head, with the attacker standing to his left.",
+   "quote": "One heavy blow to the back of the head. The angle suggests the attacker was standing to his left.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The brass watering can was found on the workbench, dented and bloodied, and had been wiped.",
+   "quote": "Baird carefully lifted a heavy brass watering can from the workbench. It was dented and smeared with what was clearly blood.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "The gravel prints are smudged, probably from Mrs. Doig and the first responders, and there are fewer tracks than the rain would suggest.",
+   "quote": "We’ve got some partial prints in the gravel, but they’re smudged, probably from Mrs. Doig and the first responders.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "Baird slipped on the wet gravel and broke the radius of his left wrist, which needs surgery.",
+   "quote": "He’s going to need surgery,” the paramedic said, as they wheeled Baird past. “Looks like a clean break of the radius. Left wrist.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Baird is out of action, so Nadia has to handle the logistics, paperwork and witness interviews alone.",
+   "quote": "Now, she’d have to do it all herself.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "Nadia finds a fragment of deep green glass, unlike the glasshouse glass, hidden under ferns and bags it as evidence.",
+   "quote": "It was a fragment of glass, no larger than a fingernail, but it was a different colour than the glass from the glasshouse structure. It was a richer, deeper green.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "The glasshouse has a small pond with water lilies in one corner, and sections for different climates.",
+   "quote": "A small pond, choked with water lilies, sat in one corner.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "A small empty terracotta pot lay on its side near the body, and the victim's spectacles lay unbroken near his hand.",
+   "quote": "a small, empty terracotta pot lying on its side",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The victim wore a tweed jacket, damp but undamaged.",
+   "quote": "The Professor's tweed jacket was damp, but otherwise undamaged.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "Nadia dislikes driving in the rain and doesn't drink to steady her nerves.",
+   "quote": "She didn’t drink to steady nerves, relying instead on a strict adherence to procedure.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Nadia leaves the scene in her dark green Volvo, and Baird would normally sit in the passenger seat.",
+   "quote": "Nadia stepped into the dark green Volvo, her mind already racing. She glanced at the empty passenger seat, where Baird would normally be sitting.",
+   "ch": 2,
+   "id": "E23"
+  },
+  {
+   "fact": "It is raining heavily throughout the scene.",
+   "quote": "The rain hadn’t let up, and inside the glasshouse, the moisture hung heavy",
+   "ch": 2,
+   "id": "E24"
+  },
+  {
+   "fact": "Isla Kerr lives in a pale grey Victorian townhouse in Glasgow's West End.",
+   "quote": "a Victorian townhouse much smaller and less grand than the Professor’s Inverleith residence. The house was painted a pale grey",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "Isla appears to be in her early thirties, tall and slender, with dark hair in a ponytail.",
+   "quote": "Maybe early thirties. Isla Kerr was tall and slender, with dark hair pulled back in a simple ponytail.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Isla is a painter. Her unfinished canvas is a Highlands landscape.",
+   "quote": "a half-finished canvas on an easel stood in one corner. It was a landscape, a dramatic depiction of the Scottish Highlands",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Kerr wanted Isla to become a botanist and dismissed her art as frivolous.",
+   "quote": "He wanted me to follow in his footsteps, to become a botanist. I wanted to be an artist.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Isla last spoke to her father about six months ago by phone, and before that only exchanged cards and messages.",
+   "quote": "“About six months ago. A brief phone call. He wanted to know if I was ‘making a living’ with my painting.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Isla was surprised to be Kerr's sole beneficiary and expected the university or a botanical society to inherit.",
+   "quote": "“Yes. I was surprised, to be honest. I assumed he’d leave everything to the university, or to some botanical society.”",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Isla claims she was on the 8:15 p.m. train from Edinburgh Waverley to Glasgow Queen Street on 4 November.",
+   "quote": "“I was on the 8:15 p.m. train from Edinburgh Waverley to Glasgow Queen Street.”",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "Isla says she travels to Glasgow weekly for a life drawing class.",
+   "quote": "I travel to Glasgow every week to attend a life drawing class.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "Isla visited the glasshouse only a few times as a child and found it claustrophobic.",
+   "quote": "“A few times, when I was a child. But I wasn’t particularly interested. It always seemed…claustrophobic to me.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "Nadia declined tea and coffee at Isla's home.",
+   "quote": "“No, thank you,” Nadia said. “I’m fine.”",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Nadia plans to check CCTV from Waverley Station to confirm Isla's alibi.",
+   "quote": "She needed to see the CCTV footage from Waverley Station. She needed to confirm Isla’s story.",
+   "ch": 3,
+   "id": "E35"
+  },
+  {
+   "fact": "Nadia does not play the radio while driving.",
+   "quote": "Nadia didn’t listen to the radio. She found music distracting",
+   "ch": 3,
+   "id": "E36"
+  },
+  {
+   "fact": "DC Munro is a young, eager officer who assists Nadia with the CCTV review.",
+   "quote": "She'd arranged for Detective Constable Munro to meet her, a young officer eager to prove himself.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The 8:15 to Glasgow departs from platform 4 at Waverley.",
+   "quote": "Cameras covering platform 4, where the 8:15 to Glasgow departs from.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "On the CCTV Isla wears a dark blue coat and carries a large canvas bag.",
+   "quote": "A woman, tall and slender, wearing a dark blue coat and carrying a bag that looked big enough to hold a rolled-up canvas.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Isla's ticket was bought online and scanned at Glasgow Queen Street at 10:22 p.m., over an hour after the train arrived.",
+   "quote": "her ticket was scanned at Glasgow Queen Street at 10:22 p.m.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Tomasz Wilk appears on the platform CCTV at about 7:55 p.m., watching Isla.",
+   "quote": "“Approximately 7:55 p.m., DI. Just before the train departed.”",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "Tomasz is tall and broad-shouldered, with dark hair and a rugged face.",
+   "quote": "He was tall and broad-shouldered, with dark hair and a rugged face.",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "Nadia had briefly interviewed Tomasz at the university before this chapter.",
+   "quote": "She remembered him from her brief interview at the university.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "A brass key ring with a small red cord hangs from Isla's duffel bag on the CCTV.",
+   "quote": "It was a key ring. And dangling from the key ring was a small, red cord.",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Nadia has Munro check with the art school about Isla's class attendance and pull more CCTV of her from recent weeks.",
+   "quote": "“We could check with the art school,” Munro suggested. “See if they have any record of her attending a class on Monday night.",
+   "ch": 4,
+   "id": "E45"
+  },
+  {
+   "fact": "Nadia orders Munro to investigate Tomasz's Monday night movements, his relationship with Isla and his finances.",
+   "quote": "find out everything you can about Tomasz Wilk. His movements on Monday night, his relationship with Isla Kerr, his financial situation.",
+   "ch": 4,
+   "id": "E46"
+  },
+  {
+   "fact": "The botany department is in a modern building at King's Buildings, University of Edinburgh.",
+   "quote": "The University of Edinburgh’s botany department occupied a sprawling, modern building on King’s Buildings",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Dr. Eleanor Vance is head of department, in her late fifties, and wears a tweed suit and wire-rimmed spectacles.",
+   "quote": "A woman in her late fifties with a no-nonsense air, Dr. Vance was impeccably dressed in a tweed suit and wore wire-rimmed spectacles",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "Tomasz Wilk has been Kerr's research assistant for almost five years.",
+   "quote": "He’s been with Alasdair for almost five years.",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "Tomasz is in his late twenties, with dark hair, pale skin and a slight accent, possibly Polish.",
+   "quote": "maybe in his late twenties, with dark hair and pale skin.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "Kerr was researching a new Himalayan orchid species thought to contain a compound with anti-cancer potential.",
+   "quote": "He was researching a new species of orchid, found in the Himalayas.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "Tomasz says only he and Dr. Vance knew of Kerr's research, and that Vance oversaw its funding.",
+   "quote": "Only with me. And with Dr. Vance, of course. She oversaw the funding for the project.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Tomasz claims he was at Waverley to meet a friend, Anna Kowalski, a fellow researcher arriving from Glasgow for dinner.",
+   "quote": "Anna Kowalski. She’s…a fellow researcher. At the university.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "Dr. Hemmings of the genetics department competed with Kerr for a Wellcome Trust grant for plant-based medicines research and won it.",
+   "quote": "They were both applying for a grant from the Wellcome Trust to fund research into plant-based medicines.",
+   "ch": 5,
+   "id": "E54"
+  },
+  {
+   "fact": "Nadia plans to meet Dr. Hemmings, and Dr. Vance will arrange it.",
+   "quote": "“Of course,” Dr. Vance said. “I’ll contact him now.”",
+   "ch": 5,
+   "id": "E55"
+  },
+  {
+   "fact": "Nadia tells Munro to investigate Tomasz's background, finances and Monday-night movements, to verify the Anna Kowalski story, and to look into the Kerr–Hemmings grant dispute.",
+   "quote": "“Get everything you can on Tomasz Wilk,” she said. “His background, his finances, his movements on Monday night.",
+   "ch": 5,
+   "id": "E56"
+  },
+  {
+   "fact": "The rain stops by the end of the chapter, and Nadia drives Munro back to Kerr's house to re-examine the glasshouse.",
+   "quote": "“Let’s go back to Professor Kerr’s house. I want to take another look at that glasshouse.”",
+   "ch": 5,
+   "id": "E57"
+  },
+  {
+   "fact": "Munro reports that Tomasz Wilk is a Polish national with no criminal record who came to the UK five years ago for his PhD.",
+   "quote": "He’s a Polish national, arrived in the UK five years ago for his PhD. No criminal record.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "Anna Kowalski is a postgraduate in the biological sciences department. She told Munro in a face-to-face interview that she dined with Tomasz on Monday evening, and she gave him a restaurant receipt.",
+   "quote": "Anna Kowalski is who he says she is – a fellow postgraduate in the biological sciences department.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The Waverley CCTV shift supervisor is a young man named Harris.",
+   "quote": "A shift supervisor, a young man named Harris, greeted them with a weary smile.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "Nadia and Munro reviewed the platform 4 footage from 7:30 to 9:30 p.m. on Monday for about two hours.",
+   "quote": "From 7:30 p.m. to 9:30 p.m. on Monday night.",
+   "ch": 6,
+   "id": "E61"
+  },
+  {
+   "fact": "On the CCTV Isla buys a newspaper, boards the 8:15 to Glasgow, smiles at a conductor, and gets off at Glasgow Queen Street.",
+   "quote": "She watched Isla Kerr walk onto the platform, purchase a newspaper, and board the 8:15 to Glasgow.",
+   "ch": 6,
+   "id": "E62"
+  },
+  {
+   "fact": "Dr. Hemmings is a wiry man with a receding hairline and a worried expression. His office is small and cluttered.",
+   "quote": "He was a wiry man with a receding hairline and a perpetually worried expression.",
+   "ch": 6,
+   "id": "E63"
+  },
+  {
+   "fact": "Hemmings won the Wellcome Trust grant. Kerr was passive-aggressive towards him but never argued openly.",
+   "quote": "I was fortunate enough to be awarded the funding.",
+   "ch": 6,
+   "id": "E64"
+  },
+  {
+   "fact": "Hemmings says he was at a conference in Birmingham on the day of the death and has witnesses.",
+   "quote": "I was at a conference in Birmingham. I have witnesses who can corroborate my alibi.",
+   "ch": 6,
+   "id": "E65"
+  },
+  {
+   "fact": "Kerr's lab computer is password protected, and Nadia has no warrant to access it.",
+   "quote": "it was password protected, and she didn’t have a warrant to access it.",
+   "ch": 6,
+   "id": "E66"
+  },
+  {
+   "fact": "Nadia finds a small leather-bound notebook hidden under papers on Kerr's lab desk.",
+   "quote": "It was a small, leather-bound notebook.",
+   "ch": 6,
+   "id": "E67"
+  },
+  {
+   "fact": "Nadia keeps the glint of metal on Isla's duffel bag to herself and speculates that Wilk had the key as a contingency plan.",
+   "quote": "She didn't mention the glint of metal on the duffel bag. Not yet.",
+   "ch": 6,
+   "id": "E68"
+  },
+  {
+   "fact": "Nadia orders Munro to bring Tomasz Wilk back for another interview.",
+   "quote": "“Get Tomasz Wilk back here. Now. I think we need to have another conversation.”",
+   "ch": 6,
+   "id": "E69"
+  },
+  {
+   "fact": "The forensic pathologist is named Dr. Eleanor Bishop.",
+   "quote": "She found Dr. Eleanor Bishop, the forensic pathologist, already waiting for her.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Dr. Bishop places time of death between 9 p.m. and 11 p.m. on Monday, with impact near 9:40 p.m.",
+   "quote": "I’d place it between 9 p.m. and 11 p.m. on Monday evening.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The pathologist says the blow came from the Professor's left, though she is not absolutely certain.",
+   "quote": "The attacker was almost certainly standing to the Professor’s left when they struck him.",
+   "ch": 7,
+   "id": "E72"
+  },
+  {
+   "fact": "Kerr had bruising on his forearms consistent with minor defensive wounds.",
+   "quote": "Some bruising on the Professor’s forearms, consistent with defensive wounds, but nothing significant.",
+   "ch": 7,
+   "id": "E73"
+  },
+  {
+   "fact": "The pathologist says Kerr could have been incapacitated for up to an hour or more before dying.",
+   "quote": "the Professor could have been incapacitated for some time before dying, possibly up to an hour or more.",
+   "ch": 7,
+   "id": "E74"
+  },
+  {
+   "fact": "Tomasz Wilk's university medical records confirm he is left-handed.",
+   "quote": "A report from Wilk’s university medical records confirmed that he was, indeed, left-handed.",
+   "ch": 7,
+   "id": "E75"
+  },
+  {
+   "fact": "Nadia noted Tomasz's left-handedness during their initial interview.",
+   "quote": "She’d made a note of it during their initial interview, a seemingly insignificant detail at the time.",
+   "ch": 7,
+   "id": "E76"
+  },
+  {
+   "fact": "Munro waits in the Volvo and works on a laptop for Nadia.",
+   "quote": "Munro, who had been waiting patiently in the car, nodded and immediately started typing on his laptop.",
+   "ch": 7,
+   "id": "E77"
+  },
+  {
+   "fact": "Nadia asks Munro to re-check the Waverley CCTV for what Tomasz carried and when he arrived.",
+   "quote": "And I want to know what time he arrived at the station.",
+   "ch": 7,
+   "id": "E78"
+  },
+  {
+   "fact": "Nadia phones Dr. Vance to request a meeting about the discrepancies in Wilk's research and whether Kerr felt threatened.",
+   "quote": "Nadia called Dr. Vance and requested a meeting.",
+   "ch": 7,
+   "id": "E79"
+  },
+  {
+   "fact": "The watering can is still being analysed for fingerprints and trace evidence.",
+   "quote": "We’re still analyzing it for fingerprints and trace evidence.",
+   "ch": 7,
+   "id": "E80"
+  },
+  {
+   "fact": "Kerr's recent notebooks are kept in a small locked cabinet in his lab, and Dr. Vance has access to it.",
+   "quote": "Dr. Vance led her to a small, locked cabinet in the corner of the lab. She unlocked it and removed a stack of leather-bound notebooks.",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "A notebook entry from three weeks before the murder notes discrepancies and possible data manipulation in Wilk's Himalayan orchid data.",
+   "quote": "Preliminary review of Wilk’s data for Himalayan orchid project. Discrepancies noted. Significant deviations from expected results. Possible data manipulation.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Kerr's notebook records a confrontation with Wilk two days before the murder, in which Wilk called the data a 'minor error' and threatened to re-evaluate their working relationship.",
+   "quote": "Meeting with Wilk. Confronted him about the falsified data. He denied it, claimed it was a ‘minor error.’",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "Dr. Vance says Kerr never told her about any confrontation with Wilk.",
+   "quote": "I… I don’t know. He didn't mention anything to me. He was a private man, as I said.",
+   "ch": 8,
+   "id": "E84"
+  },
+  {
+   "fact": "Munro obtained a search warrant for Wilk's apartment and re-examined the Waverley CCTV, focusing on Wilk's duffel bag, which looked overstuffed.",
+   "quote": "Munro had confirmed Wilk’s left-handedness and had obtained a warrant to search his apartment.",
+   "ch": 8,
+   "id": "E85"
+  },
+  {
+   "fact": "In interview Wilk confesses that he went to Kerr's house on the night of the murder, argued with him, and grabbed the watering can.",
+   "quote": "“I…I lost control. I grabbed the watering can. I didn’t mean to…I just wanted to scare him.”",
+   "ch": 8,
+   "id": "E86"
+  },
+  {
+   "fact": "Wilk claims the death was an accident during a struggle, in which Kerr fell.",
+   "quote": "“We struggled. He fell. I didn’t realize how badly he was hurt until it was too late.”",
+   "ch": 8,
+   "id": "E87"
+  },
+  {
+   "fact": "Wilk admits taking the key that Kerr wore around his neck, possibly to make the crime look like a robbery.",
+   "quote": "The key. He always wore it around his neck. I took it, I don’t know why. Maybe I was trying to make it look like a robbery.",
+   "ch": 8,
+   "id": "E88"
+  },
+  {
+   "fact": "Wilk says Kerr threatened to report him to the university and the Wellcome Trust.",
+   "quote": "He said he was going to report me to the university, to the Wellcome Trust. He said my career was over.",
+   "ch": 8,
+   "id": "E89"
+  },
+  {
+   "fact": "Dr. Vance says Kerr was disappointed that his grant application failed and felt his research was more promising than Dr. Hemmings'.",
+   "quote": "Professor Kerr was…disappointed that his application was unsuccessful. He felt his research was more promising than Dr. Hemmings’.",
+   "ch": 8,
+   "id": "E90"
+  },
+  {
+   "fact": "Wilk is arrested at the station, and Nadia orders his duffel bag examined under the search warrant.",
+   "quote": "Read him his rights. And get the search warrant executed. I want that duffel bag examined, thoroughly.",
+   "ch": 8,
+   "id": "E91"
+  },
+  {
+   "fact": "The glasshouse key was found in a plastic pouch in a side pocket of Wilk's canvas bag, attached to a braided crimson cord.",
+   "quote": "He pulled out a small, plastic pouch containing a tangled length of red cord.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "The key is small and brass.",
+   "quote": "And attached to it, dangling like a macabre ornament, was a small, brass key.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "Wilk's bag is a worn canvas bicycle bag seized during the apartment search; it held textbooks, a sandwich, a thermos, a rain jacket, notebooks, pens and a map of Edinburgh.",
+   "quote": "Tomasz Wilk’s bicycle bag, a worn canvas affair that had been seized during the search of his apartment.",
+   "ch": 9,
+   "id": "E94"
+  },
+  {
+   "fact": "Nadia sends the key and cord to the lab for fingerprints and Kerr's DNA.",
+   "quote": "I want to know if there are any fingerprints on the key, any traces of Professor Kerr’s DNA.",
+   "ch": 9,
+   "id": "E95"
+  },
+  {
+   "fact": "Wilk's journal describes falsifying data as a 'necessary evil' and a 'shortcut'.",
+   "quote": "describing it as a “necessary evil,” a “shortcut” to achieving his goals.",
+   "ch": 9,
+   "id": "E96"
+  },
+  {
+   "fact": "A journal entry says Isla Kerr visited the university asking about her father's research days before the murder and that Wilk thought she was suspicious.",
+   "quote": "“I saw her today,” Wilk had written. “Isla Kerr. She was visiting the university, asking questions about her father’s research.",
+   "ch": 9,
+   "id": "E97"
+  },
+  {
+   "fact": "Nadia sends Munro to re-interview Isla about her university visit.",
+   "quote": "I want you to ask her specifically about her visit to the university a few days before her father’s death.",
+   "ch": 9,
+   "id": "E98"
+  },
+  {
+   "fact": "The journal's final entry is dated the night of the murder and reads as an accident confession.",
+   "quote": "“I did it,” Wilk had written. “I couldn’t let him ruin my life. I just wanted him to stop. I didn’t mean to…it was an accident. God forgive me.”",
+   "ch": 9,
+   "id": "E99"
+  },
+  {
+   "fact": "Munro says CCTV shows a heavy-duty gardening glove with soil and reddish-brown staining in Wilk's duffel bag, sent for analysis.",
+   "quote": "It’s a gardening glove. A heavy-duty gardening glove, with traces of soil and… something else. Something reddish-brown.",
+   "ch": 9,
+   "id": "E100"
+  },
+  {
+   "fact": "Nadia theorises that Wilk wore a glove to avoid fingerprints on the weapon and planned the attack.",
+   "quote": "He’d brought a gardening glove to avoid leaving fingerprints on the weapon.",
+   "ch": 9,
+   "id": "E101"
+  },
+  {
+   "fact": "The scene takes place on a November afternoon in the evidence room.",
+   "quote": "The grey light of a November afternoon filtered through the blinds of the evidence room",
+   "ch": 9,
+   "id": "E102"
+  },
+  {
+   "fact": "Lab results on the gardening glove came back an hour before the interview: the blood type matches Kerr and the soil matches the glasshouse soil.",
+   "quote": "“The lab results came back just an hour ago,” Nadia continued, her gaze unwavering. “The blood type matches Professor Kerr’s.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Wilk says Kerr called him into his office and showed him the data discrepancies.",
+   "quote": "“Yes. He called me into his office. He showed me the discrepancies in the data.",
+   "ch": 10,
+   "id": "E104"
+  },
+  {
+   "fact": "Wilk says he went to Kerr's house, knocked, and Kerr invited him in and took him to the glasshouse.",
+   "quote": "“I went to his house. I knocked on his door. He invited me in. We went to the glasshouse.",
+   "ch": 10,
+   "id": "E105"
+  },
+  {
+   "fact": "Wilk says he threw away the key to make the crime look like a robbery, and that he locked the glasshouse and went home.",
+   "quote": "I thought if I could make it look like a robbery, maybe I could get away with it. I thought if I got rid of the key",
+   "ch": 10,
+   "id": "E106"
+  },
+  {
+   "fact": "Wilk says he swung the watering can when Kerr turned around, and that he did not mean to hit him hard.",
+   "quote": "But he turned around, and I…I swung.",
+   "ch": 10,
+   "id": "E107"
+  },
+  {
+   "fact": "Wilk is formally arrested and cautioned in the interview room, and Munro handcuffs and removes him.",
+   "quote": "“You understand that you’re under arrest for the murder of Professor Alasdair Kerr?”",
+   "ch": 10,
+   "id": "E108"
+  },
+  {
+   "fact": "Nadia privately doubts the case is fully resolved and wonders whether Isla was involved.",
+   "quote": "Had Isla Kerr been involved in some way? Had she known about Wilk’s data manipulation?",
+   "ch": 10,
+   "id": "E109"
+  },
+  {
+   "fact": "Nadia sees Isla's alibi as too perfect and recalls Isla's visit to the university asking about her father's research.",
+   "quote": "She remembered Isla Kerr’s calm demeanor, her too-perfect alibi.",
+   "ch": 10,
+   "id": "E110"
+  },
+  {
+   "fact": "Wilk's legal aid solicitor is a young woman named Ms. Davies, who is preparing a defence of provocation and diminished responsibility.",
+   "quote": "His legal aid solicitor, a young woman named Ms. Davies, was already preparing for a defence based on provocation and diminished responsibility.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "Nadia's superior officer is Detective Inspector Carmichael, a man with a gruff voice.",
+   "quote": "She’d also had a lengthy conversation with Detective Inspector Carmichael, her superior officer",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "Isla inherited the Inverleith house, its contents and Kerr's modest savings.",
+   "quote": "Isla Kerr, as the sole beneficiary, had inherited the house in Inverleith, the contents, and Kerr’s modest savings.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "Isla is considering keeping the house and turning it into a studio.",
+   "quote": "I might keep it. Maybe turn it into a studio.",
+   "ch": 11,
+   "id": "E114"
+  },
+  {
+   "fact": "Nadia senses Isla is still holding something back, but there is no concrete evidence.",
+   "quote": "Nadia had been left with the nagging feeling that Isla Kerr was still holding something back",
+   "ch": 11,
+   "id": "E115"
+  },
+  {
+   "fact": "Baird is in hospital in a private room with his left arm in a full cast; a get-well card signed by Nadia is taped to his bedside table.",
+   "quote": "He’d been moved to a private room, and a get-well card from the team was taped to the bedside table.",
+   "ch": 11,
+   "id": "E116"
+  },
+  {
+   "fact": "The doctor says Baird will be out of action for six to eight weeks, then on light duty once the cast comes off.",
+   "quote": "The doctor says six to eight weeks,” Baird replied. “I’ll be back on light duty as soon as the cast comes off.",
+   "ch": 11,
+   "id": "E117"
+  },
+  {
+   "fact": "Nadia dislikes driving and has taken over the driving for Baird. She keeps her aversion to driving and her refusal to drink private.",
+   "quote": "She didn’t mention her aversion to driving, or her refusal to drink alcohol to steady her nerves.",
+   "ch": 11,
+   "id": "E118"
+  },
+  {
+   "fact": "Forensic analysis of the glove found pollen from the Himalayan orchid, in addition to soil and Kerr's blood.",
+   "quote": "A rare type of pollen, found only on a specific species of orchid.",
+   "ch": 11,
+   "id": "E119"
+  },
+  {
+   "fact": "Nadia infers that Wilk handled the orchid and tampered with or tried to steal Kerr's research.",
+   "quote": "He'd attempted to steal Kerr's research.",
+   "ch": 11,
+   "id": "E120"
+  },
+  {
+   "fact": "Carmichael praised Nadia's thoroughness and said she had closed the case.",
+   "quote": "Good work, Okafor,” he’d said, his voice gruff but approving. “You’ve closed another one.",
+   "ch": 11,
+   "id": "E121"
+  },
+  {
+   "fact": "Nadia lives alone in a flat in Edinburgh with a kitchen table and a window overlooking the city.",
+   "quote": "She lived alone, a deliberate choice.",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "The case was officially closed the day before this Sunday, and the paperwork was filed.",
+   "quote": "The day after the official close of the Kerr investigation.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "Baird visits Nadia's flat at almost noon with daffodils, his left arm in a full cast.",
+   "quote": "Euan Baird standing on her doorstep, his left arm in a full cast, a small bouquet of daffodils in his hand.",
+   "ch": 12,
+   "id": "E124"
+  },
+  {
+   "fact": "Baird expects to be back on light duty in a few weeks and is regaining feeling in his fingers.",
+   "quote": "I’m starting to get some feeling back in my fingers. The doctor says I’ll be back on light duty in a few weeks.",
+   "ch": 12,
+   "id": "E125"
+  },
+  {
+   "fact": "Nadia and Baird walk along the Water of Leith.",
+   "quote": "They walked along the Water of Leith, the river winding its way through the heart of the city.",
+   "ch": 12,
+   "id": "E126"
+  },
+  {
+   "fact": "Nadia's account of the motive: Wilk was driven by greed, aiming to steal Kerr's research and claim credit.",
+   "quote": "He’d been driven by greed, by a desire to steal Kerr’s research, to claim credit for a groundbreaking discovery.",
+   "ch": 12,
+   "id": "E127"
+  },
+  {
+   "fact": "Forensic analysis is said to have shown Wilk manipulated the data for months to publish under his own name.",
+   "quote": "Wilk had been systematically manipulating Kerr’s data for months",
+   "ch": 12,
+   "id": "E128"
+  },
+  {
+   "fact": "Nadia never drinks alcohol, and she brewed strong tea that she left untouched at first.",
+   "quote": "She never drank alcohol, and strong tea was a rare indulgence.",
+   "ch": 12,
+   "id": "E129"
+  },
+  {
+   "fact": "Nadia ends the chapter drinking tea with milk and sugar and raising a toast to Kerr, Isla and Wilk.",
+   "quote": "She raised her mug in a silent toast. To Professor Kerr. To Isla Kerr. To Tomasz Wilk.",
+   "ch": 12,
+   "id": "E130"
+  },
+  {
+   "fact": "Isla has inherited her father's house and estate, and Nadia hopes she will find solace in her art.",
+   "quote": "She’d inherited her father’s house, his estate, and a legacy of pain and regret.",
+   "ch": 12,
+   "id": "E131"
+  }
+ ],
+ "done": true
+}

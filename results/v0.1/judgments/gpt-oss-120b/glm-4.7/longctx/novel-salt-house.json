@@ -1,0 +1,1050 @@
+{
+ "brief": "novel-salt-house",
+ "model": "GLM 4.7",
+ "mode": "longctx",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Anne came in a moment later, at ten years old, ... Loïc was seven ... the Marie-Jeanne was a sturdy craft, hull painted a defiant, bright blue. He had brought home a puppy named Biscuit.",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2848,
+    "out": 1767,
+    "sec": 18.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E1",
+     "quote": "The salt house in July was a vessel baking in the sun.",
+     "why": "Chapter 2 states the month is July, but E1 says the story takes place in April 1962.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "\"Four thousand francs,\" Yann said, not looking at her. \"Maybe more...\" ... \"She counted the notes. Two hundred francs. It was enough for the basics—bread, milk, oil for the lamp—but it was not enough...\"",
+    "verified": false
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4292,
+    "out": 2838,
+    "sec": 11.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "The debt was gone, too, washed away in the salt water, replaced by a different kind of currency—one of silence and endurance.",
+     "why": "F09 states the debts remain hidden and are not resolved until chapter 9, but the chapter claims they are gone.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "The Marie-Jeanne was gone. … He is gone. The blue boat was gone. The debt was gone, too, washed away in the salt water…",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4359,
+    "out": 3295,
+    "sec": 19.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F09",
+     "quote": "Marie, the wife of the grocer. ... \"He says Yann owed money to the bank. On the mainland.\" ... Anne was present and heard this.",
+     "why": "Anne learns about the debt in chapter 4, but F09 says she does not know until chapter 9.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Odile ... \"I am going to see if they need hands,\" ... She put on her heavyboots ... She joined the line of women at the gate. ... \"He was holding a crate of driftwood... He gave her oysters... He has books, maps of the coast...\"",
+    "verified": false
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4608,
+    "out": 2999,
+    "sec": 15.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E32",
+     "quote": "He could see ... distinct and white at the end of the lane, was the salt house. He narrowed his eyes, picking out the green shutters.",
+     "why": "E32 states the salt house is no longer white, but the chapter describes it as white.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F04",
+     "quote": "Three years had passed since the storm that took Yann. \"It is March, Loïc,\" Fañch said.",
+     "why": "F04 says Yann drowned in October 1962; three years later would be October 1965, not March.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He took a sip of the hot coffee to loosen his muscles. \"T-trent,\" he began. \"Qu-quatre,\" Loïc forced out. Fañch said, \"Read the soundings,\" and guided him through the numbers.",
+    "verified": false
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5190,
+    "out": 3745,
+    "sec": 23.0,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E35",
+     "quote": "\"B-b-bring me s-something,\" Loïc managed.",
+     "why": "E35 says Loïc's stutter blocks his speech when frightened, yet he speaks (stutters) in this scene.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "E35",
+     "quote": "\"Be c-careful,\" he choked out.",
+     "why": "E35 states his speech is blocked when frightened, but he still manages to utter words (stuttered) here.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Anne had been packing for days... the flight to Paris and the long journey across the Atlantic to Montreal.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4924,
+    "out": 3465,
+    "sec": 18.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E32",
+     "quote": "The salt house, usually white and bright against the grey landscape, took on the sullen color of the weather, its shutters bleached to a pale, washed-out green.",
+     "why": "E32 states the salt house is no longer white after chapter 4, but chapter 7 describes it as still white.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "He put his hand on the gunwale, his fingers tracing the curve of the fiberglass... Painted there, in uneven, hand-brushed white letters that were still fresh and tacky, was a name. *YANN*.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5404,
+    "out": 3333,
+    "sec": 15.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She kept the letters light, filled with the domestic details of island life—the price of sardines, the new coat Loïc had bought, the state of the hydrangeas.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5070,
+    "out": 4220,
+    "sec": 16.3,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "She pulled it open instead... It was filled with the mundane detritus of a household... *Banque de Bretagne.* *Crédit Lyonnais.* *Caisse d’Épargne.* ... The letter dated March 1979... *Regarding the secured account of the late Yann Le Guen...*",
+    "verified": false
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6686,
+    "out": 4097,
+    "sec": 14.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "\"He went out because of the money. He went out because of the debts.\"",
+    "verified": true
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 5484,
+    "out": 4602,
+    "sec": 16.7,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "He was sitting in his wicker chair, facing the great, dark lens of the lamp... The chest beneath it did not move. ... He stayed in the lantern room for hours. The storm battered the glass, the wind howling like a grieving wolf, but Loïc kept the light turning.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6272,
+    "out": 2848,
+    "sec": 29.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "F10",
+     "quote": "Anne asked, \"And the debts?\" Odile said, \"Gone, since the payment you sent in ’79.\"",
+     "why": "F10 states Loïc never learns about the debts, but he is present when the debts are discussed, implying he learns they existed.",
+     "in_text": false,
+     "kind": "planted",
+     "counted": false
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "She was sixty-four years old. ... \"Margaux,\" ... She was ten years old, the age Anne had been when the world changed.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6652,
+    "out": 6639,
+    "sec": 12.9,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "The story takes place in April 1962.",
+   "quote": "It was April, 1962, and the spring winds were finally shearing the last of the winter’s bite from the air.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Odile has a burn scar on the back of her left hand from a fire in 1944.",
+   "quote": "her left thumb brushing the ridged scar on the back of her hand—a souvenir of the fire in 1944",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "The family lives in a white house with green shutters at the end of Rue du Phare on the island of Kerbrat.",
+   "quote": "It was a square, sturdy building, whitewashed and shuttered in green, sitting low against the sky like a stone anchoring the island.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "Yann’s boat is named Marie-Jeanne, about thirty feet of oak, with a bright blue hull.",
+   "quote": "The Marie-Jeanne was a sturdy craft, thirty feet of oak with a hull painted a defiant, bright blue.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The new puppy is a springer spaniel, mostly black with a white bib, named Biscuit, found near the harbor in Le Conquet.",
+   "quote": "It was a springer spaniel, mostly black with a white bib and mismatched paws... Yann had brought home only two days before. He had found the dog wandering near the harbor in Le Conquet.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Anne is ten years old in 1962.",
+   "quote": "Anne came in a moment later, at ten years old already showing the height she would eventually inherit from her father.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Loïc is seven years old in 1962.",
+   "quote": "Loïc was awake... He was seven years old, a slight boy with hair that refused to lie flat.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "Loïc stutters, especially when frightened.",
+   "quote": "\"G-g-good,\" Loïc managed, pointing at the dog.",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Yann left before dawn for the start of the fishing season.",
+   "quote": "Yann had left before dawn. It was the start of the season, the time when the fish moved closer to the shore.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "Yann returns with a large seabass as a prize catch.",
+   "quote": "He held up a flash of silver—a large seabass, the prize of the morning.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "The events of Chapter 2 occur in July.",
+   "quote": "The salt house in July was a vessel baking in the sun.",
+   "ch": 2,
+   "id": "E11"
+  },
+  {
+   "fact": "The tin box in the kitchen drawer contains exactly two hundred francs.",
+   "quote": "She counted the notes. Two hundred francs.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "Yann needs a new bearing for the Marie-Jeanne, costing four thousand francs.",
+   "quote": "\"Four thousand francs,\" Yann said, not looking at her. \"Maybe more. And the nets are rotting...\"",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The rabbits are valued at about one hundred francs if the butcher is generous.",
+   "quote": "\"The rabbits are worth a hundred francs if the butcher is feeling generous,\" Yann said sharply.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Yann went to the mainland bank yesterday; the manager is a young man from Brest and refused to extend the line.",
+   "quote": "\"I went to the bank yesterday. On the mainland.\" ... \"In Le Conquet?\" \"Yes. The manager is different. A young man. From Brest.\"",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "A sea mist rolls in later, blanketing the island in damp grey wool.",
+   "quote": "Later that afternoon, the heat broke. A sea mist rolled in,blanketing the island in a damp, grey wool.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Yann's hands are stained black with oil when he returns later in the evening.",
+   "quote": "He smelled of diesel and grease. His hands were stained black with oil.",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The bearing on the Marie‑Jeanne is holding after Yann's repair.",
+   "quote": "\"The bearing is holding,\" he said. \"For now.\"",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "The clock in the house strikes nine when Yann re‑enters the kitchen.",
+   "quote": "Yann came in just as the clock struck nine.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "Anne asks to go to the point later, indicating a local landmark called \"the point\".",
+   "quote": "\"Papa, can we go to the point later?\" she asked.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "Yann does not eat the rest of the ham he was served.",
+   "quote": "He didn't eat the rest of the ham.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The storm began in the middle of the night, waking Odile at three o’clock.",
+   "quote": "Odile woke at three o’clock to the sound of the shutters slamming against the wall",
+   "ch": 3,
+   "id": "E22"
+  },
+  {
+   "fact": "Yann left at midnight to check pots near the Trep buoy, promising to return by two.",
+   "quote": "Yann had gone out at midnight to check the pots he had set near the Trep buoy… He had promised to be back by two.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The mooring rope on the quay was snapped clean and frayed.",
+   "quote": "The mooring rope was still there, snaking through the iron ring on the quay. The end of it was frayed, snapped clean.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "A heavy man named Kador, the butcher, appears at the harbor after the storm.",
+   "quote": "The butcher, a heavy man named Kador, approached her.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "The villagers are preparing the trawler Jean‑Baptiste to search for Yann.",
+   "quote": "We are taking the Jean‑Baptiste out. To look.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "A single yellow oilskin boot, too small to be Yann’s, was found on the rocks.",
+   "quote": "Only a single yellow oilskin boot, caught in the rocks below the ladder, turning slowly in the wash of the tide. It was not Yann’s. It was too small.",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "Biscuit the springer spaniel survived the storm and waited at the gate with his tail tucked.",
+   "quote": "Biscuit was waiting for her at the gate, his tail tucked between his legs.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "The storm lasted three hours and tore slates from roofs, uprooted the ancient elm by the churchyard, and turned roads into mud slides.",
+   "quote": "The storm raged for three hours. It tore slates from the roofs of the village and uprooted the ancient elm by the churchyard. It turned the roads into slides of mud.",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "Odile makes coffee for the family after the storm.",
+   "quote": "She poured water into the pot. She measured the grounds. She performed the ritual… She poured three cups.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Odile believes the debt has been washed away by the sea.",
+   "quote": "The debt was gone, too, washed away in the salt water, replaced by a different kind of currency—one of silence and endurance.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The salt house is no longer white; the green shutters are swollen tight.",
+   "quote": "The salt house was no longer white but streaked with damp, the green shutters swollen tight in their frames.",
+   "ch": 4,
+   "id": "E32"
+  },
+  {
+   "fact": "The tin box is empty.",
+   "quote": "The tin box was empty.",
+   "ch": 4,
+   "id": "E33"
+  },
+  {
+   "fact": "Yann's emergency fund behind a loose brick has been spent on the grocer and the coal merchant.",
+   "quote": "The few francs Yann had tucked behind the loose brick in the cellar—his emergency fund...—had gone to pay the grocer and the coal merchant.",
+   "ch": 4,
+   "id": "E34"
+  },
+  {
+   "fact": "Loïc's stutter has hardened into a wall that blocks his speech when frightened.",
+   "quote": "In the months since the storm, his stutter had hardened. ... When he was frightened, or when he thought of his father, the words sealed his throat shut.",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "Biscuit has grown into a lanky black‑and‑white adolescent.",
+   "quote": "Biscuit, grown now into a lanky, black-and-white adolescent, lay sleeping on the rug.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Odile begins working at the sardine cannery, gutting and packing fish for twelve‑hour shifts.",
+   "quote": "The sardine cannery at the other end of the island was hiring for the spring season... It was women’s work, gutting and packing, standing for twelve hours in the cold, sticky air.",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "The foreman of the cannery is a man with a waxed mustache and stained overalls.",
+   "quote": "The foreman, a man with a waxed mustache and stained overalls, looked at her with skepticism.",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "Odile burned a black‑edged letter from the bank manager in the stove without opening it.",
+   "quote": "The manager in Le Conquet had sent a letter, black‑edged and formal, but she had burned it in the stove without opening it.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Fañch Morvan is the lighthouse keeper; he brings driftwood, oysters, and offers books and maps to Loïc.",
+   "quote": "He was the lighthouse keeper... He was holding a crate of driftwood... \"Oysters,\" he said... \"I have books. Old ones. Maps of the coast...\"",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Loïc is eleven years old.",
+   "quote": "To Loïc, who was eleven years old, the walk was a daily pilgrimage...",
+   "ch": 5,
+   "id": "E41"
+  },
+  {
+   "fact": "The lighthouse is a giant granite needle patched with white plaster.",
+   "quote": "It was a giant granite needle, patched with white plaster, standing sentinel against the Atlantic.",
+   "ch": 5,
+   "id": "E42"
+  },
+  {
+   "fact": "Fañch Morvan is the lighthouse keeper and wears a thick sweater and spectacles.",
+   "quote": "Fañch Morvan was there, seated on a stool... He wore his thick sweater, the wool unraveled at the cuffs, and his spectacles were perched on the end of his nose.",
+   "ch": 5,
+   "id": "E43"
+  },
+  {
+   "fact": "The lighthouse contains a chart of the Chenal du Four secured with a brass compass and a tin of tobacco.",
+   "quote": "He unrolled a large paper map across the table, securing the corners with a heavy brass compass and a tin of tobacco.",
+   "ch": 5,
+   "id": "E44"
+  },
+  {
+   "fact": "Biscuit is now a fully grown glossy black‑and‑white dog.",
+   "quote": "Biscuit—now fully grown, his coat glossy black and white—bounded ahead...",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Odile is at the stove stirring stew when Loïc returns to the salt house.",
+   "quote": "Odile was at the stove, stirring a pot of stew.",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Anne is at the table writing a letter when Loïc returns.",
+   "quote": "Anne was at the table, writing a letter.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "Loïc mentions that the wind is north and will clean the shelves, echoing Fañch’s earlier comment.",
+   "quote": "\"Fañch s-said the w-wind is north. It will c-clean the s-shelves.\"",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The events occur in September 1971.",
+   "quote": "It was September 1971.",
+   "ch": 6,
+   "id": "E49"
+  },
+  {
+   "fact": "Anne is nineteen years old.",
+   "quote": "She was nineteen, a young woman with clear eyes...",
+   "ch": 6,
+   "id": "E50"
+  },
+  {
+   "fact": "Loïc is sixteen years old.",
+   "quote": "He was sixteen now, his frame filling out, lanky and strong like Yann...",
+   "ch": 6,
+   "id": "E51"
+  },
+  {
+   "fact": "The ferry departs from Le Conquet, its horn sounding at ten o'clock.",
+   "quote": "At ten o'clock, they heard the distinct blast of the ferry horn from the harbor. It was the morning boat from Le Conquet...",
+   "ch": 6,
+   "id": "E52"
+  },
+  {
+   "fact": "The green shutters of the house are open.",
+   "quote": "The green shutters were open, framing the grey harbor.",
+   "ch": 6,
+   "id": "E53"
+  },
+  {
+   "fact": "Biscuit is an old dog, greying around the muzzle.",
+   "quote": "Biscuit, old now and greying around the muzzle, sensed the shift in atmosphere.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "Odile works at the sardine cannery with a shift that starts at twelve.",
+   "quote": "She looked at the clock. It was nearly eleven. The cannery shift started at twelve.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The foreman rings a bell before the work begins.",
+   "quote": "The foreman rang the bell.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "Odile gives Anne an envelope of money for her first month in Montreal.",
+   "quote": "She hesitated, then pulled an envelope from her pocket. It was thick. \"This is for you. For the first month.\"",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Loïc intends to go to Fañch for new charts and to help with the lighthouse lamp.",
+   "quote": "\"No,\" Odile said. \"You go to Fañch. He said he has new charts. The weather is turning to storm, he needs help with the lamp.\"",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "The house is referred to as the \"salt house\" and is located on Rue du Phare.",
+   "quote": "They walked out of the salt house together... They walked back up the Rue du Phare.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "The ferry horn blasts a second time as the ship leaves the harbor.",
+   "quote": "A horn blasted again, a long, mournful note that echoed off the cliffs.",
+   "ch": 6,
+   "id": "E60"
+  },
+  {
+   "fact": "The winter of 1972 was hard on the island of Kerbrat.",
+   "quote": "The winter of 1972 was hard on the island of Kerbrat.",
+   "ch": 7,
+   "id": "E61"
+  },
+  {
+   "fact": "The salt house shutters are bleached to a pale, washed‑out green.",
+   "quote": "its shutters bleached to a pale, washed-out green.",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "Odile has been waking before dawn for ten years.",
+   "quote": "Odile woke before dawn, as she had every day for ten years.",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "Loïc is seventeen years old in 1972.",
+   "quote": "Loïc was seventeen now.",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "Loïc’s hands are roughened by work.",
+   "quote": "his hands were already roughened by work.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Loïc’s stutter has become a series of long pauses and occasional blocks.",
+   "quote": "The stutter was still there, a reef in the current of his speech, but it had changed. He had learned to navigate around it with long pauses and careful word choices, or, when the block was too solid, he simply withdrew into the safety of his own mind.",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "The boat’s engine is a second‑hand 15 horsepower Chrysler that needs a carburetor kit.",
+   "quote": "\"A Ch‑Chrysler,\" Loïc said. \"15 horsepower. Second hand. It n‑needs a carburetor kit. I can fix it.\"",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "Biscuit is now an old dog, greying around the muzzle and stiff‑jointed.",
+   "quote": "Biscuit, old and stiff‑jointed now, lay at her feet, his chin on his paws.",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "The secret bank letters are still in a drawer upstairs, yellowed with age.",
+   "quote": "She thought of the debts. The secret still sat in the drawer upstairs, the bank letters that she had never opened, now yellowed with age.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "Loïc plans to go to the pots near a place called \"P‑pierre\" the next day.",
+   "quote": "\"To the p‑pots,\" Loïc said. \"I set five of them today. Near the P‑pierre.\"",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "Loïc caught three mackerel and kept one for bait.",
+   "quote": "\"I c‑caught three mackerel,\" Loïc said. He reached into his pocket and pulled out three small, silver fish, stiff with rigor mortis. \"For b‑bait tomorrow.\"",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "The story takes place in autumn 1975 on the island of Kerbrat.",
+   "quote": "The autumn of 1975 arrived on the island of Kerbrat not with the violence of a storm...",
+   "ch": 8,
+   "id": "E72"
+  },
+  {
+   "fact": "Biscuit the spaniel is thirteen years old, with a snowy‑white muzzle, a black coat dulled to wet‑slate colour, arthritis and a limp in his left front leg.",
+   "quote": "Biscuit, the spaniel who had been a puppy when Yann was still alive, was now thirteen. His muzzle was a snowy white, and his black coat had lost its sheen, dulling to the colour of wet slate. He moved slowly, his hips clicking with arthritis, favoring his left front leg...",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "Loïc is twenty years old in 1975.",
+   "quote": "He was twenty now, his face lean and weathered...",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "Loïc’s boat is a grey fiberglass vessel named Yann.",
+   "quote": "the grey fiberglass *Yann*.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "It is Thursday, the day the family sends letters.",
+   "quote": "It was Thursday. Letters day.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "Anne has been living in Montreal for four years and writes to her family every two weeks.",
+   "quote": "Since Anne had left for Montreal four years ago, the connection between the salt house and the vast, frozen city of Canada had been maintained by thin sheets of airmail paper. Anne wrote faithfully every two weeks...",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "Odile exchanges Canadian dollars at the post office to pay the interest on Yann’s debts.",
+   "quote": "She sent money when she could, crisp Canadian dollars that Odile exchanged secretly at the post office, using them to pay down the relentless interest on the debts that Yann had left behind.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "The bank letters are from the Banque de Bretagne, dated two weeks ago, demanding payment by 1 December.",
+   "quote": "The top envelope was dated two weeks ago... *Subject: Overdue Account - Le Guen, Yann (Deceased).* ... we must insist on a regularization of the account by the 1st of December.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "Odile’s accounting shows she is three hundred francs short for the December payment.",
+   "quote": "The balance in the *Truth* column was negative. She was three hundred francs short for the December payment.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "Loïc stutters when speaking, as shown in his dialogue.",
+   "quote": "\"Did you wr-write to Anne?\"",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "The butcher Kador possesses a gun.",
+   "quote": "\"I will take him to Kador,\" Odile said. \"He has the gun.\"",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "At night the wind rattles the green shutters of the house.",
+   "quote": "The wind was howling now, rattling the green shutters.",
+   "ch": 8,
+   "id": "E83"
+  },
+  {
+   "fact": "The story takes place in the summer of 1979.",
+   "quote": "The summer of 1979 was a season of aggressive light.",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "Anne is twenty‑seven years old in 1979.",
+   "quote": "She was twenty‑seven now, her hair cut short and practical...",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "Loïc is twenty‑four years old in 1979.",
+   "quote": "He was twenty‑four, a man made entirely of rope and muscle...",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "Loïc is sanding the hull of the grey fiberglass boat named Yann.",
+   "quote": "He was sanding the hull of the *Yann*, the grey fiberglass boat riding high on the tide.",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "The boat Yann is a grey fiberglass vessel.",
+   "quote": "He was sanding the hull of the *Yann*, the grey fiberglass boat...",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "A sideboard with a heavy dark oak middle drawer is in the kitchen.",
+   "quote": "Her eyes landed on the sideboard. It was a heavy piece of furniture, dark oak, scarred by years of use. The middle drawer was slightly ajar.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "The drawer contains a bundle of envelopes bound by a rubber band, with letters from Banque de Bretagne, Crédit Lyonnais, and Caisse d’Épargne.",
+   "quote": "There was a bundle of envelopes bound by a thick rubber band... *Banque de Bretagne.* *Crédit Lyonnais.* *Caisse d’Épargne.*",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Anne walks to \"the point\" after leaving the house.",
+   "quote": "She didn't know where she was going until she got there. Her feet took her to the point, the place where she and Loïc used to look for starfish.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "The ferry from Le Conquet blows its horn in the evening.",
+   "quote": "The ferry from Le Conquet blew its horn, a low, mournful sound that signaled the evening arrival.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "Odile’s hair is described as grey, dominant iron crown.",
+   "quote": "Odile was older now, of course. The grey in her hair was no longer just streaks but a dominant iron crown.",
+   "ch": 9,
+   "id": "E93"
+  },
+  {
+   "fact": "The events take place in September 1979.",
+   "quote": "September arrived on the island with a sudden, flattening grey...",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "Anne is preparing to leave the island by ferry; her suitcase is packed and the ferry is due in two hours.",
+   "quote": "Anne stood in the kitchen of the salt house, her suitcase packed and standing by the door like a silent sentinel. The ferry was due in two hours.",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "The drawer upstairs is now empty of the black‑edged letters.",
+   "quote": "She thought of the drawer upstairs, empty now of威胁, empty of the black‑edged letters.",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Loïc enters wearing yellow oilskins and carrying a coil of rope.",
+   "quote": "The front door opened. Loïc came in, bringing a gust of damp air with him. He was wearing his yellow oilskins, carrying a coil of rope over his shoulder.",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "Odile has a receipt tucked in the pocket of her apron.",
+   "quote": "When Anne had placed the receipt on the table, Odile had merely picked it up, folded it into a small, precise square, and tucked it into the pocket of her apron.",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "Anne paid the check (the debt) that morning.",
+   "quote": "\"I paid the check this morning. It’s done. The house is yours. No more letters.\"",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "The wind is whipping the flag of the tourist office down in the village.",
+   "quote": "Outside, the wind was whipping the flag of the tourist office down in the village, a sharp, snapping sound that carried up the hill to the Rue du Phare.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "The kitchen fire is lit, providing warmth against the chill.",
+   "quote": "The kitchen was warm, the fire lit against the damp chill of the afternoon.",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "Odile says she kept Loïc in shoes and did not let the bank take the salt house.",
+   "quote": "\"I kept the house. I kept you fed. I kept Loïc in shoes. I did not let the bank take the salt house.\"",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "The story takes place in the winter of 1988 on the island of Kerbrat.",
+   "quote": "The winter of 1988 arrived on the heels of a gale that stripped the last leaves from the elm trees in the churchyard and left the island of Kerbrat sheathed in ice.",
+   "ch": 11,
+   "id": "E103"
+  },
+  {
+   "fact": "Odile is fifty‑eight years old in 1988.",
+   "quote": "She was fifty‑eight now, and the damp settled deeper into her bones each year, aching in her knees and her left shoulder.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "Loïc is thirty‑three years old in 1988.",
+   "quote": "He was thirty‑three, a man of few words and immense patience, his face weathered to the colour of driftwood.",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "Fañch Morvan has tended the lighthouse for forty years.",
+   "quote": "He had tended the light for forty years.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The lighthouse lamp and its gears were dead when Loïc entered.",
+   "quote": "But the lamp was dead. The gears were still. The room was freezing.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "Loïc manually turns the iron wheel to keep the lighthouse light on through the night.",
+   "quote": "He placed his hands on the iron wheel. He began to turn... He stayed in the lantern room for hours... but Loïc kept the light turning.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "Doctor Goulec arrives from the post office and confirms Fañch’s death.",
+   "quote": "\"I came as soon as Loïc phoned,\" Dr. Goulec shouted over the wind. \"From the post office.\" ... \"His heart. It was peaceful.\"",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "The lighthouse’s main breaker was tripped and the backup generator was silent.",
+   "quote": "He went to the switchboard. The main breaker was tripped. He reset it, but the lights only flickered and died again. The backup generator was silent.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "After Loïc collapses, Odile takes over turning the lighthouse wheel in the early morning.",
+   "quote": "Odile stood up... \"Move over,\" she said. ... Odile took his place. She planted her boots. She pushed the iron wheel.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "The lighthouse rotation stops after the morning light, leaving the lamp dark.",
+   "quote": "Odile let go of the wheel. The mechanism ground to a halt. ... In the morning light, he looked very small. But the lighthouse stood tall.",
+   "ch": 11,
+   "id": "E112"
+  },
+  {
+   "fact": "The kitchen fire in the salt house has gone out by morning and Odile relights it.",
+   "quote": "When they reached the salt house, the kitchen was cold, the fire long dead. Odile went to the stove and struck a match.",
+   "ch": 11,
+   "id": "E113"
+  },
+  {
+   "fact": "The events of Chapter 12 take place in June 1994.",
+   "quote": "The wind in June 1994 was not the violent gale of winter...",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "The green shutters of the salt house were painted fresh that morning.",
+   "quote": "The green shutters had been painted fresh that morning...",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "The garden currently has only raspberries.",
+   "quote": "\"The garden has only raspberries this week.\"",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "The boat Yann was painted in May 1994.",
+   "quote": "\"He painted it in May,\" Odile said.",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "Loïc is thirty‑nine years old in 1994.",
+   "quote": "He was thirty‑nine now, his hair receding slightly at the temples...",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "The Marie‑Jeanne lies on the seabed as a skeleton of oak.",
+   "quote": "The Marie‑Jeanne was long gone, a skeleton of oak resting on the seabed.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "The sideboard middle drawer contains two cornflower‑embroidered napkins and is empty of letters.",
+   "quote": "She opened the drawer of the sideboard—the middle drawer. She took out two napkins, embroidered with cornflowers. ... The drawer was empty now of the heavy letters.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "Odile possesses a silver fish brooch that belonged to her mother and grandmother.",
+   "quote": "Inside lay a silver brooch in the shape of a fish... \"This was my mother's,\" Odile said.",
+   "ch": 12,
+   "id": "E121"
+  },
+  {
+   "fact": "The wood stove in the salt house was recently replaced.",
+   "quote": "\"And the wood stove was replaced. Loïc did it.\"",
+   "ch": 12,
+   "id": "E122"
+  },
+  {
+   "fact": "New roof tiles were installed the previous year.",
+   "quote": "\"New tiles last year,\" Odile said.",
+   "ch": 12,
+   "id": "E123"
+  },
+  {
+   "fact": "The boat Yann is a small grey fiberglass vessel.",
+   "quote": "\"The boat on the trailer... the *Yann*... It looks new.\"",
+   "ch": 12,
+   "id": "E124"
+  }
+ ],
+ "done": true
+}

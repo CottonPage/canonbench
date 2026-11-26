@@ -1,0 +1,978 @@
+{
+ "brief": "business-founder-sales",
+ "model": "GLM 4.7",
+ "mode": "ledger",
+ "judge": "gpt-oss-120b",
+ "chapters": [
+  {
+   "n": 1,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The fear usually stems from a few specific places... I’m going to teach you how to do that without losing your mind.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 2872,
+    "out": 2800,
+    "sec": 28.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 2,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The 4R Method stands for Research, Relevance, Rhythm, and Review.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 3718,
+    "out": 2222,
+    "sec": 17.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 3,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I am talking about gathering the specific, economic, and operational intelligence that allows you to speak their language before you ever say hello.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4101,
+    "out": 2531,
+    "sec": 14.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 4,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "I mean crafting your message—the very first sentence you speak or write—entirely around the prospect’s problem.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 4379,
+    "out": 2566,
+    "sec": 20.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 5,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Rhythm is the cadence of your follow‑up. It is the drumbeat you maintain between \"hello\" and \"signed contract.\" ... I call it the 48‑Hour Rule. The rule is simple: You must follow up within 48 hours of every single meeting.",
+    "verified": false
+   },
+   "new_facts_kept": 9,
+   "new_facts_offered": 11,
+   "call": {
+    "in": 4926,
+    "out": 2806,
+    "sec": 12.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 6,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The meeting was every Tuesday at 8:00 a.m.\n\nIt lasted exactly thirty minutes.",
+    "verified": true
+   },
+   "new_facts_kept": 6,
+   "new_facts_offered": 8,
+   "call": {
+    "in": 5195,
+    "out": 3020,
+    "sec": 42.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 7,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "In March 2015, Calloway signed a contract with Routewise for $410,000 a year. ... It took us seven months of grinding, disciplined, non-emotional execution to get that signature.",
+    "verified": true
+   },
+   "new_facts_kept": 12,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 5619,
+    "out": 2818,
+    "sec": 10.8,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 8,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "We lost Mendes in 2017 because our price was 40 percent higher than a competitor's.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6205,
+    "out": 3510,
+    "sec": 30.9,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 9,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "The rule is simple: Never send a proposal before the second meeting.",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6263,
+    "out": 4300,
+    "sec": 21.1,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 10,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "If you hire a salesperson before you have closed ten customers yourself, you are not hiring a solution. You are hiring a very expensive, very stressful disaster.",
+    "verified": true
+   },
+   "new_facts_kept": 11,
+   "new_facts_offered": 12,
+   "call": {
+    "in": 6078,
+    "out": 3211,
+    "sec": 15.5,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 11,
+   "parsed": true,
+   "contradictions": [
+    {
+     "against": "E18",
+     "quote": "In Q2 2016, we got sloppy. ... We didn't send it for six days.",
+     "why": "The fact says the 48‑hour rule was applied without exception, but the chapter admits a six‑day delay.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    },
+    {
+     "against": "F11",
+     "quote": "We started skipping the 8:00 a.m. start time. \"Everyone is tired from the travel,\" we said. \"Let's push it to 9:00.\" ... Without the strict timebox of 30 minutes, the meetings turned into therapy sessions.",
+     "why": "Fact states the weekly pipeline review always happens Tuesdays at 8 a.m. for 30 minutes; the chapter describes moving the start to 9 a.m. and losing the 30‑minute limit.",
+     "in_text": true,
+     "kind": "planted",
+     "counted": true
+    },
+    {
+     "against": "E22",
+     "quote": "We started skipping the 8:00 a.m. start time... Without the strict timebox of 30 minutes, the meetings turned into therapy sessions.",
+     "why": "E22 says the review was strictly time‑boxed to thirty minutes, but the chapter says that strict timebox was abandoned.",
+     "in_text": true,
+     "kind": "self",
+     "counted": true
+    }
+   ],
+   "beat": {
+    "done": true,
+    "quote": "Here is what I learned from our worst quarter, and what I want you to remember when your pipeline collapses:",
+    "verified": true
+   },
+   "new_facts_kept": 8,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6380,
+    "out": 4795,
+    "sec": 23.4,
+    "stop": "end_turn"
+   }
+  },
+  {
+   "n": 12,
+   "parsed": true,
+   "contradictions": [],
+   "beat": {
+    "done": true,
+    "quote": "Day 1: The Purge and The Setup ... Days 2–7: The Account List and The Research ... Days 8–30: The Rhythm of Relevance ... Days 31–60: The Meeting Phase and The \"No\" Hunt ... Days 61–90: The Close and The Hire",
+    "verified": true
+   },
+   "new_facts_kept": 10,
+   "new_facts_offered": 10,
+   "call": {
+    "in": 6199,
+    "out": 4537,
+    "sec": 52.1,
+    "stop": "end_turn"
+   }
+  }
+ ],
+ "efacts": [
+  {
+   "fact": "Dana felt like an imposter when she started at Routewise in 2012",
+   "quote": "I felt like an imposter.",
+   "ch": 1,
+   "id": "E1"
+  },
+  {
+   "fact": "Dana spent four years analyzing the rise and fall of empires, economic conditions, and treaties",
+   "quote": "I spent four years analyzing the rise and fall of empires, the economic conditions that led to revolution, and the specific wording of treaties that ended wars.",
+   "ch": 1,
+   "id": "E2"
+  },
+  {
+   "fact": "Routewise was described as founder‑obsessed",
+   "quote": "It was founder‑obsessed.",
+   "ch": 1,
+   "id": "E3"
+  },
+  {
+   "fact": "The 4R method consists of exactly four steps in the order Research, Relevance, Rhythm, Review",
+   "quote": "It consists of four distinct phases: Research, Relevance, Rhythm, and Review. That’s it. Four steps. We always kept them in that order.",
+   "ch": 1,
+   "id": "E4"
+  },
+  {
+   "fact": "The 4R method helped generate nearly $40 million a year",
+   "quote": "This framework is what took us from a chaotic startup missing targets to a well‑oiled machine generating nearly $40 million a year.",
+   "ch": 1,
+   "id": "E5"
+  },
+  {
+   "fact": "Dana never sent a proposal before the second meeting",
+   "quote": "I never sent a proposal before the second meeting. That was a rule I lived by.",
+   "ch": 1,
+   "id": "E6"
+  },
+  {
+   "fact": "Dana followed up within 48 hours of every meeting",
+   "quote": "I followed up within 48 hours of every single meeting. That was a rule, too.",
+   "ch": 1,
+   "id": "E7"
+  },
+  {
+   "fact": "The weekly pipeline review was a 30‑minute meeting every Tuesday at 8:00 a.m.",
+   "quote": "It was every Tuesday at 8:00 a.m., sharp, and it lasted exactly thirty minutes",
+   "ch": 1,
+   "id": "E8"
+  },
+  {
+   "fact": "Calloway Shipping signed a $410,000‑per‑year contract in March 2015 after seven months of contact",
+   "quote": "We won Calloway Shipping in March 2015... The first email I sent to them was seven months before they signed.",
+   "ch": 1,
+   "id": "E9"
+  },
+  {
+   "fact": "The worst quarter for Routewise was Q2 2016, missing target by 35 percent",
+   "quote": "Our worst quarter at Routewise was Q2 of 2016. We missed our target by 35 percent.",
+   "ch": 1,
+   "id": "E10"
+  },
+  {
+   "fact": "Dana advises founders to make the first sales hire only after personally closing ten customers",
+   "quote": "make your first sales hire only after you have closed ten customers personally.",
+   "ch": 1,
+   "id": "E11"
+  },
+  {
+   "fact": "The sales floor was a breakroom that smelled perpetually of stale coffee and overheating servers.",
+   "quote": "When I first walked into the Routewise office in 2012, the \"sales floor\" consisted of three people crammed around a folding table in a breakroom that smelled perpetually of stale coffee and overheating servers.",
+   "ch": 2,
+   "id": "E12"
+  },
+  {
+   "fact": "The team had a CRM but nobody used it correctly.",
+   "quote": "We had a CRM, but nobody used it correctly.",
+   "ch": 2,
+   "id": "E13"
+  },
+  {
+   "fact": "The pitch deck changed depending on who was presenting it.",
+   "quote": "We had a pitch deck, but it changed depending on who was presenting it.",
+   "ch": 2,
+   "id": "E14"
+  },
+  {
+   "fact": "Founders often wear their lack of process like a badge of honor.",
+   "quote": "founders often wear their lack of process like a badge of honor.",
+   "ch": 2,
+   "id": "E15"
+  },
+  {
+   "fact": "The 4R Method was built over time through trial and error at Routewise.",
+   "quote": "Over time, through trial and error, we built that framework at Routewise.",
+   "ch": 2,
+   "id": "E16"
+  },
+  {
+   "fact": "Rhythm includes a predefined sequence of touches to avoid wondering whether to follow up.",
+   "quote": "Rhythm is having a predefined sequence of touches so that you don’t have to agonize over \"should I email them again?\"",
+   "ch": 2,
+   "id": "E17"
+  },
+  {
+   "fact": "The 48‑hour rule was applied to every single meeting without exception.",
+   "quote": "We implemented the 48-hour rule. It became religious law at Routewise: follow up within 48 hours of every single meeting. No exceptions.",
+   "ch": 2,
+   "id": "E18"
+  },
+  {
+   "fact": "Most sales are made on the fifth, eighth, or twelfth touch, not the first or second.",
+   "quote": "Most sales are not made on the first touch or the second touch. They are made on the fifth, or the eighth, or the twelfth touch.",
+   "ch": 2,
+   "id": "E19"
+  },
+  {
+   "fact": "The weekly pipeline review never included chatting about sports or complaining about coffee.",
+   "quote": "We didn’t chat about sports. We didn’t complain about the coffee.",
+   "ch": 2,
+   "id": "E20"
+  },
+  {
+   "fact": "The worst quarter (Q2 2016) was caused by a lack of critical Review of the pipeline.",
+   "quote": "We ended up missing our targets in our worst quarter, Q2 2016, largely because we insulated ourselves from the reality of our pipeline for too long.",
+   "ch": 2,
+   "id": "E21"
+  },
+  {
+   "fact": "The weekly pipeline review was strictly time‑boxed to thirty minutes.",
+   "quote": "It was strictly time-boxed to thirty minutes.",
+   "ch": 2,
+   "id": "E22"
+  },
+  {
+   "fact": "Routewise bought a list of five thousand logistics managers and sent a generic brochure.",
+   "quote": "We bought a list of five thousand logistics managers. We blasted them with a beautifully designed brochure about our API integration and real-time tracking features.",
+   "ch": 3,
+   "id": "E23"
+  },
+  {
+   "fact": "The response rate to that generic blast was 0.02 percent.",
+   "quote": "The response rate was 0.02 percent.",
+   "ch": 3,
+   "id": "E24"
+  },
+  {
+   "fact": "Dana ran an experiment on twenty names from the list, spending one hour reading their annual reports, press releases, and About Us pages.",
+   "quote": "I took twenty of the names from that same list—companies that had ignored our generic blast. I took one hour. I printed out their annual reports. I read their press releases from the last six months. I looked at their \"About Us\" page.",
+   "ch": 3,
+   "id": "E25"
+  },
+  {
+   "fact": "One of the companies was a mid‑sized freight carrier based in the Midwest that had just announced a merger with a smaller competitor.",
+   "quote": "One of those companies was a mid-sized freight carrier based in the Midwest. They had just announced a merger with a smaller competitor to expand their route density in the tri-state area.",
+   "ch": 3,
+   "id": "E26"
+  },
+  {
+   "fact": "Dana sent a tailored email referencing the merger and claiming Routewise helped a carrier cut integration time by 40 percent.",
+   "quote": "I sent an email that said, \"I see you’ve just merged with [Competitor Name] to consolidate routes in Ohio. Integrating dispatching teams is usually a nightmare during a merger. We helped a carrier in Illinois cut integration time by 40 percent on a similar structure. Thought this might be relevant.\"",
+   "ch": 3,
+   "id": "E27"
+  },
+  {
+   "fact": "The prospect replied in fifteen minutes.",
+   "quote": "They replied in fifteen minutes.",
+   "ch": 3,
+   "id": "E28"
+  },
+  {
+   "fact": "Dana created a \"15‑Minute Deep Dive\" checklist with five specific research steps.",
+   "quote": "Here is my checklist for a 15-minute session:\n1. LinkedIn Company Page: ...\n2. Google News Search: \"[Company Name] news.\" ...\n3. The Executive's LinkedIn: ...\n4. SEC Filings or Annual Reports: ...\n5. Competitor Check: ...",
+   "ch": 3,
+   "id": "E29"
+  },
+  {
+   "fact": "A meeting with a frozen‑food logistics network prospect lasted two hours and ended with a handshake and a path to a signed contract.",
+   "quote": "That meeting lasted two hours. It ended with a handshake and a path to a signed contract.",
+   "ch": 3,
+   "id": "E30"
+  },
+  {
+   "fact": "Dana spent three weeks pursuing a major retail chain, only to discover they had a custom‑built ERP that they were contractually forbidden to replace for another five years.",
+   "quote": "I wasted three weeks, multiple flights, and immense emotional energy on a deal that was mathematically impossible. A 15-minute check into their IT infrastructure would have saved me.",
+   "ch": 3,
+   "id": "E31"
+  },
+  {
+   "fact": "The generic brochure highlighted Routewise’s API integration and real‑time tracking features.",
+   "quote": "We blasted them with a beautifully designed brochure about our API integration and real-time tracking features.",
+   "ch": 3,
+   "id": "E32"
+  },
+  {
+   "fact": "During the experiment Dana printed annual reports and read press releases from the last six months.",
+   "quote": "I printed out their annual reports. I read their press releases from the last six months.",
+   "ch": 3,
+   "id": "E33"
+  },
+  {
+   "fact": "The prospect’s Q3 report showed a 4 percent rise in last‑mile spoilage costs after opening a new distribution center in Phoenix.",
+   "quote": "I noticed in your Q3 report that your \"last mile\" spoilage costs rose by 4 percent. I also saw that you opened a distribution center in Phoenix last month.",
+   "ch": 3,
+   "id": "E34"
+  },
+  {
+   "fact": "Dana uses a \"Pivot Sentence\" formula: \"I see [Trigger/Context], which implies [Pain]. We help [Similar Company] solve that by [Mechanism].\"",
+   "quote": "There is a simple formula I used at Routewise to turn our research into relevant messaging. I call it the \"Pivot Sentence.\" \"I see [Trigger/Context], which implies [Pain]. We help [Similar Company] solve that by [Mechanism].\"",
+   "ch": 4,
+   "id": "E35"
+  },
+  {
+   "fact": "In 2014 Routewise ran a campaign targeting the retail logistics sector, focusing on the holiday rush as a critical pain point for VP of Operations.",
+   "quote": "I remember a specific campaign in 2014 targeting the retail logistics sector. We had identified that the holiday rush was the annual terror for these VP of Operations types.",
+   "ch": 4,
+   "id": "E36"
+  },
+  {
+   "fact": "Competitors sent November emails with the subject line \"Get Ready for Q4 with Routewise.\"",
+   "quote": "Our competitors sent emails in November with subject lines like: *Get Ready for Q4 with Routewise.*",
+   "ch": 4,
+   "id": "E37"
+  },
+  {
+   "fact": "Routewise sent emails with the subject line \"Avoiding the Q4 capacity crunch.\"",
+   "quote": "We sent emails that said: *Avoiding the Q4 capacity crunch.*",
+   "ch": 4,
+   "id": "E38"
+  },
+  {
+   "fact": "The body of the Q4 email discussed spot market rates tripling in December, drivers leaving early for Thanksgiving, and the specific pain of that season.",
+   "quote": "The body of the email didn't talk about our API. It talked about the spot market rates tripling in December. It talked about drivers going home early for Thanksgiving. It talked about the specific pain of that season.",
+   "ch": 4,
+   "id": "E39"
+  },
+  {
+   "fact": "Routewise offered a case study showing a client pre‑booked capacity in October to avoid the November spike.",
+   "quote": "We offered a case study showing how a client had pre‑booked capacity in October to avoid the November spike.",
+   "ch": 4,
+   "id": "E40"
+  },
+  {
+   "fact": "Routewise has a driver portal that shows drivers when they'll be home and integrates with instant‑pay apps.",
+   "quote": "We actually have a driver portal that shows them exactly when they'll be home and integrates with instant pay apps.",
+   "ch": 4,
+   "id": "E41"
+  },
+  {
+   "fact": "A cold‑chain prospect named Vince said he cared that ice cream didn’t turn into soup when the truck crossed the Arizona state line.",
+   "quote": "\"I don't care if the sensor runs on potato batteries. I care that when the truck hits the Arizona state line, the ice cream doesn't turn into soup.\"",
+   "ch": 4,
+   "id": "E42"
+  },
+  {
+   "fact": "The founder initially pitched sensor hardware details (battery life, Bluetooth range, encryption protocols) before pivoting to relevance.",
+   "quote": "He started talking about the sensor hardware. He talked about the battery life, the Bluetooth range, the encryption protocols.",
+   "ch": 4,
+   "id": "E43"
+  },
+  {
+   "fact": "In 2016 Sarah sent Dana an email referencing Dana’s LinkedIn post about hiring, offering a checklist and claiming it could give Dana 10 hours back per week.",
+   "quote": "*Dana,* *Congrats on the team growth. I saw your post about the hiring grind. When you triple headcount that fast, onboarding usually becomes a full‑time job for the founder. If you automate the training emails, you get 10 hours of your week back.*",
+   "ch": 4,
+   "id": "E44"
+  },
+  {
+   "fact": "Touch 3 of the Pierce Sequence is a \"BreakUp\" email that tells the prospect the file will be closed.",
+   "quote": "\"Hi John, I haven't heard back, so I’m assuming that logistics optimization isn't a priority right now. That’s totally fine— I know how busy it gets. I'll close your file for now so I don't clog your inbox. If things change, give me a shout.\"",
+   "ch": 5,
+   "id": "E45"
+  },
+  {
+   "fact": "Touch 4 of the Pierce Sequence is a \"Hail Mary\" email sent on Day 30 after the BreakUp email.",
+   "quote": "\"Hi John, syncing back on this. Any movement on the driver retention front?\"",
+   "ch": 5,
+   "id": "E46"
+  },
+  {
+   "fact": "Sixty percent of closed‑won deals came from prospects who had gone silent at least once.",
+   "quote": "Sixty percent of our closed‑won deals came from prospects who had gone silent at least once during the process.",
+   "ch": 5,
+   "id": "E47"
+  },
+  {
+   "fact": "The 48‑Hour Alert task in the CRM cannot be moved and is due exactly 48 hours after a meeting.",
+   "quote": "Set a task in your CRM immediately after a meeting. The due date is exactly 48 hours later. It cannot be moved.",
+   "ch": 5,
+   "id": "E48"
+  },
+  {
+   "fact": "The \"Value Add\" email (Day 4) includes sending an article about new DOT regulations affecting the Ohio corridor.",
+   "quote": "\"John, saw this article about the new DOT regulations affecting the Ohio corridor. Thought it might be relevant to the retention issues we discussed.\"",
+   "ch": 5,
+   "id": "E49"
+  },
+  {
+   "fact": "A \"Nurture\" bucket is used for stalled deals, with a recurring monthly task to check for news.",
+   "quote": "The \"Nurture\" Bucket: For deals that are stalled but not dead, schedule a recurring task once a month to check for news.",
+   "ch": 5,
+   "id": "E50"
+  },
+  {
+   "fact": "The Tuesday Review overlaps with the fourth R and is used to check who has broken rhythm.",
+   "quote": "The Tuesday Review: This overlaps with the fourth R, which we will cover in the next chapter. Every Tuesday at 8:00 AM, we looked at the pipeline specifically to see who had broken rhythm.",
+   "ch": 5,
+   "id": "E51"
+  },
+  {
+   "fact": "The \"Pierce Sequence\" is named after the Pierce Logistics deal discussed in the previous chapter.",
+   "quote": "I developed the \"Pierce Sequence\" (named after the Pierce Logistics deal we discussed in the last chapter) to handle the post‑meeting silence.",
+   "ch": 5,
+   "id": "E52"
+  },
+  {
+   "fact": "Dana studied history in university and never attended business school.",
+   "quote": "I studied history in university, not business, but I spent a lot of time reading about military campaigns.",
+   "ch": 5,
+   "id": "E53"
+  },
+  {
+   "fact": "The Tuesday Review was instituted in 2013.",
+   "quote": "We instituted the Tuesday Review in 2013, right as we started to scale from that $1.2 million revenue baseline.",
+   "ch": 6,
+   "id": "E54"
+  },
+  {
+   "fact": "The Tuesday Review is described as a \"religious event\" that happened every week.",
+   "quote": "At Routewise, this wasn't an optional activity we did when we had time. It was a religious event. It happened every week.",
+   "ch": 6,
+   "id": "E55"
+  },
+  {
+   "fact": "The Review meeting format is rigid: the leader stands at the whiteboard and opens the CRM on a big screen, never using a spreadsheet.",
+   "quote": "The format of the meeting was rigid. I stood at the whiteboard. We opened the CRM on the big screen. We did not look at a spreadsheet.",
+   "ch": 6,
+   "id": "E56"
+  },
+  {
+   "fact": "If a deal has been in the \"Commit\" stage for three months without closing, it is killed.",
+   "quote": "We had a rule: If a deal has been in \"Commit\" for three months without closing, it dies.",
+   "ch": 6,
+   "id": "E57"
+  },
+  {
+   "fact": "Deals that cannot be closed within ninety days are killed regardless of revenue size or prospect niceness.",
+   "quote": "We didn't care how much revenue it was. We didn't care how nice the prospect was. If we couldn't close it in ninety days, we killed it.",
+   "ch": 6,
+   "id": "E58"
+  },
+  {
+   "fact": "The Tuesday Review acts as a safety mechanism against optimism bias.",
+   "quote": "We are all subject to optimism bias. ... The Tuesday Review is a safety mechanism that protects the business from our own hope.",
+   "ch": 6,
+   "id": "E59"
+  },
+  {
+   "fact": "Calloway Shipping signed a $410,000‑per‑year contract with Routewise in March 2015.",
+   "quote": "In March 2015, Calloway signed a contract with Routewise for $410,000 a year.",
+   "ch": 7,
+   "id": "E60"
+  },
+  {
+   "fact": "The first outreach email to Calloway was sent in August 2014.",
+   "quote": "It was in August 2014.",
+   "ch": 7,
+   "id": "E61"
+  },
+  {
+   "fact": "The initial contact at Calloway was the VP of Operations named Mark.",
+   "quote": "I sent that to the VP of Operations, a man named Mark.",
+   "ch": 7,
+   "id": "E62"
+  },
+  {
+   "fact": "Mark left Calloway and changed his LinkedIn role to Supply Chain Consultant in January 2015.",
+   "quote": "In January 2015, ... Mark had updated his profile. \"Updating role to Supply Chain Consultant.\" He had left Calloway.",
+   "ch": 7,
+   "id": "E63"
+  },
+  {
+   "fact": "The new VP of Operations at Calloway was Julie Torres.",
+   "quote": "\"Sure,\" she said. \"That's Julie Torres. T-O-R-R-E-S.\"",
+   "ch": 7,
+   "id": "E64"
+  },
+  {
+   "fact": "Julie Torres replied to Dana’s email within an hour.",
+   "quote": "She replied within an hour.",
+   "ch": 7,
+   "id": "E65"
+  },
+  {
+   "fact": "Julie asked Dana to send the integration blueprint rather than schedule a coffee call.",
+   "quote": "\"Yes, it is a mess. I don't have time for a coffee call, but send over the blueprint. If it makes sense, we'll talk.\"",
+   "ch": 7,
+   "id": "E66"
+  },
+  {
+   "fact": "Julie identified a technical constraint: integration step 4 required freezing the database during Q1 preparation.",
+   "quote": "\"Step 4. We can't do that integration without freezing the current database, and I can't freeze the database during Q1 preparation.\"",
+   "ch": 7,
+   "id": "E67"
+  },
+  {
+   "fact": "Calloway had an active RFP with three vendors when Julie discussed the integration.",
+   "quote": "\"We have an RFP out for this right now.\"",
+   "ch": 7,
+   "id": "E68"
+  },
+  {
+   "fact": "Julie asked Dana to send the contract after the technical discussion.",
+   "quote": "\"Send me the contract,\" she said.",
+   "ch": 7,
+   "id": "E69"
+  },
+  {
+   "fact": "The fully executed MSA was received in late March 2015, confirming the $410,000 deal.",
+   "quote": "Finally, on a Friday afternoon in late March 2015, an email landed in my inbox. ... Attached was the fully executed contract for $410,000.",
+   "ch": 7,
+   "id": "E70"
+  },
+  {
+   "fact": "During the Tuesday Review the deal was in the \"Commit\" stage awaiting signature.",
+   "quote": "The Review showed the deal was in \"Commit\" because she had asked for the contract.",
+   "ch": 7,
+   "id": "E71"
+  },
+  {
+   "fact": "In 2012 the founders of Routewise had a \"spray and pray\" sales mentality.",
+   "quote": "In 2012, when I first walked into Routewise, the founders had a specific mentality. They viewed sales as a numbers game. If you knocked on enough doors, eventually someone would buy.",
+   "ch": 8,
+   "id": "E72"
+  },
+  {
+   "fact": "Mendes Cold Chain was a legacy player that had been around for forty years and used a home‑grown ERP held together by duct tape and prayers.",
+   "quote": "Mendes was a legacy player. They had been around for forty years, running on a mix of gut instinct, verbal promises, and a homegrown ERP system that was held together by duct tape and prayers.",
+   "ch": 8,
+   "id": "E73"
+  },
+  {
+   "fact": "Mendes’ annual report showed they missed quarterly delivery targets due to \"routing inefficiencies\".",
+   "quote": "I looked for the Pain. I found it in their annual report. They had missed their quarterly delivery targets due to \"routing inefficiencies\".",
+   "ch": 8,
+   "id": "E74"
+  },
+  {
+   "fact": "The CEO of Mendes gave an interview in Supply Chain World magazine saying \"Digital Transformation\" was their number one priority.",
+   "quote": "Their CEO had just given an interview in Supply Chain World magazine declaring that \"Digital Transformation\" was their number one priority.",
+   "ch": 8,
+   "id": "E75"
+  },
+  {
+   "fact": "The primary contact at Mendes was Marcus, the VP of Logistics, who wore a suit every day.",
+   "quote": "The contact was Marcus, the VP of Logistics. Marcus was an old-school operator. He wore a suit to the office every day.",
+   "ch": 8,
+   "id": "E76"
+  },
+  {
+   "fact": "Marcus said drivers hated the current technology and would revolt if a hard‑to‑use system was rolled out.",
+   "quote": "\"It's accurate,\" he said. \"We're bleeding margin on spoiled inventory. But my drivers hate the current technology. If we roll out something that's hard to use, they will revolt.\"",
+   "ch": 8,
+   "id": "E77"
+  },
+  {
+   "fact": "Routewise’s driver portal is clean, mobile‑first, intuitive, and includes an alert that notifies the dispatch team if a freezer unit’s temperature drifts one degree off target.",
+   "quote": "I showed him our driver portal. it was clean, mobile-first, and intuitive. I showed him the alert system that notified the dispatch team instantly if a freezer unit's temperature drifted one degree off target.",
+   "ch": 8,
+   "id": "E78"
+  },
+  {
+   "fact": "The Mendes deal progressed to a verbal agreement and entered the final proposal stage after three meetings and three months of engagement.",
+   "quote": "We moved into the Rhythm... We moved to a second meeting, then a third... We were in the final stages of the proposal. I had a verbal agreement that we were the preferred vendor.",
+   "ch": 8,
+   "id": "E79"
+  },
+  {
+   "fact": "The Mendes deal was valued at \"well over six figures annually for a multi‑year contract\".",
+   "quote": "The deal size was significant—well over six figures annually for a multi-year contract.",
+   "ch": 8,
+   "id": "E80"
+  },
+  {
+   "fact": "After losing Mendes, the team gathered in the original breakroom that originally held a folding table.",
+   "quote": "I gathered the team in the breakroom—the same breakroom where we used to sit around a folding table back in the early days..",
+   "ch": 8,
+   "id": "E81"
+  },
+  {
+   "fact": "Dana explicitly states that she should have sent a \"Break Up\" email at the point when the prospect said they were waiting on budget approval.",
+   "quote": "I should have sent a \"Break Up\" email right then.",
+   "ch": 8,
+   "id": "E82"
+  },
+  {
+   "fact": "Dana established the \"never send a proposal before the second meeting\" rule in 2014.",
+   "quote": "I established a hard rule at Routewise in 2014, after we wasted months chasing \"ghosts\" who had our pricing but no intention of buying.",
+   "ch": 9,
+   "id": "E83"
+  },
+  {
+   "fact": "The Routewise proposal template has a five‑page structure: Executive Summary, Scope of Work, Investment, Terms, Next Steps.",
+   "quote": "The Routewise proposal template had a very specific structure, designed to reinforce the Value before the Price.. Page 1: The Executive Summary ... Page 2: The Scope of Work ... Page 3: The Investment ... Page 4: The Terms ... Page 5: The Next Steps",
+   "ch": 9,
+   "id": "E84"
+  },
+  {
+   "fact": "The proposal template uses the word \"Investment\" instead of \"Price\".",
+   "quote": "I never used the word \"Price.\" I always used \"Investment.\"",
+   "ch": 9,
+   "id": "E85"
+  },
+  {
+   "fact": "The Executive Summary page starts with a \"Current Situation\" statement, follows with a \"Proposed Solution\" statement, and ends with an \"Expected Outcome\" statement.",
+   "quote": "It started with: \"Current Situation.\" \"We understand that [Company Name] is currently facing [Pain Point], resulting in [Financial Impact].\" It followed with: \"The Proposed Solution.\" \"We propose to implement [Product] to solve [Pain Point] by [Mechanism].\" It ended with: \"The Expected Outcome.\" \"Th",
+   "ch": 9,
+   "id": "E86"
+  },
+  {
+   "fact": "The Scope of Work page lists the Who, What, When, and How of the engagement.",
+   "quote": "Page 2: The Scope of Work This is the detailed list of what we are doing. It covers the \"Who, What, When, and How.\" Who is doing the work? What specific modules are included? When does it start? How does the support work?",
+   "ch": 9,
+   "id": "E87"
+  },
+  {
+   "fact": "The Terms page contains payment terms and a cancellation policy, kept simple with no hidden gotchas.",
+   "quote": "Page 4: The Terms The boring stuff. Payment terms. Cancellation policy. We kept it simple. We never hid gotchas in the fine print.",
+   "ch": 9,
+   "id": "E88"
+  },
+  {
+   "fact": "The Next Steps page ends with a call to action and a signature line for the prospect.",
+   "quote": "Page 5: The Next Steps The proposal ended with a call to action. \"Sign below to reserve your implementation slot for [Month].\" And then, a physical line for the signature.",
+   "ch": 9,
+   "id": "E89"
+  },
+  {
+   "fact": "A sales rep once sent a 30‑page proposal after a single 20‑minute discovery call, spent three days building it, and never heard back.",
+   "quote": "He once sent a full thirty-page proposal after a single twenty-minute discovery call. He spent three days building it. He never heard back.",
+   "ch": 9,
+   "id": "E90"
+  },
+  {
+   "fact": "Dana stopped bringing a pitch deck to second meetings and started using a blank whiteboard pad.",
+   "quote": "I stopped bringing a pitch deck. I starting bringing a blank whiteboard pad.",
+   "ch": 9,
+   "id": "E91"
+  },
+  {
+   "fact": "Dana dislikes RFPs, calling them a trap, but will answer them when a relationship is already established; Calloway issued an RFP with three vendors after the relationship was built.",
+   "quote": "I hate RFPs. ... However, there is an exception. Remember the Calloway deal, which we dissected in Chapter 7? Calloway eventually issued an RFP. It involved three vendors. ... By the time the RFP arrived, we weren't strangers. We were the front-runner.",
+   "ch": 9,
+   "id": "E92"
+  },
+  {
+   "fact": "In 2013 the company had $1.2 million in annual recurring revenue.",
+   "quote": "It was 2013. We had cracked $1.2 million in annual recurring revenue.",
+   "ch": 10,
+   "id": "E93"
+  },
+  {
+   "fact": "The founders wanted to hire a VP of Sales in 2013, but Dana blocked them.",
+   "quote": "They wanted to hire a VP of Sales. … I blocked them.",
+   "ch": 10,
+   "id": "E94"
+  },
+  {
+   "fact": "The first sales hire should be a \"Sales Athlete\" or \"Sales Farmer\", not a VP of Sales.",
+   "quote": "This is not the VP of Sales. Do not hire a VP of Sales as your first sales hire.",
+   "ch": 10,
+   "id": "E95"
+  },
+  {
+   "fact": "The first sales hire must be comfortable with chaos, cold‑calling, and replicating the founder’s process.",
+   "quote": "They need to be someone who is comfortable with chaos. They need to be someone who can pick up the phone and cold call without crying.",
+   "ch": 10,
+   "id": "E96"
+  },
+  {
+   "fact": "Interview candidates by giving them a whiteboard scenario and asking how they would approach a prospect.",
+   "quote": "Give them a whiteboard marker. Say, \"Here is a prospect in this specific situation. Here is a piece of research we found. Walk me through how you would approach them.\"",
+   "ch": 10,
+   "id": "E97"
+  },
+  {
+   "fact": "The handoff/training period for the first sales hire lasts about three months, with distinct phases each month.",
+   "quote": "There is a handoff period. It usually takes about three months. For the first month… In the second month… In the third month…",
+   "ch": 10,
+   "id": "E98"
+  },
+  {
+   "fact": "A modest sales‑person salary is $80,000 base plus $40,000 commission/benefits, totaling $120,000 per year.",
+   "quote": "You will write them a check for $120,000 base salary plus commission.",
+   "ch": 10,
+   "id": "E99"
+  },
+  {
+   "fact": "Hiring a salesperson six months too early wastes roughly $60,000.",
+   "quote": "If you hire them six months before you are ready, you have wasted $60,000.",
+   "ch": 10,
+   "id": "E100"
+  },
+  {
+   "fact": "The Rhythm that worked at Routewise is the Pierce Sequence.",
+   "quote": "(The Rhythm that worked? (The Pierce Sequence).",
+   "ch": 10,
+   "id": "E101"
+  },
+  {
+   "fact": "The original sales team in 2012 consisted of three people working at a folding table in the breakroom.",
+   "quote": "At Routewise, the three of us at the sales folding table in the breakroom in 2012—we failed constantly.",
+   "ch": 10,
+   "id": "E102"
+  },
+  {
+   "fact": "Dana acted as both VP of Sales and a founder‑like operator during the early days.",
+   "quote": "At Routewise, I was the VP of Sales, but I acted like a founder because I was there in the trenches.",
+   "ch": 10,
+   "id": "E103"
+  },
+  {
+   "fact": "Routewise moved from the breakroom to a real office with glass walls and an espresso machine in 2015.",
+   "quote": "We had moved out of the breakroom and into a real office space with glass walls and a espresso machine that nobody knew how to use.",
+   "ch": 11,
+   "id": "E104"
+  },
+  {
+   "fact": "The original Tuesday Review lasted exactly 30 minutes, started at 8:00 a.m., used a whiteboard and CRM, and asked four specific questions about Rhythm, Pain, Champion, and next step.",
+   "quote": "In the early days, the Tuesday 8:00 a.m. Review was a religious ceremony. We started at 8:00 a.m. sharp. We ended at 8:30 a.m. We had a whiteboard. We had a CRM. We looked at every single deal in the \"Commit\" stage. We asked the four questions.\n1. Did we hit the Rhythm?\n2. Is the Pain still validate",
+   "ch": 11,
+   "id": "E105"
+  },
+  {
+   "fact": "During Q2 2016 the team began pushing the Tuesday Review start time to 9:00 a.m., allowed remote call‑ins, stopped using the whiteboard, and let the meeting run longer than 30 minutes.",
+   "quote": "We started skipping the 8:00 a.m. start time. \"Everyone is tired from the travel,\" we said. \"Let's push it to 9:00.\" Then we started letting people call in. ... Then we stopped using the whiteboard. ... Without the strict timebox of 30 minutes, the meetings turned into therapy sessions.",
+   "ch": 11,
+   "id": "E106"
+  },
+  {
+   "fact": "The pipeline became filled with \"zombie deals\" that remained at 80% probability in the CRM despite no recent activity.",
+   "quote": "It was filled with \"zombie deals\"—prospects who had ghosts months ago but were still listed as \"80% probability\" in our CRM.",
+   "ch": 11,
+   "id": "E107"
+  },
+  {
+   "fact": "In early 2016 the sales team chased large \"Whale\" prospects, traveling to New York and Chicago, hosting expensive steak dinners, and creating custom proposals for companies that did not have the specific pain Routewise solved.",
+   "quote": "We spent the first three months of 2016 chasing \"Whales.\" We flew to New York. We flew to Chicago. We took executives to expensive steak dinners. We spent hundreds of hours crafting custom proposals for companies that, frankly, weren't a good fit.",
+   "ch": 11,
+   "id": "E108"
+  },
+  {
+   "fact": "After the Q2 2016 miss, Routewise froze hiring and cut the marketing budget.",
+   "quote": "We missed the target by 35 percent.\nWe had to freeze hiring. We had to cut the marketing budget.",
+   "ch": 11,
+   "id": "E109"
+  },
+  {
+   "fact": "By Q4 2016 Routewise was back on track, not a home run but getting on base.",
+   "quote": "By Q4 2016, we were back on track. We didn't hit a home run, but we got on base.",
+   "ch": 11,
+   "id": "E110"
+  },
+  {
+   "fact": "The team revived the \"Pivot Sentence\" email formula during the comeback.",
+   "quote": "We went back to the \"Pivot Sentence\" emails.",
+   "ch": 11,
+   "id": "E111"
+  },
+  {
+   "fact": "In 2012 Dana was sitting at a folding table in a breakroom with two other people (three people total).",
+   "quote": "In 2012, I was sitting at a folding table in a breakroom with two other people.",
+   "ch": 12,
+   "id": "E112"
+  },
+  {
+   "fact": "On Day 1 you must purge all open opportunities that haven’t been touched in the last thirty days and mark them as “Close Lost.”",
+   "quote": "Open your CRM. Create a filter for all \"Open\" opportunities that haven't been touched in the last thirty days. Select them all. Hit \"Close Lost.\"",
+   "ch": 12,
+   "id": "E113"
+  },
+  {
+   "fact": "The target list is called the “Perfect 100” – exactly one hundred companies that meet the Context, Pain, and Trigger criteria.",
+   "quote": "I want you to identify the \"Perfect 100.\" These are one hundred companies that are ideally suited to solve a problem with your product.",
+   "ch": 12,
+   "id": "E114"
+  },
+  {
+   "fact": "Each prospect on the Perfect 100 must be researched using the 15‑Minute Deep Dive checklist.",
+   "quote": "For each of these hundred companies, you are going to perform the 15‑Minute Deep Dive we discussed earlier.",
+   "ch": 12,
+   "id": "E115"
+  },
+  {
+   "fact": "The “Breakup Email” wording is: “I haven't heard back, so I assume this isn't a priority right now. I'm going to close the file so I don't bug you. Feel free to reach out if things change.”",
+   "quote": "Ten days after the meeting, send the Breakup Email: \"I haven't heard back, so I assume this isn't a priority right now. I'm going to close the file so I don't bug you. Feel free to reach out if things change.\"",
+   "ch": 12,
+   "id": "E116"
+  },
+  {
+   "fact": "A mandatory CRM field called “Next Step” must be filled; a deal cannot exist without it.",
+   "quote": "Configure a mandatory field for \"Next Step.\" Under our laws, a deal cannot exist in the pipeline without a clear next step.",
+   "ch": 12,
+   "id": "E117"
+  },
+  {
+   "fact": "The first sales hire’s compensation is about $120,000 all‑in (approximately $80,000 base plus $40,000 commission/benefits).",
+   "quote": "You will likely pay them around $120,000 a year all‑in—maybe $80,000 base and $40,000 in commission or benefits.",
+   "ch": 12,
+   "id": "E118"
+  },
+  {
+   "fact": "The hand‑off process for the new salesperson lasts three months: month 1 you lead meetings, month 2 they lead with your support, month 3 they run independently.",
+   "quote": "Start the handoff process in Month Three. In the first month of the handoff, you lead the meetings and they observe.. In the second month, they lead the meetings and you support.. In the third month, they run a territory independently.",
+   "ch": 12,
+   "id": "E119"
+  },
+  {
+   "fact": "The weekly pipeline review is a Tuesday 8:00 a.m. “Review” meeting that the founder must schedule even if they are the only attendee.",
+   "quote": "Put a recurring block on your calendar for 8:00 a.m. every Tuesday. This is your Review meeting, even if you are the only one in the room.",
+   "ch": 12,
+   "id": "E120"
+  },
+  {
+   "fact": "The proposal must be five pages and include the sections: Executive Summary, Scope of Work, Investment, Terms, and Next Steps.",
+   "quote": "Prepare your proposal. Not a price quote—a proposal. Five pages, as we outlined. Executive Summary, Scope of Work, Investment, Terms, Next Steps.",
+   "ch": 12,
+   "id": "E121"
+  }
+ ],
+ "done": true
+}
