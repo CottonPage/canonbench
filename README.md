@@ -45,8 +45,8 @@ name, it adds `<base href="/canonbench/">`, and the script follows in-page links
 page. Data files are fetched relative to `document.baseURI`.
 
 Before publishing, check the placeholders in `index.html`: the GitHub address
-(`https://github.com/thomastruong158/canonbench`, also used for the method and licence links), the canonical and
-Open Graph address (`https://www.infinitelibrary.ai/canonbench/`), the share image `og.png` (1200 by 630, to be added
+(`https://github.com/CottonPage/canonbench`, also used for the method and licence links), the canonical and
+Open Graph address (`https://cottonpage.com/canonbench/`), the share image `og.png` (1200 by 630, to be added
 next to `index.html`) and the `url` in the Dataset JSON-LD.
 
 ## The data files
