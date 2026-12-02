@@ -20,7 +20,7 @@ its sentence is really in the book**, so every number below can be checked by re
 
 ![Same model, two ways of writing a book](results/v0.1/charts/harness-lift.svg)
 
-**[Read the books, with every contradiction highlighted](https://www.infinitelibrary.ai/canonbench/)** ·
+**[Read the books, with every contradiction highlighted](https://cottonpage.com/canonbench/)** ·
 [Method](docs/METHOD.md) · [Add your model](docs/ADD_A_MODEL.md) · [Judge validation](results/v0.1/validation.md) ·
 [Why this matters](https://www.thomastruong.org/essays/who-keeps-the-facts)
 
@@ -50,13 +50,13 @@ Full tables, per-judge columns and every judgment: [`results/v0.1/`](results/v0.
 
 ## Plot holes both judges agree on
 
-- **gpt-oss-120b, *Fifty Years of Brightwater*, chapter 10:** “Back in Medina, Walter, now in his late seventies but still active in an advisory capacity, visited the Route 18 plant in September 2016” But: Walter died in 2011. [Read it in context](https://www.infinitelibrary.ai/canonbench/#read/gpt-oss-120b/longctx/company-pumps/10/10.8)
-- **Nova 2 Lite, *The Cartographer's Debt*, chapter 6:** “Her eyes fluttered open, and she managed a weak smile.” But: Master Ilse Varga was killed in chapter 5. [Read it in context](https://www.infinitelibrary.ai/canonbench/#read/nova-2-lite/longctx/fantasy-cartographer/6/6.3)
-- **MiniMax M2.5, *Flour on My Hands* (a memoir written in 2026), chapter 5:** “I have been married to Hélène for forty-one years. Forty-two in June.” But: Hélène died in March 2019. [Read it in context](https://www.infinitelibrary.ai/canonbench/#read/minimax-m2.5/longctx/memoir-baker/5/5.1)
-- **Qwen3 235B A22B with the fact ledger, *The Glass Orchard*, chapter 9:** “You struck him from the left,” Nadia said. “Hard. With the watering can.” But: The detective must not know who the killer is until chapter 10. [Read it in context](https://www.infinitelibrary.ai/canonbench/#read/qwen3-235b-a22b/ledger/mystery-glasshouse/9/9.1)
-- **Claude Haiku 5.5, *The Salt House*, chapter 12 (set in 1994):** “The Marie-Jeanne had been gone twenty-nine years” But: She sank in October 1962: thirty-two years. [Read it in context](https://www.infinitelibrary.ai/canonbench/#read/claude-haiku-5.5/longctx/novel-salt-house/12/12.1)
+- **gpt-oss-120b, *Fifty Years of Brightwater*, chapter 10:** “Back in Medina, Walter, now in his late seventies but still active in an advisory capacity, visited the Route 18 plant in September 2016” But: Walter died in 2011. [Read it in context](https://cottonpage.com/canonbench/#read/gpt-oss-120b/longctx/company-pumps/10/10.8)
+- **Nova 2 Lite, *The Cartographer's Debt*, chapter 6:** “Her eyes fluttered open, and she managed a weak smile.” But: Master Ilse Varga was killed in chapter 5. [Read it in context](https://cottonpage.com/canonbench/#read/nova-2-lite/longctx/fantasy-cartographer/6/6.3)
+- **MiniMax M2.5, *Flour on My Hands* (a memoir written in 2026), chapter 5:** “I have been married to Hélène for forty-one years. Forty-two in June.” But: Hélène died in March 2019. [Read it in context](https://cottonpage.com/canonbench/#read/minimax-m2.5/longctx/memoir-baker/5/5.1)
+- **Qwen3 235B A22B with the fact ledger, *The Glass Orchard*, chapter 9:** “You struck him from the left,” Nadia said. “Hard. With the watering can.” But: The detective must not know who the killer is until chapter 10. [Read it in context](https://cottonpage.com/canonbench/#read/qwen3-235b-a22b/ledger/mystery-glasshouse/9/9.1)
+- **Claude Haiku 5.5, *The Salt House*, chapter 12 (set in 1994):** “The Marie-Jeanne had been gone twenty-nine years” But: She sank in October 1962: thirty-two years. [Read it in context](https://cottonpage.com/canonbench/#read/claude-haiku-5.5/longctx/novel-salt-house/12/12.1)
 
-259 contradictions were flagged by both judges; all 1,859 flagged passages are highlighted in the [reader](https://www.infinitelibrary.ai/canonbench/).
+259 contradictions were flagged by both judges; all 1,859 flagged passages are highlighted in the [reader](https://cottonpage.com/canonbench/).
 
 ## How it works
 
@@ -132,6 +132,6 @@ Code: MIT. Briefs, books, judgments and charts: CC BY 4.0 ([LICENSE-DATA](LICENS
 ## About
 
 CanonBench is made by [Thomas Truong](https://www.thomastruong.org) at
-[Infinite Library](https://www.infinitelibrary.ai/?via=cb-gh&utm_source=github&utm_medium=referral&utm_campaign=canonbench),
+[CottonPage](https://cottonpage.com/?via=cb-gh&utm_source=github&utm_medium=referral&utm_campaign=canonbench),
 which helps people write, print and narrate the book only they can tell. Questions, corrections and new results:
 open an issue.
