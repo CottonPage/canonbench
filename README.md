@@ -78,7 +78,7 @@ Everything is published: the briefs, all 156 books (3.4 million words), every ju
 ## Run it on your model
 
 ```bash
-git clone https://github.com/thomastruong158/canonbench && cd canonbench   # Python 3.10+, no dependencies
+git clone https://github.com/CottonPage/canonbench && cd canonbench   # Python 3.10+, no dependencies
 python -m canonbench briefs
 python -m canonbench write --provider openai --model <your-model> --out results/mine     # any OpenAI-compatible API
 python -m canonbench judge --provider anthropic --model claude-sonnet-5-5 --name "Claude Sonnet 5.5" --no-temperature --out results/mine
@@ -123,7 +123,7 @@ family, so it can serve as a baseline anyone can beat.
   author = {Truong, Thomas},
   year   = {2026},
   note   = {Version 0.1},
-  url    = {https://github.com/thomastruong158/canonbench}
+  url    = {https://github.com/CottonPage/canonbench}
 }
 ```
 

@@ -34,7 +34,7 @@
   "alternateName": "CanonBench",
   "description": "An open benchmark of book-length writing by AI models. Each model writes six 12-chapter books (a memoir, a company history, a business book and three novels) from briefs with 78 planted facts, once with the whole book in context and once with an open fact-ledger harness. Two judges from different labs read every chapter and report every contradiction with a quote that must be found in the text. The dataset holds the briefs, every generated book, every judge reply and the scores.",
   "url": "https://cottonpage.com/canonbench/",
-  "sameAs": "https://github.com/thomastruong158/canonbench",
+  "sameAs": "https://github.com/CottonPage/canonbench",
   "version": "0.1",
   "creator": {
     "@type": "Person",
@@ -48,7 +48,7 @@
   "distribution": [{
     "@type": "DataDownload",
     "encodingFormat": "application/json",
-    "contentUrl": "https://github.com/thomastruong158/canonbench"
+    "contentUrl": "https://github.com/CottonPage/canonbench"
   }]
 }
 </script>
@@ -65,7 +65,7 @@
       <a href="#read">Read the books</a>
       <a href="#plot-holes">Plot holes</a>
       <a href="#method">Method</a>
-      <a href="https://github.com/thomastruong158/canonbench">GitHub</a>
+      <a href="https://github.com/CottonPage/canonbench">GitHub</a>
     </nav>
   </div>
 </header>
@@ -85,7 +85,7 @@
       <div class="actions">
         <a class="btn primary" href="#read">Read the books</a>
         <a class="btn" href="#method">Method</a>
-        <a class="btn" href="https://github.com/thomastruong158/canonbench"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+        <a class="btn" href="https://github.com/CottonPage/canonbench"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
       </div>
       <div class="runline" id="runline"></div>
       <div id="load-error" hidden></div>
@@ -195,7 +195,7 @@
     <div class="wrap">
       <header class="sec-head">
         <h2 id="method-title">How it works</h2>
-        <p>The short version. The full method, with every rule and prompt, is in <a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/METHOD.md">docs/METHOD.md</a>.</p>
+        <p>The short version. The full method, with every rule and prompt, is in <a href="https://github.com/CottonPage/canonbench/blob/HEAD/docs/METHOD.md">docs/METHOD.md</a>.</p>
       </header>
       <div class="cols">
         <div>
@@ -210,7 +210,7 @@
             <li><strong>Scores are the mean of the two judges,</strong> per 10,000 words, pooled over the six books.</li>
             <li><strong>The judges are tested</strong> on contradictions we plant ourselves, on single swapped words, and on unchanged chapters where anything they flag is a false alarm.</li>
           </ul>
-          <p><a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/METHOD.md">Read the full method</a></p>
+          <p><a href="https://github.com/CottonPage/canonbench/blob/HEAD/docs/METHOD.md">Read the full method</a></p>
         </div>
         <div>
           <h3>Limits</h3>
@@ -228,11 +228,11 @@
       <div class="block" id="add-a-model">
         <h3>Add a model</h3>
         <p>Python 3.10 or later, no dependencies. Any OpenAI-compatible endpoint works, including a local server. Every step saves after each chapter, so a stopped run resumes where it left off. Then open a pull request with your results folder and we add the model to the table with a note saying who ran it.</p>
-        <pre class="code"><code>git clone https://github.com/thomastruong158/canonbench &amp;&amp; cd canonbench
+        <pre class="code"><code>git clone https://github.com/CottonPage/canonbench &amp;&amp; cd canonbench
 python -m canonbench write --provider openai --model YOUR-MODEL --out results/mine --price-in 2.5 --price-out 10
 python -m canonbench judge ...   # the same two judges, see docs/ADD_A_MODEL.md
 python -m canonbench report --out results/mine</code></pre>
-        <p><a href="https://github.com/thomastruong158/canonbench/blob/HEAD/docs/ADD_A_MODEL.md">Full instructions in docs/ADD_A_MODEL.md</a></p>
+        <p><a href="https://github.com/CottonPage/canonbench/blob/HEAD/docs/ADD_A_MODEL.md">Full instructions in docs/ADD_A_MODEL.md</a></p>
       </div>
 
       <div class="cols block">
@@ -245,12 +245,12 @@ python -m canonbench report --out results/mine</code></pre>
   year         = {2026},
   version      = {0.1},
   organization = {CottonPage},
-  howpublished = {\url{https://github.com/thomastruong158/canonbench}}
+  howpublished = {\url{https://github.com/CottonPage/canonbench}}
 }</code></pre>
         </div>
         <div>
           <h3>Licence</h3>
-          <p>The code is under the <a href="https://github.com/thomastruong158/canonbench/blob/HEAD/LICENSE">MIT licence</a>. The briefs, the books, the judgments and the scores are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them freely, with credit to "CanonBench, Thomas Truong (CottonPage), 2026" and a link to the repository.</p>
+          <p>The code is under the <a href="https://github.com/CottonPage/canonbench/blob/HEAD/LICENSE">MIT licence</a>. The briefs, the books, the judgments and the scores are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them freely, with credit to "CanonBench, Thomas Truong (CottonPage), 2026" and a link to the repository.</p>
           <p>The books were written by the models named on each one and are published as research data.</p>
         </div>
       </div>
