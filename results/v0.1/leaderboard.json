@@ -149,8 +149,29 @@
     "price_out_per_mtok": 0.38,
     "price_source": "Bedrock pricing page, US regions",
     "accepts_temperature": true
+   },
+   "Amazon Ergo 1.0": {
+    "bedrock_ids": [
+     "global.amazon.ergo-1.0",
+     "us.amazon.ergo-1.0"
+    ],
+    "max_tokens": 32000,
+    "price_in_per_mtok": 1.0,
+    "price_out_per_mtok": 3.0,
+    "price_source": "AWS model card for Amazon Ergo 1.0, global profile, read 12 Dec 2026",
+    "accepts_temperature": false,
+    "run_date": "2026-12-12 to 2026-12-13",
+    "note": "Added after v0.1 by CottonPage: same code, briefs, judges, provider and regions. 32,000 output tokens, as Grok 4.7."
    }
-  }
+  },
+  "added": [
+   {
+    "model": "Amazon Ergo 1.0",
+    "date": "2026-12-13",
+    "by": "CottonPage",
+    "method": "unchanged v0.1 method"
+   }
+  ]
  },
  "cells": [
   {
@@ -968,6 +989,80 @@
    }
   },
   {
+   "model": "Amazon Ergo 1.0",
+   "mode": "ledger",
+   "books": 6,
+   "words": 123071,
+   "contradictions": 11.0,
+   "rate": 0.8937930137887886,
+   "ci": [
+    0.4100848055377852,
+    1.4714417676920435
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.7312851930999179,
+    "gpt-oss-120b": 1.0563008344776592
+   },
+   "planted_rate": 0.4062695517221766,
+   "self_rate": 0.48752346206661196,
+   "mwbc": 11188.272727272728,
+   "beat": 0.875,
+   "length_ratio": 1.1268333333333334,
+   "reuse8": 0.004984081533413181,
+   "slop_per_10k": 0.8125391034443532,
+   "dashes_per_1k": 0.2031347758610883,
+   "mtld_slope": 0.002798938145687774,
+   "truncated": 0,
+   "cost_per_book": 0.7177735000000001,
+   "minutes_per_book": 94.40166666666666,
+   "fixes_per_book": 1,
+   "per_brief": {
+    "business-founder-sales": 0.0,
+    "memoir-baker": 1.1536686663590217,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 1.4427238626526884,
+    "novel-salt-house": 1.9666650277791435,
+    "mystery-glasshouse": 0.7111026832274581
+   }
+  },
+  {
+   "model": "Amazon Ergo 1.0",
+   "mode": "longctx",
+   "books": 6,
+   "words": 128714,
+   "contradictions": 9.0,
+   "rate": 0.6992246375685629,
+   "ci": [
+    0.37614347616754934,
+    1.0667804565820354
+   ],
+   "rate_by_judge": {
+    "Claude Sonnet 5.5": 0.7769162639650699,
+    "gpt-oss-120b": 0.6215330111720558
+   },
+   "planted_rate": 0.3107665055860279,
+   "self_rate": 0.3884581319825349,
+   "mwbc": 14301.555555555555,
+   "beat": 0.8611111111111112,
+   "length_ratio": 1.1706666666666667,
+   "reuse8": 0.006769815312661748,
+   "slop_per_10k": 0.6992246375685629,
+   "dashes_per_1k": 0.15538325279301396,
+   "mtld_slope": -0.008387081517423909,
+   "truncated": 0,
+   "cost_per_book": 0.4617,
+   "minutes_per_book": 33.63805555555555,
+   "fixes_per_book": 0,
+   "per_brief": {
+    "business-founder-sales": 0.0,
+    "memoir-baker": 0.21206209178047333,
+    "company-pumps": 0.0,
+    "fantasy-cartographer": 2.1080245467747223,
+    "novel-salt-house": 0.23374316301248188,
+    "mystery-glasshouse": 1.6283614031822835
+   }
+  },
+  {
    "model": "Claude Sonnet 5.5",
    "mode": "ledger",
    "books": 6,
@@ -1118,32 +1213,32 @@
  ],
  "drift": {
   "longctx": {
-   "1": 0.7207298873965541,
-   "2": 1.8074911285384405,
-   "3": 1.4698290696340484,
-   "4": 2.1416187918550498,
-   "5": 2.035376150644098,
-   "6": 3.1383756568887344,
-   "7": 4.780082312339393,
-   "8": 3.5156989479946996,
-   "9": 4.962280183961132,
-   "10": 3.7069195832220143,
-   "11": 3.9960956180518705,
-   "12": 4.130172549430954
+   "1": 0.6638550452983443,
+   "2": 1.7332200509770603,
+   "3": 1.3958496736370525,
+   "4": 2.0301476932446834,
+   "5": 1.9544968697511071,
+   "6": 2.9950394658846284,
+   "7": 4.46445414188161,
+   "8": 3.34942743749842,
+   "9": 4.714542081090124,
+   "10": 3.4860991795216574,
+   "11": 3.8032376594139334,
+   "12": 3.932532489477403
   },
   "ledger": {
-   "1": 1.298494584020977,
-   "2": 1.6143826820766831,
-   "3": 2.045258652174548,
-   "4": 2.8208845436951444,
-   "5": 2.499102435040936,
-   "6": 3.7944652382776813,
-   "7": 4.336606694860583,
-   "8": 3.2033547861032643,
-   "9": 4.07521899712899,
-   "10": 3.876358520092458,
-   "11": 4.662907645733799,
-   "12": 4.744181941216276
+   "1": 1.2329221024404151,
+   "2": 1.4906562953125635,
+   "3": 1.9293779956132038,
+   "4": 2.692031586503948,
+   "5": 2.333576551171061,
+   "6": 3.5375252435053786,
+   "7": 4.041713151935012,
+   "8": 3.0543677458766036,
+   "9": 3.8636705554111903,
+   "10": 3.949711470229887,
+   "11": 4.434560004300179,
+   "12": 4.472699461910355
   }
  },
  "agreement": {
@@ -1151,22 +1246,22 @@
    "Claude Sonnet 5.5",
    "gpt-oss-120b"
   ],
-  "book_spearman": 0.5633589092354577,
-  "cell_spearman": 0.775042735042735,
+  "book_spearman": 0.5855544994371881,
+  "cell_spearman": 0.7980295566502463,
   "chapters": {
-   "both_flag": 359,
-   "one_flags": 597,
-   "neither": 916
+   "both_flag": 363,
+   "one_flags": 621,
+   "neither": 1032
   },
   "Claude Sonnet 5.5": {
-   "reported": 1452,
-   "quote_found": 1452,
-   "counted": 1452
+   "reported": 1471,
+   "quote_found": 1471,
+   "counted": 1471
   },
   "gpt-oss-120b": {
-   "reported": 782,
-   "quote_found": 704,
-   "counted": 702
+   "reported": 805,
+   "quote_found": 726,
+   "counted": 723
   }
  },
  "incomplete": []

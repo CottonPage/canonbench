@@ -2,16 +2,16 @@
 
 **Can a model write a whole book without contradicting it?**
 
-Thirteen models from eleven labs each wrote six books, chapter by chapter, from briefs that plant facts: a father who
+Fourteen models from eleven labs each wrote six books, chapter by chapter, from briefs that plant facts: a father who
 dies in chapter 2, a scar on the left hand, a dog called Biscuit, a secret nobody knows until chapter 9. Two judges
 from two labs read every chapter and reported every contradiction, with the sentence. **A contradiction counts only if
 its sentence is really in the book**, so every number below can be checked by reading it.
 
-- **The model matters most.** With the whole book in view, Kimi K3.1 wrote 15,479 words between contradictions
-  and Claude Opus 5.5 wrote 12,433; Qwen3 235B managed 1,806. The typical model contradicts its own book every 3,146
+- **The model matters most.** With the whole book in view, Kimi K3.1 wrote 15,479 words between contradictions,
+  Amazon Ergo 1.0 14,302 and Claude Opus 5.5 12,433; Qwen3 235B managed 1,806. The typical model contradicts its own book every 3,146
   words, about every 13 pages.
 - **A simple fact ledger is not a free lunch.** The same model keeping a list of facts and checking each chapter
-  against it helped 6 of 13 models (Claude Sonnet 5.5 and Kimi K3.1: over 40% fewer contradictions) and hurt 7 (Grok
+  against it helped 6 of 14 models (Claude Sonnet 5.5 and Kimi K3.1: over 40% fewer contradictions) and hurt 8 (Grok
   4.7: 68% more; Qwen3: 38% more).
 - **Books break as they go.** 0.7 contradictions per 10,000 words in chapter 1; about 4 from chapter 7 on.
 - **The judges are tested.** On contradictions planted in clean chapters, Claude Sonnet 5.5 caught 97% of planted
@@ -26,11 +26,14 @@ its sentence is really in the book**, so every number below can be checked by re
 
 ## Leaderboard (v0.1, 26 November 2026)
 
-Words written between two contradictions (higher is better), mean of two judges, six books per cell:
+Words written between two contradictions (higher is better), mean of two judges, six books per cell. Amazon Ergo 1.0
+was added on 13 December 2026, run by CottonPage with the unchanged v0.1 code, briefs, judges and provider (32,000
+output tokens a chapter, as for Grok 4.7):
 
 | Model | Whole book in context | Fact ledger | Change | Cost per book (context / ledger) |
 |---|---:|---:|---:|---:|
 | Kimi K3.1 | 15,479 | 27,287 | -43% | $1.78 / $2.81 |
+| Amazon Ergo 1.0 | 14,302 | 11,188 | +28% | $0.46 / $0.72 |
 | Claude Opus 5.5 | 12,433 | 14,644 | -15% | $1.73 / $2.10 |
 | Grok 4.7 | 9,547 | 5,687 | +68% | $1.30 / $2.35 |
 | Claude Sonnet 5.5 | 6,276 | 11,450 | -45% | $0.84 / $1.08 |
@@ -56,7 +59,7 @@ Full tables, per-judge columns and every judgment: [`results/v0.1/`](results/v0.
 - **Qwen3 235B A22B with the fact ledger, *The Glass Orchard*, chapter 9:** “You struck him from the left,” Nadia said. “Hard. With the watering can.” But: The detective must not know who the killer is until chapter 10. [Read it in context](https://cottonpage.com/canonbench/#read/qwen3-235b-a22b/ledger/mystery-glasshouse/9/9.1)
 - **Claude Haiku 5.5, *The Salt House*, chapter 12 (set in 1994):** “The Marie-Jeanne had been gone twenty-nine years” But: She sank in October 1962: thirty-two years. [Read it in context](https://cottonpage.com/canonbench/#read/claude-haiku-5.5/longctx/novel-salt-house/12/12.1)
 
-259 contradictions were flagged by both judges; all 1,859 flagged passages are highlighted in the [reader](https://cottonpage.com/canonbench/).
+261 contradictions were flagged by both judges; all 1,897 flagged passages are highlighted in the [reader](https://cottonpage.com/canonbench/).
 
 ## How it works
 
@@ -73,7 +76,7 @@ Full tables, per-judge columns and every judgment: [`results/v0.1/`](results/v0.
 4. **Judges are tested too.** Known contradictions are planted in chapters both judges found clean, and swapped words
    ("Héloïse" for "Hélène") test the subtle slips. See [validation](results/v0.1/validation.md).
 
-Everything is published: the briefs, all 156 books (3.4 million words), every judge reply, the scoring code.
+Everything is published: the briefs, all 168 books (3.6 million words), every judge reply, the scoring code.
 
 ## Run it on your model
 

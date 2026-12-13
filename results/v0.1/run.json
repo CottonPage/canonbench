@@ -148,6 +148,27 @@
    "price_out_per_mtok": 0.38,
    "price_source": "Bedrock pricing page, US regions",
    "accepts_temperature": true
+  },
+  "Amazon Ergo 1.0": {
+   "bedrock_ids": [
+    "global.amazon.ergo-1.0",
+    "us.amazon.ergo-1.0"
+   ],
+   "max_tokens": 32000,
+   "price_in_per_mtok": 1.0,
+   "price_out_per_mtok": 3.0,
+   "price_source": "AWS model card for Amazon Ergo 1.0, global profile, read 12 Dec 2026",
+   "accepts_temperature": false,
+   "run_date": "2026-12-12 to 2026-12-13",
+   "note": "Added after v0.1 by CottonPage: same code, briefs, judges, provider and regions. 32,000 output tokens, as Grok 4.7."
   }
- }
+ },
+ "added": [
+  {
+   "model": "Amazon Ergo 1.0",
+   "date": "2026-12-13",
+   "by": "CottonPage",
+   "method": "unchanged v0.1 method"
+  }
+ ]
 }
